@@ -7,6 +7,7 @@ import {
   useState,
   type ReactNode,
 } from 'react';
+import { StudyTracker } from './studyTracker';
 import { Repository } from '../data/repository';
 import {
   Catalog,
@@ -49,6 +50,8 @@ function readStringList(key: string): string[] {
 
 export interface StoreValue {
   data: Catalog;
+  tracker: StudyTracker;
+  updateTracker: (write: () => boolean) => boolean;
   driveIndex: DriveIndex;
   allResources: Map<string, Resource>;
   dark: boolean;
@@ -87,6 +90,20 @@ export function StoreProvider({
   const [player, setPlayerState] = useState<string>(() => readString(PLAYER_KEY));
   const [recentUrl, setRecentUrl] = useState<string>(() => readString(RECENT_KEY));
   const [saved, setSaved] = useState<string[]>(() => readStringList(SAVED_KEY));
+  const tracker = useMemo(() => new StudyTracker({
+    getItem: (key) => localStorage.getItem(key),
+    setItem: (key, value) => localStorage.setItem(key, value),
+  }), []);
+  const [trackerRevision, setTrackerRevision] = useState(0);
+  useEffect(() => {
+    const notify = (event: StorageEvent) => {
+      if (event.key === null || event.key.startsWith('iiuc.study_tracker.v1.')) {
+        setTrackerRevision((n) => n + 1);
+      }
+    };
+    window.addEventListener('storage', notify);
+    return () => window.removeEventListener('storage', notify);
+  }, []);
   const [toast, setToast] = useState<string | null>(null);
 
   useEffect(() => {
@@ -119,6 +136,15 @@ export function StoreProvider({
   const showMessage = useCallback((msg: string) => {
     setToast(msg);
   }, []);
+
+  const updateTracker = useCallback((write: () => boolean) => {
+    if (!write()) {
+      showMessage('Could not save study progress on this device.');
+      return false;
+    }
+    setTrackerRevision((n) => n + 1);
+    return true;
+  }, [showMessage]);
 
   const clearMessage = useCallback(() => {
     setToast(null);
@@ -207,6 +233,8 @@ export function StoreProvider({
   const value = useMemo<StoreValue>(
     () => ({
       data,
+      tracker,
+      updateTracker,
       driveIndex: initialDriveIndex,
       allResources,
       dark,
@@ -226,6 +254,9 @@ export function StoreProvider({
     }),
     [
       data,
+      tracker,
+      trackerRevision,
+      updateTracker,
       initialDriveIndex,
       allResources,
       dark,
