@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Inter";
+  src: url("/assets/Inter.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Jakarta";
+  src: url("/assets/Jakarta.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pieces";
+  src: url("/assets/Pieces.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --bg: #f6f9f7;
+  --surface: #ffffff;
+  --ink: #102018;
+  --ink-muted: #465a50;
+  --primary: #0a5c36;
+  --primary-container: #dff6eb;
+  --on-primary-container: #0a5c36;
+  --outline: #dce8e1;
+  --pine: #003716;
+  --emerald: #10b981;
+  --hero-eyebrow: #91f4cd;
+  --hero-watermark: rgba(105, 255, 210, 0.14);
+  --hero-btn-bg: #c5f7df;
+  --hero-btn-ink: #003716;
+  --shadow: 0 2px 6px rgba(0, 55, 22, 0.08);
+  --overlay: rgba(10, 32, 24, 0.45);
+  --snackbar-bg: #1c2b24;
+  --snackbar-ink: #f1faf5;
+}
+
+.dark {
+  --bg: #0e1411;
+  --surface: #16201b;
+  --ink: #effbf4;
+  --ink-muted: #a6beb2;
+  --primary: #59e5b1;
+  --primary-container: #174535;
+  --on-primary-container: #59e5b1;
+  --outline: #293f34;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --overlay: rgba(0, 0, 0, 0.65);
+  --snackbar-bg: #e7f6ee;
+  --snackbar-ink: #102018;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-heading {
+  font-family: "Jakarta", "Inter", system-ui, sans-serif;
+  letter-spacing: -0.025em;
+}
+
+.font-pieces {
+  font-family: "Pieces", serif;
+}
+
+.panel-surface {
+  background-color: var(--surface);
+  border: 1px solid var(--outline);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes introFade {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-intro {
+  animation: introFade 700ms ease-out forwards;
+}
+
+@keyframes viewFade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-view {
+  animation: viewFade 200ms ease-out forwards;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, var(--outline) 25%, var(--surface) 50%, var(--outline) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 850ms linear infinite;
+}

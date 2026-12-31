@@ -1,0 +1,4121 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "group": "University",
+      "title": "IIUC website",
+      "description": "News and notices",
+      "url": "https://www.iiuc.ac.bd/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.iiuc.ac.bd",
+      "pinned": false,
+      "asset": "assets/icons/www.iiuc.ac.bd.png"
+    },
+    {
+      "group": "University",
+      "title": "Student Portal",
+      "description": "Results, registration and payments",
+      "url": "https://portal.iiuc.ac.bd/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=portal.iiuc.ac.bd",
+      "pinned": true,
+      "asset": "assets/icons/portal.iiuc.ac.bd.png"
+    },
+    {
+      "group": "Android apps",
+      "title": "Student Dashboard",
+      "description": "Open the Play Store listing",
+      "url": "https://play.google.com/store/apps/details?id=com.blogspot.softlabsja.iiucstudentapp",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=play.google.com",
+      "pinned": false,
+      "asset": "assets/icons/play.google.com.png"
+    },
+    {
+      "group": "Transport",
+      "title": "Live buses",
+      "description": "Bus tracking and seats",
+      "url": "https://transport.iiuc.ac.bd/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=transport.iiuc.ac.bd",
+      "pinned": true,
+      "asset": "assets/icons/transport.iiuc.ac.bd.png"
+    },
+    {
+      "group": "Transport",
+      "title": "Bus schedule",
+      "description": "Routes and departure times",
+      "url": "https://www.iiuc.ac.bd/web/transport-schedule",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.iiuc.ac.bd",
+      "pinned": true,
+      "asset": "assets/icons/www.iiuc.ac.bd.png"
+    },
+    {
+      "group": "Library",
+      "title": "Central Library",
+      "description": "Books and research papers",
+      "url": "https://library.iiuc.ac.bd/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=library.iiuc.ac.bd",
+      "pinned": true,
+      "asset": "assets/icons/library.iiuc.ac.bd.png"
+    },
+    {
+      "group": "Library",
+      "title": "Online services",
+      "description": "Writing tools and e-resources",
+      "url": "https://library.iiuc.ac.bd/library/services",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=library.iiuc.ac.bd",
+      "pinned": false,
+      "asset": "assets/icons/library.iiuc.ac.bd.png"
+    },
+    {
+      "group": "Campus tools",
+      "title": "3D Campus",
+      "description": "Explore the campus in 3D",
+      "url": "https://iiuc-3d-campus.netlify.app/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=iiuc-3d-campus.netlify.app",
+      "pinned": false,
+      "asset": "assets/icons/iiuc-3d-campus.netlify.app.png"
+    },
+    {
+      "group": "Campus tools",
+      "title": "Campus map",
+      "description": "Find your way in 2D",
+      "url": "https://hang-kulung.github.io/2d_college_map/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=hang-kulung.github.io",
+      "pinned": false
+    },
+    {
+      "group": "Campus tools",
+      "title": "Cover Page Studio",
+      "description": "Assignment and lab covers",
+      "url": "https://iiuccoverpage.vercel.app/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=iiuccoverpage.vercel.app",
+      "pinned": true
+    },
+    {
+      "group": "Campus tools",
+      "title": "IIUC Network",
+      "description": "Community tools and bots",
+      "url": "https://iiuc.net/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=iiuc.net",
+      "pinned": false,
+      "asset": "assets/icons/iiuc.net.png"
+    },
+    {
+      "group": "Android apps",
+      "title": "IIUC.NET",
+      "description": "Open the Play Store listing",
+      "url": "https://play.google.com/store/apps/details?id=com.iiuc.net",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=play.google.com",
+      "pinned": false,
+      "asset": "assets/icons/play.google.com.png"
+    },
+    {
+      "group": "Campus tools",
+      "title": "Network archive",
+      "description": "Lost and found, cards and more",
+      "url": "https://iiuc.net/v/5/index.html",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=iiuc.net",
+      "pinned": false,
+      "asset": "assets/icons/iiuc.net.png"
+    },
+    {
+      "group": "Campus tools",
+      "title": "MentorBridge",
+      "description": "MentorBridge dashboard",
+      "url": "https://iiuc-mentorbridge.vercel.app/dashboard",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=iiuc-mentorbridge.vercel.app",
+      "pinned": false
+    }
+  ],
+  "syllabus": [
+    {
+      "title": "CSE four-year syllabus",
+      "url": "https://drive.google.com/file/d/1TBFg65Xs-_CW2-61ymDmCDeTUOueCgUw/view"
+    },
+    {
+      "title": "CSE curriculum overview",
+      "url": "https://drive.google.com/file/d/1SOnpVzGaHpLXdreR82GKjaT7bVc5sTIk/view"
+    }
+  ],
+  "resources": [
+    {
+      "title": "Previous Questions",
+      "url": "https://drive.google.com/drive/folders/1OIFaJFc9fy4ucjeiAeRFk1JIfFCRwlQy",
+      "description": "Exam papers • 1st–5th Semester"
+    },
+    {
+      "title": "Previous Solutions",
+      "url": "https://drive.google.com/drive/folders/1RpukEXT4Jql9KE6SgRQTWmFRHwsPv0P1",
+      "description": "Solved mid & final papers"
+    },
+    {
+      "title": "Teacher's Contact Lists",
+      "url": "https://drive.google.com/drive/folders/1CZmbp9E2RzcF_xToDYStRl5VmBaOEi-M",
+      "description": "Faculty & CGED directories"
+    },
+    {
+      "title": "Index & Cover Page Templates",
+      "url": "https://drive.google.com/drive/folders/1deR8JKkgWV5HR-HgfMjqoWjj_HNkzJJf",
+      "description": "Lab report & assignment covers"
+    }
+  ],
+  "semesters": [
+    {
+      "syllabus": [
+        {
+          "title": "1st Semester midterm syllabus",
+          "url": "https://drive.google.com/file/d/14YwBuAaLMx1D_V8iJgxGgBs0MCWZ45_h/view"
+        },
+        {
+          "title": "1st Semester final syllabus",
+          "url": "https://drive.google.com/file/d/1ceN2gbi2R4CzUUft_1kFzr5lY4eXTHK3/view"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Live Experiment Videos (EEE-1122)",
+          "url": "https://drive.google.com/drive/folders/1gI6cft2KZS2_1UwwxVPWuVe0UFdM3PX8",
+          "description": "3 lab experiment videos"
+        },
+        {
+          "title": "1st Semester Combined Past Questions",
+          "url": "https://drive.google.com/drive/folders/1WMeHdB2cuy198sOA2SDV0hDlcr1enfQ-",
+          "description": "Mid & Final question papers"
+        }
+      ],
+      "courses": [
+        {
+          "code": "CSE-1121",
+          "title": "Computer Programming 1",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "(Final) Problem Solving with C",
+              "url": "https://drive.google.com/file/d/16tvVpTORMNpfHlqvCZHwxRjQJHvt2CHq/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CSE-1121_Topicwise_Pointer_Structure_File_Bitwise_Macro",
+              "url": "https://drive.google.com/file/d/13eUrlrBSFQyS197xvntUhHrG4Arker0L/view",
+              "description": "Doc",
+              "section": "Final"
+            },
+            {
+              "title": "CSE LAB REPORT 2",
+              "url": "https://drive.google.com/file/d/1U4s9sQtxOl9D_awNmhQYEoJ4ptNnIeGI/view",
+              "description": "PDF",
+              "section": "Lab"
+            },
+            {
+              "title": "CUET CP Guideline",
+              "url": "https://drive.google.com/file/d/1iQ6diAUSeABzCkL1LhI0ERtQUog6a8HW/view",
+              "description": "PDF",
+              "section": "General"
+            },
+            {
+              "title": "epdf.pub_schaums-outline-of-programming-with-c",
+              "url": "https://drive.google.com/file/d/1oHkiutP_Fpn_vChq1HqeAfk6ioENGCHP/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "C-Programming-Prev-Mid",
+              "url": "https://drive.google.com/file/d/1EFXtegUxFP5U7KdTrOuYxcqfkPlSnNl9/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-1121 Mid Term Question (Midterm)",
+              "url": "https://drive.google.com/file/d/1t2PBXsIit3U0aWssfqga9c-nimHYm7HU/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-1121-Final-Question",
+              "url": "https://drive.google.com/file/d/1IGXI_hWl4QDyKtKh698XR5jnOf-PsxYm/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "FINAL Q Pattern",
+              "url": "https://drive.google.com/file/d/1sUfybehSXmbDdnGyd7Sj8WQ_apOjN-uY/view",
+              "description": "Image",
+              "section": "Past Questions"
+            },
+            {
+              "title": "FINAL Q Pattern Analysis by Jamil Asad Sir.txt",
+              "url": "https://drive.google.com/file/d/1g_v8Os3DrtvPA00rDI6Ma_u9sfbOlY_P/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "lab pblm link-mid",
+              "url": "https://drive.google.com/file/d/1630hf6BQLM_HjrNlcVv6GH7Py5YNPrEE/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-1121 MID Previous Solutions",
+              "url": "https://drive.google.com/file/d/1mC6T3iRC61lPlnIkQupZdmrcvjrTiNSY/view",
+              "description": "Solution • PDF",
+              "section": "Past Solutions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Programming in C",
+              "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31a8UcMN9-35ghv8qyFWD9_S",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/EjavYOFoJJ0/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAYix9n8t528bvqb7cfgN57TGKrQA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "segment 1 -(part 2)",
+              "url": "https://drive.google.com/file/d/1KKsP2_30aeUcfFRoS3V7AlZf5eveI4Bf/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "segment 1-(part 1 )",
+              "url": "https://drive.google.com/file/d/1VZX3jRd53otfmkdT48_uPg389q3yLCZR/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "segment 2",
+              "url": "https://drive.google.com/file/d/1CxGJzD97Ylxkb7S-JcC5o-dUCgHBqSeg/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "segment 3",
+              "url": "https://drive.google.com/file/d/1GhhIBjD5_LWtAkkXfvwxNbAFWpWczprB/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "segment 4",
+              "url": "https://drive.google.com/file/d/1HaqSfuvLBkNG0jqOO2Wk9wTcwEnVpU6p/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "segment 5",
+              "url": "https://drive.google.com/file/d/1nPT-esuF9_fKsdzm6DyTOiV0DXv7gN0G/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "segment 6 -(part-2)",
+              "url": "https://drive.google.com/file/d/1k8olVDbGuOU5zsXEr6qBu2YwD6_sfmG0/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "segment 6(part-1)",
+              "url": "https://drive.google.com/file/d/1ilh2OQsgXyQRudxku9yB-gw_aTgTYiaC/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "segment-7",
+              "url": "https://drive.google.com/file/d/1XROtyhfYVZMsUEBPjnMKe7XRCGnlk147/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "segment-8",
+              "url": "https://drive.google.com/file/d/1vrnR1rLc9rcU3V2HFnhn9-AHQ0zeVDaj/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "lab 4",
+              "url": "https://drive.google.com/file/d/1LzRXeC5n_PsyFiVW1z-YGos267F2mXJ_/view",
+              "description": "PDF",
+              "section": "Lab"
+            },
+            {
+              "title": "lab_2",
+              "url": "https://drive.google.com/file/d/1zzhNy55lqB78FMH8w46DPREAjPm_RWUq/view",
+              "description": "PDF",
+              "section": "Lab"
+            },
+            {
+              "title": "lab-1",
+              "url": "https://drive.google.com/file/d/1UiBuPIGB52GWH_o85nDM5dT_pbLWgejx/view",
+              "description": "PDF",
+              "section": "Lab"
+            },
+            {
+              "title": "lab-3",
+              "url": "https://drive.google.com/file/d/1WxtfkVLcJwoJbXaNkWoDi_TrExxNyLep/view",
+              "description": "PDF",
+              "section": "Lab"
+            },
+            {
+              "title": "CSE-1121_Lecture_Plan",
+              "url": "https://drive.google.com/file/d/1fs44nZgS9yspDkMKLuuQ4y8b2Dw5iTeI/view",
+              "description": "PDF",
+              "section": "Lecture Plans"
+            }
+          ],
+          "outlines": []
+        },
+        {
+          "code": "CSE-1122",
+          "title": "Computer Programming 1 Lab",
+          "credits": "1.5",
+          "notes": [
+            {
+              "title": "CSE LAB REPORT 2",
+              "url": "https://drive.google.com/file/d/1U4s9sQtxOl9D_awNmhQYEoJ4ptNnIeGI/view",
+              "description": "PDF",
+              "section": "Lab"
+            },
+            {
+              "title": "lab pblm link-mid",
+              "url": "https://drive.google.com/file/d/1630hf6BQLM_HjrNlcVv6GH7Py5YNPrEE/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Programming in C",
+              "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31a8UcMN9-35ghv8qyFWD9_S",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/EjavYOFoJJ0/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAYix9n8t528bvqb7cfgN57TGKrQA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "lab 4",
+              "url": "https://drive.google.com/file/d/1LzRXeC5n_PsyFiVW1z-YGos267F2mXJ_/view",
+              "description": "PDF",
+              "section": "Lab"
+            },
+            {
+              "title": "lab_2",
+              "url": "https://drive.google.com/file/d/1zzhNy55lqB78FMH8w46DPREAjPm_RWUq/view",
+              "description": "PDF",
+              "section": "Lab"
+            },
+            {
+              "title": "lab-1",
+              "url": "https://drive.google.com/file/d/1UiBuPIGB52GWH_o85nDM5dT_pbLWgejx/view",
+              "description": "PDF",
+              "section": "Lab"
+            },
+            {
+              "title": "lab-3",
+              "url": "https://drive.google.com/file/d/1WxtfkVLcJwoJbXaNkWoDi_TrExxNyLep/view",
+              "description": "PDF",
+              "section": "Lab"
+            },
+            {
+              "title": "CSE-1122_Lab_Lecture_Plan",
+              "url": "https://drive.google.com/file/d/1yeY-jC6l9fkwH7_thfsi9la4zRjxYo6j/view",
+              "description": "PDF",
+              "section": "Lecture Plans"
+            },
+            {
+              "title": "CSE-1122_Lab Manual_MSK",
+              "url": "https://drive.google.com/file/d/1KdYSLF1faCFnpZkvJ5tT0ZHSsnjzDPYd/view",
+              "description": "PDF",
+              "section": "General"
+            }
+          ],
+          "outlines": []
+        },
+        {
+          "code": "EEE-1121",
+          "title": "Basic Electrical Engineering",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "Mid_ckt_Math",
+              "url": "https://drive.google.com/file/d/13n0MNzhFumll8_Qxp7L3GiQYoPK2Z3MR/view",
+              "description": "Image",
+              "section": "Midterm"
+            },
+            {
+              "title": "AC Power Analysis Complete Study Sheets V2 (1) (1)",
+              "url": "https://drive.google.com/file/d/1DVbvY_SNl2UjbemF9dqKHpFc_RV9UO20/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "AC_Circuits_Phasors_Exam_Notes-v2 (2)",
+              "url": "https://drive.google.com/file/d/1M7-Z1Ua1g5j_ZQEiYMd2Rpmzku_m5_wd/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "EEE by Abir",
+              "url": "https://drive.google.com/file/d/1EqJGQmONEKTSzt4PnAiehSLq0tY6mllD/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "EEE part-01",
+              "url": "https://drive.google.com/file/d/1bYTbHTvw9MMb8pivO7xqYbneq3t1NuVV/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "EEE Part-02",
+              "url": "https://drive.google.com/file/d/1x_F5apPldWVdhtUjcQin0YskS4qA1eBL/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "EEE Part-03",
+              "url": "https://drive.google.com/file/d/1inIw4bFXDQQq_3Hzkp2od0KIaPRyahpJ/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "EEE Part-04(last) (1)",
+              "url": "https://drive.google.com/file/d/1zx4rbaR7I8MdSfIKYSzcuVpXD7qyH3uJ/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "FINAL Suggestion",
+              "url": "https://drive.google.com/file/d/1_LZZiyrxK6fr0il4lx9lM1reAFrJaCcZ/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "Three-Phase Circuit Systems Complete Study Notes Sheet (1)",
+              "url": "https://drive.google.com/file/d/11QktfTpubNvyKuyq0x5zt5pXGcM0MA6U/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Untitled document (8)",
+              "url": "https://drive.google.com/file/d/18WG-GneF5vwXagkoL971FS2k_t2o0nXd/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Untitled document (9)",
+              "url": "https://drive.google.com/file/d/1G_EwgzthzyBzT9iLJGvO2Jjti0PUeLAL/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Proteus 7.8.exe",
+              "url": "https://drive.google.com/file/d/1a_HvvNYci2aHC-fitbOHlBy14Cg0u_56/view",
+              "description": "PDF",
+              "section": "General"
+            },
+            {
+              "title": "ALEXANDER_SADIKU_Book",
+              "url": "https://drive.google.com/file/d/1QzBnhI9-sIPvHFjJeAVFMCorRlONqQ9G/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "BOYLESTAD_Book",
+              "url": "https://drive.google.com/file/d/1aR--48mltF7xVTrqsnCMi_77iUzdKojK/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "sadiku-practice-problem-solutionpdf_compress",
+              "url": "https://drive.google.com/file/d/1J9Cb9wl0oOzJ1amNG4VIJoLTLgR9Qzsv/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "EEE-1121 Mid Term Question (Midterm)",
+              "url": "https://drive.google.com/file/d/1Or_Xg6rVpEPUwpa9LQdfgmIaTXGo5wfZ/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "EEE-1121-Final-Question",
+              "url": "https://drive.google.com/file/d/1ucn1XRxdCaO7Y5dpwDUZd8Sm4Tx2fL_P/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "EEE-1121 Mid Previous Solutions",
+              "url": "https://drive.google.com/file/d/1o0XwqPy5bWr6IRk6AdH3BT8OWmuQC6gk/view",
+              "description": "Solution • PDF",
+              "section": "Past Solutions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Network Theory",
+              "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgLR-hMp7wem-bdVN1iEhsh",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/NEhH6C7Fzw4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLCO0YcbE_eN3KY7VPsV4cHdLraWTw&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "01. MID Terms & Definition",
+              "url": "https://drive.google.com/file/d/1NnCI-wpuIyb3-vrOZQ2jMCJAGSrodcfx/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "02. MID Basic Laws",
+              "url": "https://drive.google.com/file/d/1WytPdj0fYRnHzvDYOOwfQyB3BzKEG3SR/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "03. MID Network Analysis",
+              "url": "https://drive.google.com/file/d/1AVvNiz8BV3DKwlJdA_aqKVoTReUOHb1s/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "04. MID Network Theorem IIUC_Updated",
+              "url": "https://drive.google.com/file/d/1guPXiAeilJ85aJOrq9v0qODW_QBOCfbV/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "04. MID Network Theorem IIUC_Updated (1)",
+              "url": "https://drive.google.com/file/d/1bQnX3WwpU7o28Vhx9W1ydIKmZoGPo578/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "01. GA Fundamentals of AC Quantities",
+              "url": "https://drive.google.com/file/d/1J8WR4O2cB5O3jxAcQCbjxqVUYLiEu0e1/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "02. GB Phasor",
+              "url": "https://drive.google.com/file/d/1xVAmwuNalELLgs1Nt72d-FJP5saahody/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "03. GA AC Power_updated",
+              "url": "https://drive.google.com/file/d/14pUKHkCSWaO9nXvUA7jksWNxMK8xdkZZ/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "04. GB Three Phase system",
+              "url": "https://drive.google.com/file/d/1zfFY_MyeKlIi3kpmE9-rDjcwQa7fdItd/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "05. GB Filter_updated",
+              "url": "https://drive.google.com/file/d/1fPAWhlrSKfl6SrvPEVTBvqob10j0sb84/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "05.+GB+Filter",
+              "url": "https://drive.google.com/file/d/1x7yDfoMQ4sgaCwgYts4ZvV3Q-T8hRegB/view",
+              "description": "PDF",
+              "section": "Final"
+            }
+          ],
+          "outlines": []
+        },
+        {
+          "code": "EEE-1122",
+          "title": "Basic Electrical Engineering Lab",
+          "credits": "1.5",
+          "notes": [
+            {
+              "title": "EEE-1122 Lab Report Sample by Humaira Afroja",
+              "url": "https://drive.google.com/file/d/11ielAo0vP4ZfZhh4nAfY3BJRQxNiLOd0/view",
+              "description": "PDF",
+              "section": "Lab"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "EEE-1122-Experiment-04",
+              "url": "https://drive.google.com/file/d/1F3xE2zR1skq5oigGfLZoQMgJsaxGYe8C/view",
+              "description": "Lab Experiment Video • MP4",
+              "type": "drive_video",
+              "section": "Lab Experiment Videos"
+            },
+            {
+              "title": "EEE-1122-Experiment-05",
+              "url": "https://drive.google.com/file/d/1r4HPEUi-RNc6Kihz159wlF1InRquxQZn/view",
+              "description": "Lab Experiment Video • MP4",
+              "type": "drive_video",
+              "section": "Lab Experiment Videos"
+            },
+            {
+              "title": "EEE-1122-Experiment-06",
+              "url": "https://drive.google.com/file/d/1GRn3TUjEvyy45iEBLg8_6ORSiqLcbzUR/view",
+              "description": "Lab Experiment Video • MP4",
+              "type": "drive_video",
+              "section": "Lab Experiment Videos"
+            },
+            {
+              "title": "Network Theory",
+              "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgLR-hMp7wem-bdVN1iEhsh",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/NEhH6C7Fzw4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLCO0YcbE_eN3KY7VPsV4cHdLraWTw&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "MATH-1107",
+          "title": "Mathematics I • Differential and Integral Calculus",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "MATH-1107_DMRK Sir",
+              "url": "https://drive.google.com/file/d/1XwBDJnLutv_bF2KgUojqG1pp-gpk5hWK/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "MATH-1107-MID-Rashed-Sir-Notes",
+              "url": "https://drive.google.com/file/d/1_eEVHVsIQUrXIoYarLTDt10Hd90FbG5M/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "MATH-1107(Mid) Q Sheet-2",
+              "url": "https://drive.google.com/file/d/1_ucYXspBqKoD-KiY7iG6hMfG9LCrU6A-/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "MATH-1107 (Final) Q Sheet-3",
+              "url": "https://drive.google.com/file/d/1vwueISo3KvGHpuMNujIdpYipAqfkSbT5/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "MATH-1107-FINAL-Rashed-Sir-Notes",
+              "url": "https://drive.google.com/file/d/1_Ihzi5PtFvCcyYoDMsMBvfbg5eRTFUgG/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "H.K. DASS -Advanced-Engineering-Mathematics",
+              "url": "https://drive.google.com/file/d/1e5KVT846_vr5sXr7eW52WlHJCi9HrPxK/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "MATH-1107 Mid Term Question (Midterm)",
+              "url": "https://drive.google.com/file/d/1XDnvRojB42MFvUXdoht9eYMEEi7TxfQ3/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "Math-1107-Final-Question",
+              "url": "https://drive.google.com/file/d/1oDz-IYgnpxNPG1Z14cXDU6XSUZwyPoVm/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Calculus 1 (Full Length Videos)",
+              "url": "https://www.youtube.com/playlist?list=PLF797E961509B4EB5",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/fYyARMqiaag/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBVGBQ-g9C0wqeYcb2B2JpsZjko-w&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "EULERS THEOREM",
+              "url": "https://drive.google.com/file/d/1GQ285fUN1jAiKjxB01JO3NDYVkWHscTe/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "LECTURE_SHEET_4",
+              "url": "https://drive.google.com/file/d/1EMxLja8DgLUOaOxPuAW060mxqO0RYS7-/view",
+              "description": "PDF",
+              "section": "Final"
+            }
+          ],
+          "outlines": []
+        },
+        {
+          "code": "PHY-1101",
+          "title": "Physics I • Mechanics, Waves, Heat and Thermodynamics",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "compound-pendulum",
+              "url": "https://drive.google.com/file/d/15AQz0pNxUGo4i8bCsFRiWxmvoGTNTm_S/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "concepts_of_physics_by_h.c._verma_volume_1",
+              "url": "https://drive.google.com/file/d/1hsRtWADhmuSokhzuU0DHb0uaLFJunuc_/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "fundamentals-of-physics-textbook",
+              "url": "https://drive.google.com/file/d/1wb1-KjumAXBAQv-xyzcl65RglXakfTCT/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Griffiths - Introduction to quantum mechanics",
+              "url": "https://drive.google.com/file/d/1R5IEQOkPtiIUXB_38R_ZCLdOo1jvo1tG/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Introductory to Quantum Mechanics_MI",
+              "url": "https://drive.google.com/file/d/1G3pavVZtyXF-cFSagovhZXLFH1x7pJaJ/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Math 1st chapter_Rigid body",
+              "url": "https://drive.google.com/file/d/1GMBCX34gmoPoW88CwA8rDjKr_Asshk_K/view",
+              "description": "Image",
+              "section": "Midterm"
+            },
+            {
+              "title": "Math_Chapter-3",
+              "url": "https://drive.google.com/file/d/12UrqQ8pExSdlmkp-pcDWN3Yl2TXx3mWT/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Math_Problems for uncertainty priciple",
+              "url": "https://drive.google.com/file/d/1gg2jLLF4ibcHW9M4h_7NoAS6EgQWhZmJ/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "The Introductory Quantum Mechanics",
+              "url": "https://drive.google.com/file/d/1DDN5INr1sX9NCCcKlhds4w3BU463h1Xs/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "1st Semester final Outline For students",
+              "url": "https://drive.google.com/file/d/1FoOFAe0Z65Rf4Mg5FWADcTt-4mUG-Ehh/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Class test 02 Topic_1st semester",
+              "url": "https://drive.google.com/file/d/1kDbmKb4r6T6SixrRRbjfd94mWg5Td-bk/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CORRECTION of Class test 02 Topic_1st semester",
+              "url": "https://drive.google.com/file/d/1yP4U8otHMgPV7HPnih-DTWuV0wBdcTcY/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "Math Problems_Part-1_PHY_(1st semester)",
+              "url": "https://drive.google.com/file/d/1EroTZKQxg6xmFqe2b4-Wm0gvdqU23pe2/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Mathematical Problems for final exam_1st semester",
+              "url": "https://drive.google.com/file/d/1bYuxJeED2QoKxMAVBl6HgtgpwqKG0JbI/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Phy1101_Final_AllFormula",
+              "url": "https://drive.google.com/file/d/1Yf0hqjD7xFdjQsRy8gC8Q1KE26Si7XfW/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Suggested books for final",
+              "url": "https://drive.google.com/file/d/1jUpwj_k-fUj5HEqBFeCVTdUD7UbgXGMW/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "PHY-1101 Mid Term Question (Midterm)",
+              "url": "https://drive.google.com/file/d/1dlZ8jLnXwITvNprFeUSukm_NOqmf42NQ/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "PHY-1101-Final-Question",
+              "url": "https://drive.google.com/file/d/1b68EUXnxInIWmAiGc7AOMHJ7bEBCfek4/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "Question Pattern Rigid Body & Gravity_MI",
+              "url": "https://drive.google.com/file/d/1xXBpwOHoZ97lS7N-pWVPEnff_hmYzoeJ/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "Solved Problems_ PhyFinal",
+              "url": "https://drive.google.com/file/d/1BaHvXuf3eOSqdBbY-lidBAPjULchebjd/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "PHY-1101 MID Previous Solutions",
+              "url": "https://drive.google.com/file/d/1L6dOEvlcTpvW0BNG4awxrHgEo7gv5ime/view",
+              "description": "Solution • PDF",
+              "section": "Past Solutions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "New Physics Video Playlist",
+              "url": "https://www.youtube.com/playlist?list=PL0o_zxa4K1BU6wPPLDsoTj1_wEf0LSNeR",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/b1t41Q3xRM8/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLDYghE0RmmMaEPjTW7k3ARtbe3zvQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "Ch-2_Compound Pendulum",
+              "url": "https://drive.google.com/file/d/1LahjGqB8P2IgodNeDI95V1cwvlXVZmtA/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "chapter 1",
+              "url": "https://drive.google.com/file/d/1vHQF7gT5_Q1TZYCjfOKacXi9SAjt34Tw/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Chapter 2",
+              "url": "https://drive.google.com/file/d/1MrMn-OZyHUgHCwsDEa8vAhq1TFd7epBF/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Dynamics of Rigid Body",
+              "url": "https://drive.google.com/file/d/1269esaHAvTNfvKq9QCgs_PA98_YcIuf-/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Dynamics of Rigid body - Class Notes_8 feb 2026",
+              "url": "https://drive.google.com/file/d/1LIIEaVGwKf5Au6sShba-HmS5P5xRqnu8/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Dynamics of Rigid Body_IIUC_MI",
+              "url": "https://drive.google.com/file/d/1uwgzZH4gUOCynZJdGZAnUETApYvmvoFZ/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Dynamics of Rigid body(mid term one shot)",
+              "url": "https://drive.google.com/file/d/1ePy_kp4f7agNIB9gu7GacwkCXO48kFqv/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Gravity and Gravitation Exercise by MI Sir",
+              "url": "https://drive.google.com/file/d/1kMgZvvE-11CLB-XAKLvwUYQ74cU4xKrm/view",
+              "description": "Image",
+              "section": "Midterm"
+            },
+            {
+              "title": "Gravity and Gravitational",
+              "url": "https://drive.google.com/file/d/1MKIo4zwn72_B2xUMDz75-F0Hog6coMaB/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Gravity_and_gravitation",
+              "url": "https://drive.google.com/file/d/187IrxhoiNj8EhGyJ8Faj1x5vxLzkE0zN/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Math Problems on Gravity_Ch-2",
+              "url": "https://drive.google.com/file/d/1bkZeByKCorz-LsDO5eIM0bZ7MY6USm7C/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "CHAPTER 7 & 8_Optics",
+              "url": "https://drive.google.com/file/d/1pfPHaLcBwSjm0rGl4jkirrEvGylCv0RS/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Heat & Thermodynamics (Ch-6)",
+              "url": "https://drive.google.com/file/d/1qAnOXngMh5pH5DBgLEJiaWrPwbgx1-Yu/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Optics.PDF(1)",
+              "url": "https://drive.google.com/file/d/1NGehp8XiZ8CRYVw-J24wGsvlEPHe5cgX/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Oscillation Chapter 5",
+              "url": "https://drive.google.com/file/d/1zTMC98tAw_2GbCnQcZH0jYt1JnkfZxSV/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "PHY1101_Lecture of Thermodynamics-1",
+              "url": "https://drive.google.com/file/d/1saa9wiFi6jR0QQ8fj7pICnpk-p1N_Izy/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "thermodynamics",
+              "url": "https://drive.google.com/file/d/1CoDruGpfTxs2RcMbgDFcFiwEOM_lfdge/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Thermodynamics & optics 2 by Abir",
+              "url": "https://drive.google.com/file/d/1DthxtRJdJfrm_k8-a0uDg8JGqRbIf6fk/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Wave",
+              "url": "https://drive.google.com/file/d/1wUduyTnsWFLfT_jhxb5cmzf-57H4K5AG/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Wave_(Ch-4)",
+              "url": "https://drive.google.com/file/d/1yrtQFNPTQlJsuZXGi91eHJbDsvRzhCMI/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Waves & Oscillation-1",
+              "url": "https://drive.google.com/file/d/1UqPvXH1kxPzyZdwawrKAee_Yaw674GfC/view",
+              "description": "PDF",
+              "section": "Final"
+            }
+          ],
+          "outlines": []
+        },
+        {
+          "code": "GEEL-1106",
+          "title": "Advanced English",
+          "credits": "2",
+          "notes": [
+            {
+              "title": "Causative Verb",
+              "url": "https://drive.google.com/file/d/1t27ARhapaJA-GZ_VIu3au7EfwH5BVjYg/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Conditional Sentences",
+              "url": "https://drive.google.com/file/d/1Lw1XWMUX69D1KvuzfLv0iBWjqsNJ_1EI/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "SUBJECT VERB AGREEMENT_Slide",
+              "url": "https://drive.google.com/file/d/1P2AEDf2lnRXRPlv2drPAivilZc6nFPy_/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Business Letter format from Sir",
+              "url": "https://drive.google.com/file/d/1TmltXeQww8Fmoj_hKzKA84aVTDKA3H9C/view",
+              "description": "Doc",
+              "section": "Final"
+            },
+            {
+              "title": "Combining group of sentences",
+              "url": "https://drive.google.com/file/d/1TeL8ulHynu58Y6UZjfvf7aXl3IlOoZ4P/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Common Mistakes",
+              "url": "https://drive.google.com/file/d/1huKdqqq-zp82SmPapWadJOkBaNBGQfdo/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Completing Sentence",
+              "url": "https://drive.google.com/file/d/1swL1ISDPDUv7Ognf5o8CxX_1mlSmdmuk/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Conjunctions",
+              "url": "https://drive.google.com/file/d/1J9d_NUTCQY3uDZtiH63Bynce25u6KJyH/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "Conjunctions_Reference_Sheet",
+              "url": "https://drive.google.com/file/d/1cyOHkQS1cIUMGP-3hx1SS2P0LOpvHAHL/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Examples of Subordinating Conjunctions",
+              "url": "https://drive.google.com/file/d/1Xi_z_KWAEoBJ3ErcBR6REsipPZtTDTY_/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "GEEL-1106-Study-Guide by akhir islam",
+              "url": "https://drive.google.com/file/d/1f07hrHs6HJ7VkW1NdF9QKZokp6V1nFjg/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "IIUC GEEL Final Concept Sheet",
+              "url": "https://drive.google.com/file/d/1l47qx7UyXwvM91TMLT2h4nRFwjYkoFkx/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Linkers & Prepositions_1st_Sem_Final_26",
+              "url": "https://drive.google.com/file/d/16jJoa5GhRvsKeYkTsXlANxHcH0I7KMxH/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "page-1",
+              "url": "https://drive.google.com/file/d/1JLqjFUNJ91lS-sQLz_bwOsd1azZOQWE5/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "page-2",
+              "url": "https://drive.google.com/file/d/17eZ1T14uz9Gat8OltYsv1OsEM55ZaEhq/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "page-3",
+              "url": "https://drive.google.com/file/d/1q0xHilI0kMkZaqDgJ-60ILg1T_lJ1Hnj/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "page-4",
+              "url": "https://drive.google.com/file/d/1-1fJwm6f_C-ueZXNmJbNE_HfnXMDewip/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "page-5",
+              "url": "https://drive.google.com/file/d/1Mf43J-zlYWKU1Z0yFGPsx6dSjIv4tur4/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "page-6",
+              "url": "https://drive.google.com/file/d/1C3CxM_X4RQ2LbZt7TPFhhV1gsaM9WRb0/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "page-7",
+              "url": "https://drive.google.com/file/d/1Yrg_j30WQqw7Yvtmj39kmm0iqjeKtSFA/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "page-8",
+              "url": "https://drive.google.com/file/d/1IrkCGGEzBZkZT-zSlrbaN8sgRF6M48XZ/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "Preposition & conjunction",
+              "url": "https://drive.google.com/file/d/1fk0jqjAqdXSWt_dDPA5E7mZR35FkcurA/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "TOPIC 7",
+              "url": "https://drive.google.com/file/d/1Yohl7A9roFHwp-BZ8fcSEuddRTAo6Vdc/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "TOPIC 9",
+              "url": "https://drive.google.com/file/d/1HTGSIh3W4p32jwcZpBc_SpOUXGbTzdHC/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Writing_Sections_Master_Solutions by anjir",
+              "url": "https://drive.google.com/file/d/1RFBFPVDqzi_gWmceWbI9i7WHiVhyGaRm/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Syllabus",
+              "url": "https://drive.google.com/file/d/1vOD6VDJcIYa-DsMPTr_di_ZZakfQEVVf/view",
+              "description": "Doc",
+              "section": "General"
+            },
+            {
+              "title": "1C_10C_solution_E_L_Tibbitts",
+              "url": "https://drive.google.com/file/d/1hbaP1yZ7Db5RdqEC2MFEjxICuHEdHdPV/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "Exercises in Reading Comprehension by E.L. Tibbitts",
+              "url": "https://drive.google.com/file/d/1zL1vKcu-nxHkdkvkfdTRH8eOrhKxBBgV/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "FINAL Q Pattern",
+              "url": "https://drive.google.com/file/d/1cZ516mXCGXQIARijX6KW8_3p7ZJUFa8z/view",
+              "description": "Image",
+              "section": "Past Questions"
+            },
+            {
+              "title": "GEEL-1106 Mid Term Question (Midterm)",
+              "url": "https://drive.google.com/file/d/1iefkHlg5mHqrSE8J89iw90Cq-TpnkAd0/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "GEEL-1106-Final-Question",
+              "url": "https://drive.google.com/file/d/16nmK5sC_AJUrnA9JYXcdaI5oTNGPQqIr/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "B1-B2 Intermediate Level ENGLISH Course | Complete Grammar",
+              "url": "https://www.youtube.com/playlist?list=PLXmMHVdWuJna5hTAmUgHZZGVTk17l6CFd",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/1lVqOZ4FKQw/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLA3SBLMguFyjV-BhJYiDaXWyE8gbQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "Subject and verb agreement",
+              "url": "https://drive.google.com/file/d/1FmJDTkJENNoBDlHoR52beqS8TNw20iFn/view",
+              "description": "Doc",
+              "section": "Midterm"
+            },
+            {
+              "title": "VOICE",
+              "url": "https://drive.google.com/file/d/1SW26HPXr9FPr7WiaD_DuC1ZYC92OtfoQ/view",
+              "description": "Doc",
+              "section": "Midterm"
+            },
+            {
+              "title": "Collection Letter",
+              "url": "https://drive.google.com/file/d/1wyqToIlB3mi0OXRU9AZd2o828et1_i9Y/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Complain Letter",
+              "url": "https://drive.google.com/file/d/1-X-vckMDvykr2iP-_CHPPVpIm9TGeY8a/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Credit Letter",
+              "url": "https://drive.google.com/file/d/16TReTFuhRkrPPexznr7cxg4DuQxKTtec/view",
+              "description": "PDF",
+              "section": "Final"
+            }
+          ],
+          "outlines": []
+        },
+        {
+          "code": "GEEM-1101",
+          "title": "Text of Ethics and Morality",
+          "credits": "1",
+          "notes": [
+            {
+              "title": "GEEM-1101 Mid Term Question (Midterm)",
+              "url": "https://drive.google.com/file/d/12ULpNZ_QZOGmOualN7ScWR9v93822xz5/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "GEEM-1101-Final-Question",
+              "url": "https://drive.google.com/file/d/1vaU1ibcFxk260qD5wNK4rUgqFtMoXiwn/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "GEEM-1101 MID Previous Solutions",
+              "url": "https://drive.google.com/file/d/151b0Tzg9Nhm8GerPmGfAbpEmKZ-iJ7CJ/view",
+              "description": "Solution • PDF",
+              "section": "Past Solutions"
+            }
+          ],
+          "youtube": [],
+          "sheets": [
+            {
+              "title": "GEEM-1101_Final_Sheet",
+              "url": "https://drive.google.com/file/d/1FYuIKJmIIpOHeW-9ZwKxiS1aniHG5q6U/view",
+              "description": "PDF",
+              "section": "General"
+            },
+            {
+              "title": "GEEM-1101_MID_Sheet_Imp",
+              "url": "https://drive.google.com/file/d/1NJ6XrGYbDuuCs4YuJlaXU0Iyr-yjRwXP/view",
+              "description": "PDF",
+              "section": "General"
+            }
+          ],
+          "outlines": []
+        }
+      ]
+    },
+    {
+      "syllabus": [
+        {
+          "title": "2nd Semester midterm syllabus",
+          "url": "https://drive.google.com/file/d/1ZfOnf3E9ob2NHenn1XI7xdmWnu9jIfYL/view"
+        },
+        {
+          "title": "2nd Semester final syllabus",
+          "url": "https://drive.google.com/file/d/1JxaMMEPzGtF3dgGQIH-d6qOrPRc9GWr2/view"
+        }
+      ],
+      "resources": [
+        {
+          "title": "MDP-1202 Materials & Sessions",
+          "url": "https://drive.google.com/drive/folders/1tLwtbuCWWqPSRg3rFuV7bZ6uTua4OxjA",
+          "description": "Supplemental course sessions"
+        },
+        {
+          "title": "2nd Semester Combined Past Questions",
+          "url": "https://drive.google.com/drive/folders/1rBZ1PF3KLZT_KJo_Dq7Az1cXTVoEi_mE",
+          "description": "Mid & Final question papers"
+        }
+      ],
+      "courses": [
+        {
+          "code": "CSE-1221",
+          "title": "Computer Programming 2",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "C++ (Mid note)-2nd sem",
+              "url": "https://drive.google.com/file/d/1Zd-sbSx3yoqvwuJpvY0KGo2WUFQdeK9b/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "C++ Tutorial",
+              "url": "https://drive.google.com/file/d/1UWToJ5aDVlYKhEjK1-yhbsuSr-SJvqhZ/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "C++ Tutorial 2",
+              "url": "https://drive.google.com/file/d/1E-np_G-OnPoKXnVKWQsSBwtLvZK7pLPQ/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "C221129 Tanvir Islam CPP SP_22 SOLVED",
+              "url": "https://drive.google.com/file/d/1PIObaIxfORYZRU7TPwiNkCyEHyaB6MCd/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Introducing Classes",
+              "url": "https://drive.google.com/file/d/1su4G1KyP7bHo8xy_ybsgjKtygO_thK_E/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "sheet-1",
+              "url": "https://drive.google.com/file/d/1jVz1yqt2s2WfL-VNi4Wf7ZdBs827Ej6k/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "2nd FINAL Au-23 detailed solve",
+              "url": "https://drive.google.com/file/d/1xLUVY2iwZdMhCwXw-LpQUoZ-dweVJbaH/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "2nd FINAL Au-24 detailed solve",
+              "url": "https://drive.google.com/file/d/1IQ9bg5VA6bZATDS0DczYl_He4nSNo-my/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "2nd_FINAL Sp-24 detailed solve",
+              "url": "https://drive.google.com/file/d/1Gwce5lgegcTfXKbVJ71VJwIGQgw9RVtP/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "C++ Lab Sheet 2",
+              "url": "https://drive.google.com/file/d/1SzF-2DCykkfuqpqxdiwqlVQYvNfXIHZ3/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "C++ Lab Sheet 3",
+              "url": "https://drive.google.com/file/d/1tH5cE6hKm3D590j0BsGahLUU_Jcvs9WJ/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "C221129 Tanvir Islam CPP SP_22 SOLVED",
+              "url": "https://drive.google.com/file/d/1zUGAnzk7HLmgoYdYuaor_Meb8j1jFoPB/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Cpp_Operator_Overloading_Segment 4",
+              "url": "https://drive.google.com/file/d/13fz8-Owi_cgKb_K5W2HEe3EDB6BpKrET/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CppKeyPoints",
+              "url": "https://drive.google.com/file/d/1eaZTN38AaLxGNnlO2DLZheNV1vYdzC8k/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CSE_Spring-2022 Solution Full (Hamim)",
+              "url": "https://drive.google.com/file/d/15heVnm60VaGXfDkXtXQCK7P2XJKEsBjO/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CSE-1221 Final AUT22 Solution By EzazC223009",
+              "url": "https://drive.google.com/file/d/1_n_3d8_cXTIlk9NljJLJechYD7ISdNwA/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Inheritance",
+              "url": "https://drive.google.com/file/d/1k7xasK4MaIlELohtmhFIo-1iJxFbafb-/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "OOP",
+              "url": "https://drive.google.com/file/d/11ln7QpscWd9nQhp5rwzjaGpS6GlF1j90/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "OOP FINAL CODE",
+              "url": "https://drive.google.com/file/d/1LIlFhvgB8PFh_NLI6F9UZseXaoZehYMU/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "oop spring 2024 solve",
+              "url": "https://drive.google.com/file/d/1WbBgh5-vVTkAkx9K8CjGqgcXu1YbnGQg/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Operator overloading",
+              "url": "https://drive.google.com/file/d/1ASyvWE19MBbIPOJDKRnNrYPJL_vROJKp/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Revision dao bhai",
+              "url": "https://drive.google.com/file/d/1oHWsCdD9IJompKO6E4FniyDniWq3lvVA/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "SPRING 2022 SOLVE",
+              "url": "https://drive.google.com/file/d/1-EEpskK5jJxwPStDnse3kS3HK8PLf6sM/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Spring23 cpp previous solving-Nazrana",
+              "url": "https://drive.google.com/file/d/1cDlm7HHJ9k57ey0fscd9qgXADcH0eGx6/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CSE Archive IIUC, [Aug 19, 2026 at 11_26]_https_youtu.be_EKAPbYWtaUA_.txt",
+              "url": "https://drive.google.com/file/d/1NBhxhPf4gB_WFEakfNxiv3U9Toi9nI6h/view",
+              "description": "PDF",
+              "section": "General"
+            },
+            {
+              "title": "Teach Yourself C++ ( PDFDrive )",
+              "url": "https://drive.google.com/file/d/13xESAWVWeSnkqixXhB8cZfPbk9gEE9Q8/view",
+              "description": "PDF",
+              "section": "General"
+            },
+            {
+              "title": "CSE-1221 FINAL",
+              "url": "https://drive.google.com/file/d/1uw6Nu-irYNaa6j_TJMtCfCIUZKxQquWa/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-1221 Final Term Question",
+              "url": "https://drive.google.com/file/d/1BYA5FdMDD8EyuEvJQiERofbaPA10B5ZR/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-1221 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1UWtiYlhHgFzOxLfc4bgJqUjnVEtl1GWC/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-1221-MID",
+              "url": "https://drive.google.com/file/d/1I-JkEUQFACByB8WlaIr4gb5XVdvpM3oB/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-1221-MID (Midterm)",
+              "url": "https://drive.google.com/file/d/1ergXZTupemG9fpo3GD35hRowJyZWVCXK/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "lab sheet final",
+              "url": "https://drive.google.com/file/d/17oyU0jt9XgF_cxuY8eZ773-vkyVe__t2/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-1221 MID Previous Solutions",
+              "url": "https://drive.google.com/file/d/13n_NpQmk3bGaBA470CRIqO7d_862uECs/view",
+              "description": "Solution • PDF",
+              "section": "Past Solutions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "C++ Placement Course",
+              "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31YU5Wx1dopka58teWP9aCee",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/oOmbSpOzvYg/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBQZTaJndLHZV6ThuVlNW_cidrojA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "OOP-Seg-1",
+              "url": "https://drive.google.com/file/d/1XiiBrddqluyN4ca19h7e4Sc-b9yMWtGq/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "OOP-Seg-1-MSK",
+              "url": "https://drive.google.com/file/d/11acTTTfgNNUTHbHokgwiXuK2qSmTMN-j/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "OOP-Seg-2",
+              "url": "https://drive.google.com/file/d/1RwXgLuFW6aiBBwWg5publlcgxFwDVr_P/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "OOP-Seg-2-MSK",
+              "url": "https://drive.google.com/file/d/1EU9KR18zG8WR9CHvYJWtrY5eTp7IXDwu/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "OOP-Seg-3",
+              "url": "https://drive.google.com/file/d/1HF16Mk8r8KQiluOPAB_r_n1Z5OLt5l6u/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Seg-1",
+              "url": "https://drive.google.com/file/d/1jSUNUyKbF8k4niCucj19C34BKvnq8T_4/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "seg-2",
+              "url": "https://drive.google.com/file/d/1ffzxuwHczlPnIvCq5wj58KoPcOFfdma4/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "seg-3",
+              "url": "https://drive.google.com/file/d/1pqQvxV42sCpM12cuCsRNcTgGHBhT0NtH/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "OOP-Seg-4",
+              "url": "https://drive.google.com/file/d/1TmZKsQeEgus6Y3D7j9IIA3eIlAsMbBsK/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "OOP-Seg-5",
+              "url": "https://drive.google.com/file/d/1UkSHusH3zFShhG0Dcke63YUyY5Dimz9h/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "OOP-Seg-6",
+              "url": "https://drive.google.com/file/d/1ghcMX_vV6dSulJ2ttHbuIgu74KOoyXld/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "OOP-Seg-7",
+              "url": "https://drive.google.com/file/d/10UZVxdxz3RO6nUcY4dP81wSbSFDx5TNx/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "OOP-Seg-8",
+              "url": "https://drive.google.com/file/d/1pAc-HZkNCbvGu_WKHQgQj-lkubydzyJs/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "seg-4",
+              "url": "https://drive.google.com/file/d/1dWOjoluZgTr0QwVJGu-cvqERMvJI4GfL/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Seg-5",
+              "url": "https://drive.google.com/file/d/1E5VZfeLi3G3a1rOjmes5MZksLUKBS6ob/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "seg-6",
+              "url": "https://drive.google.com/file/d/1eDciiR45YrGgeiHYf1pY5jjnQgqIEuKI/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Seg-7",
+              "url": "https://drive.google.com/file/d/1mcD2LySpAs2yYwXEARRL1O2yhuuKMKGY/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Seg-8",
+              "url": "https://drive.google.com/file/d/1DCowRVSP0Gw-2np_8DXsrQobqSWYM1C1/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Segment-05(slide).pdf_",
+              "url": "https://drive.google.com/file/d/1Q7Y4fZs0nFcmuEcvzXQuBlp6mvUxAPh9/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Segment-4",
+              "url": "https://drive.google.com/file/d/1iKiSwVcpny04bd5N1V-CP7V-DlKNtsx0/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Segment-5",
+              "url": "https://drive.google.com/file/d/1A1vq-SgS9WwCyR-t-ec6T-T6EZ74Db9y/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CSE-1221 Lecture plan",
+              "url": "https://drive.google.com/file/d/16gN616fvQGL-8nJdfFhJfluLGsJlUndz/view",
+              "description": "Doc",
+              "section": "Lecture Plans"
+            }
+          ],
+          "outlines": []
+        },
+        {
+          "code": "CSE-1222",
+          "title": "Computer Programming 2 Lab",
+          "credits": "1.5",
+          "notes": [
+            {
+              "title": "sheet-1",
+              "url": "https://drive.google.com/file/d/1jVz1yqt2s2WfL-VNi4Wf7ZdBs827Ej6k/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "C++ Lab Sheet 2",
+              "url": "https://drive.google.com/file/d/1SzF-2DCykkfuqpqxdiwqlVQYvNfXIHZ3/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "C++ Lab Sheet 3",
+              "url": "https://drive.google.com/file/d/1tH5cE6hKm3D590j0BsGahLUU_Jcvs9WJ/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "lab sheet final",
+              "url": "https://drive.google.com/file/d/17oyU0jt9XgF_cxuY8eZ773-vkyVe__t2/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "C++ Placement Course",
+              "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31YU5Wx1dopka58teWP9aCee",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/oOmbSpOzvYg/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBQZTaJndLHZV6ThuVlNW_cidrojA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "CSE-1222_Lab_Lecture plan",
+              "url": "https://drive.google.com/file/d/16Fj8HFcJP3MRsUY9PaaZx8TmAGIrsNq4/view",
+              "description": "Doc",
+              "section": "Lecture Plans"
+            }
+          ],
+          "outlines": []
+        },
+        {
+          "code": "CSE-1223",
+          "title": "Discrete Mathematics",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "Discrete mathematics (Function)",
+              "url": "https://drive.google.com/file/d/1S6CRVETkCdz9SzZNs01ooIyrl4mKYBKp/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Discrete mathematics (Logic)",
+              "url": "https://drive.google.com/file/d/15UsMhwGu3Bkp_a2yaK8DL3lZr3KDX5Ad/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Discrete mathematics (Set)",
+              "url": "https://drive.google.com/file/d/1YFT9-r1piUh-i51CP2Ub8KqyUNpsAwjb/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "DM (Mid Note)- 2nd sem",
+              "url": "https://drive.google.com/file/d/1uqAZEC3a89r9514danHhCQBZywF_fzoS/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "DM Mid Note By M.A.ABIR",
+              "url": "https://drive.google.com/file/d/16W1_EJYmOgbu4aNYjtHYyrxO_DRfXBTz/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Logic & proofs",
+              "url": "https://drive.google.com/file/d/1Ik61Wo6semHlX4wo1fVn74n_Jy5Iv10A/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Relation",
+              "url": "https://drive.google.com/file/d/1mIaalp4jpi-7G-T0ONH8EVVIeT-KmhJL/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "set theory",
+              "url": "https://drive.google.com/file/d/1SqjiMZVTI0u7KQntu5Zy6KoD24zQPgiG/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Sets",
+              "url": "https://drive.google.com/file/d/1zrm1u0VhATeKSOT9O7Rgs5UsdNkInxTo/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Counting",
+              "url": "https://drive.google.com/file/d/14WB5YFo5KDncViFrfH3PJ6jeRraVjopm/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "counting (DM) (1)",
+              "url": "https://drive.google.com/file/d/1boM_267tB44w8y647D1wlqWlTI96ezzO/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Counting (previous)",
+              "url": "https://drive.google.com/file/d/1zktHZsN1psf0dcwiiLuM1dfMzYRzoAAo/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CSE-1223 Final Note BY M.A.ABIR",
+              "url": "https://drive.google.com/file/d/1VzxfAnKuM-n7ZO9S9b7IsHlys_rkqkK_/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CSE-1223 Syllabus",
+              "url": "https://drive.google.com/file/d/1nLD-n9AJ3v_JD50TfP31bisH72WlSoNd/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "DM (Final note) by Ibte (1)",
+              "url": "https://drive.google.com/file/d/1HASYazzOD9kLmjJOiYZ08O36T5wavvVb/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "DM Final Autumn-24 Solution",
+              "url": "https://drive.google.com/file/d/1ShnI5WOoCkgst-dACW5gzIz6-Ot_Z12E/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "DM Final Chinese Reminder Theorem",
+              "url": "https://drive.google.com/file/d/1kwwGorp2MtNdJQ8Fc64apfHj77Xz2zy9/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "DM Final Rules of Inference",
+              "url": "https://drive.google.com/file/d/1chxdeVkycEn8Hbc7rXQENrpG_709FbA0/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "DM Final Spring-23 Solution",
+              "url": "https://drive.google.com/file/d/1CNuxO-YUdM2OnJCZOs_pbhXYwgtqFgNc/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "DM Final Spring-24 solution",
+              "url": "https://drive.google.com/file/d/1OhZxDJJ4aRxinDFUX4-jbor9lhbdQ32n/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "DM Nayeem Mahmod Sir's Note",
+              "url": "https://drive.google.com/file/d/1e4peITR_1hn-61o20s637WaUcMdp1sKl/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "DM PROBLEM SCEET",
+              "url": "https://drive.google.com/file/d/1FyaTjFLJSZY6PzJ_mS6_qv3Jt1aoT6sV/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "DM Q Solution",
+              "url": "https://drive.google.com/file/d/1tqWSG2urYW_FPYb-1XW2TrMsdWVTYzK1/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Final Autumn-23 Solutionn",
+              "url": "https://drive.google.com/file/d/1Na6j4-AMzw9qOHbIpUo79TTftLrtC_a1/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Graph question solve ^^_^^",
+              "url": "https://drive.google.com/file/d/1dRwCodj_QtMoy-f0Tl_x5qr5q0GpE3GA/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Discrete Mathematics and Its Applications, 7th Edition",
+              "url": "https://drive.google.com/file/d/1AXMa-vkLt4J7E19ImJOcBbQVl_4_MgUW/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "CSE-1223 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1ZVA1qjstIMs5pA42yyTIIzM5rVfECkmL/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-1223-MID (Midterm)",
+              "url": "https://drive.google.com/file/d/1RqU7jlE9_ozvHAZkZ5wiYm0sqZVewUhN/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "DM Exclusive Note Final",
+              "url": "https://drive.google.com/file/d/1npzDUY3nBhmYETL_f4V4noda3F6-kWlv/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "Number Theory_final",
+              "url": "https://drive.google.com/file/d/1HkCgKd01P2i_bPYYvgzbpOUWI6wLhH_p/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "Tree_final",
+              "url": "https://drive.google.com/file/d/1uBHyTgG-LZYWacEOy_SSYiE0827A8qpq/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-1223 MID Previous Solutions",
+              "url": "https://drive.google.com/file/d/1T1qY1Mwrg7uGjAG59-vQQTyANJDrl0Ju/view",
+              "description": "Solution • PDF",
+              "section": "Past Solutions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Discrete Mathematics",
+              "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRhqJPDXcvYlLfXPh37L89g3",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/p2b2Vb-cYCs/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBNLlsK0XDP-VW_BK7i9Pyw1E0HTw&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "1. SET",
+              "url": "https://drive.google.com/file/d/1SYrTsW9BoFei7SBoXDlF0vrBTPJYiUp-/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "1.Rudiments of Set Theory",
+              "url": "https://drive.google.com/file/d/1vGNNiPmHVlMz3m60oqDk6zNjrgpHNl78/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "2. LOGIC",
+              "url": "https://drive.google.com/file/d/1o0wbjO-DEtdgpXryODhRBFpkSTbeMMDl/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "2.Introduction to Logic",
+              "url": "https://drive.google.com/file/d/1gTOTfTPpmtEYjsgXMZYqUntq-bImdcVp/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "3. FUNCTION",
+              "url": "https://drive.google.com/file/d/19ZSG3DFyFXgoAWKT6zhXgoyW45ej-83h/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "3.Further Logic_ Predicate Calculus",
+              "url": "https://drive.google.com/file/d/1j2IFx68HzoAp4eSF7uC0HGWKtptW0Ij1/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "4.Functions",
+              "url": "https://drive.google.com/file/d/1hKR73H7MWT9KzI4s0Te6vlfGmMm6H4dU/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "5.Relation",
+              "url": "https://drive.google.com/file/d/1DMGaiIheD9o-hzxE1g7r0NS0358yVrRj/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Segment 1 (Set)-1",
+              "url": "https://drive.google.com/file/d/14ADXeuCVc_585Invwh6jUhWL7tWqUrUL/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Segment 2 p1 (Prepositional logic)-1",
+              "url": "https://drive.google.com/file/d/108qMvbtAzuWJBEE4jyBkBXKD87aNBiEC/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Segment 2 p2 (Predicate logic)",
+              "url": "https://drive.google.com/file/d/1UuhrYLk2-mkrBiRX49CpWcwFSbUO3bsZ/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Segment 3 p1 (Function)",
+              "url": "https://drive.google.com/file/d/18qPawOCnsdkCvlbBiZeTYj758EPGGnDS/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Segment 3 p1 (Function) (1)",
+              "url": "https://drive.google.com/file/d/1NDHs1qoKrsyptDl8_8xcJ8WDRrfra3Ne/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Graphs",
+              "url": "https://drive.google.com/file/d/1rdVUTFcdFxgqLdYagJ1CwBqfNs94Zrrw/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Mathematical Induction",
+              "url": "https://drive.google.com/file/d/1VlgNTWZWtKwTlAN0JTitJZCoD1UsDEX-/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Segment 6",
+              "url": "https://drive.google.com/file/d/1-vDWYo4dZJssG-m9UXFRu5uoI8cs2-Bx/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CSE-1223_LecturePlan",
+              "url": "https://drive.google.com/file/d/17iam-O9gLQQxeiYL8k-2fXqki0wvkZ5p/view",
+              "description": "PDF",
+              "section": "Lecture Plans"
+            }
+          ],
+          "outlines": []
+        },
+        {
+          "code": "EEE-1221",
+          "title": "Electronics",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "EEE-1221 Assignment Questions",
+              "url": "https://drive.google.com/file/d/10gVY7h5wQ-GMyfGq2b6CP7XqHwgmWXGq/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "EEE-1221 Assignment Solutions",
+              "url": "https://drive.google.com/file/d/18Fkz_a94eCjI_4rcNc0ckt6_FWAwsUO7/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Mid math",
+              "url": "https://drive.google.com/file/d/1Hdz_l6p8tV8yDXc5oAFgsMeFcnjJg320/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "MID_slide_4_diode-clipping-circuits",
+              "url": "https://drive.google.com/file/d/1ApiFCNrVWR_ggwVAHpjB56iEx4m_sG7d/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "2nd final EEE Switching Circuits and Multivibrator",
+              "url": "https://drive.google.com/file/d/1j529yODuJMer-i2_wjZYDBcAe5eMwmeG/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "2nd_Final_EEE_Field Effect Transistor",
+              "url": "https://drive.google.com/file/d/1kplrQgBT9oML1RWckokF8S488J429cZJ/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "BOYLSTED FET",
+              "url": "https://drive.google.com/file/d/153P6Q42C1t5pIkCRbCrlnj3SG-DyOCbq/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "EEE Final Exam Important Math",
+              "url": "https://drive.google.com/file/d/1zDcsXY7j-Mbjx0kCRdEmlgVZrNyyWsck/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "EEE-2 Final Note",
+              "url": "https://drive.google.com/file/d/1KBS6x5Uxl3a6PC0rON3Vgb7gWpkSUklG/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Important Maths",
+              "url": "https://drive.google.com/file/d/164rU5TjzzCOXFV_0iK0JfC5re6QV45yJ/view",
+              "description": "Image",
+              "section": "Final"
+            },
+            {
+              "title": "new slide_Switching_Circuits_Multivibrators",
+              "url": "https://drive.google.com/file/d/1TtNpOG9Pm6_EpBP9GrIS89wn3PxSnn1X/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Switching_Transistors",
+              "url": "https://drive.google.com/file/d/1J4a5YRRIwcTcwLpKqWlSmH1Qj6Y7MTR2/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "BOYLESTAD_Book",
+              "url": "https://drive.google.com/file/d/1ecWXsiuZg8L_woeQDTbZGpSVVH0dLSdv/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "Electronic Devices and Circuit Theory",
+              "url": "https://drive.google.com/file/d/1dtAjCPK_Vw0ZL8fInm02A386xDDQgYe9/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "MOSFET(Boylestad)",
+              "url": "https://drive.google.com/file/d/1jP-z7KXktjovP0dheCIINOWgfNGDBvqW/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "Principle Of Electronics By V.K.Mehta",
+              "url": "https://drive.google.com/file/d/1bS1EGr3he1tC1WwjLxNNN7-_EAyV0ZeB/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "principles-of-electronics-s-chand-v-k-mehta-rohit-mehta",
+              "url": "https://drive.google.com/file/d/1vtqUBoOonJVPAjD3odDoTGw0JOUNlcV2/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "principles-of-electronics-s-chand-v-k-mehta-rohit-mehta (1)",
+              "url": "https://drive.google.com/file/d/1UTMwhnUQFPQZ1a1pdmLcq8InFlY5UJpd/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "EEE-1221 FINAL",
+              "url": "https://drive.google.com/file/d/1h9ChhbGvT848BczX7levO7vN0Yi50-di/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "EEE-1221 Final Term Question",
+              "url": "https://drive.google.com/file/d/1POWDLYKidQ56JX5pa7rg_-Erfiiw1qzn/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "EEE-1221 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1dXRYHUr7y95QfVih8qsx-Pm8DHo_tbfg/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "EEE-1221-MID (Midterm)",
+              "url": "https://drive.google.com/file/d/1u0_jrYuuzDk2uJKXDnZXgF4kSBsmcmrJ/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Analog Electronics",
+              "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRiw-GZRqfnlVIBz9dxrqHJS",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/7jaa1rlW7Ak/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAjSErgEVsGtsWWr4pDDXf0seGRqQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "01. Basic Electronics & Diode",
+              "url": "https://drive.google.com/file/d/1I4eZuVRdfYYePO-cb6-ZGNnzhqXlJovD/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "CH-04 (Atomic Structure)",
+              "url": "https://drive.google.com/file/d/1eL-V0WlHAJBH3QXVo6Mnb8Csva2T6EXa/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "CH-05 (Semiconductor Physics)",
+              "url": "https://drive.google.com/file/d/1dCtgCYqGvB9IlUw8O-DW62ot-AUXK5Nn/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "CH-06 (Diode)",
+              "url": "https://drive.google.com/file/d/11vVYSu3mgvnxbGyBaIvbe_OxI0VXiUUI/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "CH-08 (Transistor)",
+              "url": "https://drive.google.com/file/d/1r0g3d4y5Rbi8ESiPd3-FDyT7HhpyzotH/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "CH-09 (Transistor Biasing)",
+              "url": "https://drive.google.com/file/d/1b-p9KQw76a_KEH2YBd56daMG9th6fBKR/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "MID _Slide3_Bipolar-juncion-transistor",
+              "url": "https://drive.google.com/file/d/1WvM1F7Ypc-WbJReVETFmcbrjzEJ7Xkhs/view",
+              "description": "Slides",
+              "section": "Midterm"
+            },
+            {
+              "title": "MID slide 1",
+              "url": "https://drive.google.com/file/d/1HQ-C4QmFOYWjl94ZPcBKnTk8zmK1MtRN/view",
+              "description": "Slides",
+              "section": "Midterm"
+            },
+            {
+              "title": "MID_Slide2_Rectifier",
+              "url": "https://drive.google.com/file/d/1S5N9ZYSrJtXCQ04d5POTAe8MB6zk7582/view",
+              "description": "Slides",
+              "section": "Midterm"
+            },
+            {
+              "title": "0.EEE except FET",
+              "url": "https://drive.google.com/file/d/1kiWKkls-2dP9VzfXzAel70EVRuargMth/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Astable Multivibrator",
+              "url": "https://drive.google.com/file/d/1zLQCmtZc9RqRO9WSxzf_jzxaeAd0HZ_i/view",
+              "description": "Doc",
+              "section": "Final"
+            },
+            {
+              "title": "CH-13 (Negative Feedback)",
+              "url": "https://drive.google.com/file/d/12UaVz7_UU93_ttLoumcm0_zGhqPcdBU1/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CH-14 (Oscillator)",
+              "url": "https://drive.google.com/file/d/1PtoEgxWpR2ObFzUNc1os7ZHr2KaP70bY/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CH-18 (Solid State Switching, Clipping, Clampping, Multivibrator)",
+              "url": "https://drive.google.com/file/d/1c0_EZMUFP4EBbRzhLpWXxkGkInOVE4KL/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CH-19",
+              "url": "https://drive.google.com/file/d/1gXeq8jdUKtrXN2DMOqSBzVpK7lo8tBNk/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CH-19 (FET)",
+              "url": "https://drive.google.com/file/d/1TenRsLcFX8al9g8lYSv1BH-DJWuPgrVP/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "ch-62(Feedback)",
+              "url": "https://drive.google.com/file/d/1lbeFCmXZ4HqcO-rXsOUmKpo6EQpi0qxE/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "ch-65(Oscilator, Multivivrator, Schmitt Trigger)",
+              "url": "https://drive.google.com/file/d/12axFVk07z1gm-a-KFOFQL8KObQ0Rsbx1/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CHAPTER 13 & 14",
+              "url": "https://drive.google.com/file/d/1M0Blq4S4VcnOsvyTkpaQU4wo0i_Es6zF/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CHAPTER 18",
+              "url": "https://drive.google.com/file/d/1o7d4EobXgkAXGl8hfB7QJz_CZeushIk5/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Feedback_Amplifiers",
+              "url": "https://drive.google.com/file/d/1JgK-Sd7fbVVUPZnOMC8TljEKuAMk0kMP/view",
+              "description": "Slides",
+              "section": "Final"
+            },
+            {
+              "title": "Feedback_Amplifiers (1)",
+              "url": "https://drive.google.com/file/d/12ip359IeuH-W6F3kv6Sp61r3vSQr5gdb/view",
+              "description": "Slides",
+              "section": "Final"
+            },
+            {
+              "title": "FET",
+              "url": "https://drive.google.com/file/d/1IRkEoOMqRJR75BRZU7PBmBpYhgXRi0xI/view",
+              "description": "Slides",
+              "section": "Final"
+            },
+            {
+              "title": "Half Wave rectifier",
+              "url": "https://drive.google.com/file/d/15npteVcRrR0o6ih3W-FvppQg9x8JxpjU/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Half Wave rectifier-1",
+              "url": "https://drive.google.com/file/d/1w8bESpzTVchd_B7EoiG--c0R1dPFRkWo/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Half Wave rectifier-2",
+              "url": "https://drive.google.com/file/d/1ANvCpqBDI8NRYTeGyJlBJX59egdn4e0F/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "MOSFET & JFET INTRO",
+              "url": "https://drive.google.com/file/d/1EPU8jpyfX5zZYDjjquAflXkjekX48xRx/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Nonlinear Circuit Applications",
+              "url": "https://drive.google.com/file/d/10MZcHxkYwauSyFmJ94IGkoCgVVyzAVx2/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Nonlinear Circuit Applications(1)",
+              "url": "https://drive.google.com/file/d/1KEjbN15ihioXTt1j6W7JekWkchH8R3oZ/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Oscillators_Final",
+              "url": "https://drive.google.com/file/d/1H-xVq1FzAuX6b4XzNho4VWBZ0D5BUx3c/view",
+              "description": "Slides",
+              "section": "Final"
+            },
+            {
+              "title": "EEE1221_Lecture_plan",
+              "url": "https://drive.google.com/file/d/1MF399yYmP4hz7Nz1AL7iCCTft_rsCHJ-/view",
+              "description": "PDF",
+              "section": "Lecture Plans"
+            }
+          ],
+          "outlines": [
+            {
+              "title": "Course Outline",
+              "url": "https://drive.google.com/file/d/1X9pp1EfVOW_ZbinPLAAWMCam1K56f54f/view",
+              "description": "Image",
+              "section": "Syllabus & Outlines"
+            },
+            {
+              "title": "EEE-1221_Mid_Outline",
+              "url": "https://drive.google.com/file/d/1ZZh70A4NzsKmpGa5zfFFpNtQKFT755ti/view",
+              "description": "PDF",
+              "section": "Syllabus & Outlines"
+            }
+          ]
+        },
+        {
+          "code": "EEE-1222",
+          "title": "Electronics Lab",
+          "credits": "1.5",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Analog Electronics",
+              "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRiw-GZRqfnlVIBz9dxrqHJS",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/7jaa1rlW7Ak/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAjSErgEVsGtsWWr4pDDXf0seGRqQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "V-I Characteristics of PN Junction Diode - Lab Manual",
+              "url": "https://drive.google.com/file/d/1PiOSRc59uhKORVRS1bDrdhYMIp-btSqL/view",
+              "description": "PDF",
+              "section": "Lab"
+            },
+            {
+              "title": "V-I Characteristics of Zener Diode - Lab Manual",
+              "url": "https://drive.google.com/file/d/1JwgK2J1_vnYWFn7xirYKibGj_pFg4kRl/view",
+              "description": "PDF",
+              "section": "Lab"
+            }
+          ],
+          "outlines": []
+        },
+        {
+          "code": "MATH-1207",
+          "title": "Mathematics II • Geometry and Differential Equations",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "(Math 1207)_Notes_By_Arian",
+              "url": "https://drive.google.com/file/d/1xTAtRohAtoj0svqGOM01jjSevElTy6WT/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "MATH-1207 (Mid) by MRI",
+              "url": "https://drive.google.com/file/d/15Ds7dLMsCgRrxh9JNXVKQ_shPHiuHTad/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "MATH-1207 Mid Full Notes C253159 Rashed Sir",
+              "url": "https://drive.google.com/file/d/1ZQ-ouhF52S9pRGS4Z0GVIxua9TSIQPM_/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "MATH-1207 (Final)",
+              "url": "https://drive.google.com/file/d/1tMtF6RgVujMV4uXIgGA24uTN7Om0GFwa/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Formula (MATH-1207) by MRI",
+              "url": "https://drive.google.com/file/d/1SwAN_nxmnupRlLKQgZqvP8eV7qgdxapw/view",
+              "description": "PDF",
+              "section": "General"
+            },
+            {
+              "title": "all-math-formulas-hsc-book-by-humaira-afroja",
+              "url": "https://drive.google.com/file/d/1B_K8cP62sORpe55SsJPq31pCrEklRqEr/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "Book-AbuYousuf-Ordinary-Differential-Equation-ODE-Abu-Yousuf",
+              "url": "https://drive.google.com/file/d/1LtqMPt-xs3P7O6XO8yXGOk1AMpX2J5FR/view",
+              "description": "PDF",
+              "section": "Reference Books"
+            },
+            {
+              "title": "MATH_1207_MRI_MID_math_questions-by-humaira-afroja",
+              "url": "https://drive.google.com/file/d/1kgLzWfXti4K2zwOfzKpiLzFWIYnFrjxm/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "MATH-1207 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1aH2kAlCHkKIuUDn2_mwdw_AkTu5BhcNP/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "MATH-1207-MID (Midterm)",
+              "url": "https://drive.google.com/file/d/1QB0XBStbsqUX2-oFMJnC56FDDXjhzrmO/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Differential Equations",
+              "url": "https://www.youtube.com/playlist?list=PLDesaqWTN6ESPaHy2QUKVaXNZuQNxkYQ_",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/xf-3ATzFyKA/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLCeDBfmDQWkEFWqX8qwjNs_z8FqDg&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "Change of axes 2DG",
+              "url": "https://drive.google.com/file/d/1OD_dvdwPSbXeSEhj1FlazRxdk5lQ-NKS/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Homogeneous Second Degree Equation 2DG",
+              "url": "https://drive.google.com/file/d/1MXwMkoTlzSoQsFpSuiusYZdCk1LLhgbw/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Nature of general Equation of Second Degree",
+              "url": "https://drive.google.com/file/d/1JRYYl8fo_yZT4GTGCHmpbMtMnMj8RuDW/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Pair of Straight Line",
+              "url": "https://drive.google.com/file/d/19LDXXQFajtaREtseMxOPkKAl3SFVrLDe/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Tetrahedron 3DG",
+              "url": "https://drive.google.com/file/d/1n_C0kEn4q-FmDKO2TpkaOVlXAy6WzYkD/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Application of DE",
+              "url": "https://drive.google.com/file/d/1B96aYxc-p9VQ-UoMXDwE2BWIEkMFYo6o/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Bessels DE",
+              "url": "https://drive.google.com/file/d/1gx76mcFsEghVtPW9B2nlf5oFDMU3rcf5/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Charpit's Method",
+              "url": "https://drive.google.com/file/d/1Ccni4SHy9HUw61Z04U-dYwIVM39wvoc7/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Method of Undetermined coeffficients",
+              "url": "https://drive.google.com/file/d/1JJerBmxGOXXvZCJKDDQ66CA8lZVnxs_u/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Nature of general Equation of Second Degree",
+              "url": "https://drive.google.com/file/d/1A9utT1bDW3fjqI6l2nWfGTcOVmrSn--D/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "PDE Lagrange Method",
+              "url": "https://drive.google.com/file/d/1Moc9ZMzcBJVEik-Br-A1suky63HovQXw/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "2026_AT_MATH_1207_Lecture Plan",
+              "url": "https://drive.google.com/file/d/1Kdf8WQy1l3dqqVtwcZuhW8gqOdlo5Mm4/view",
+              "description": "PDF",
+              "section": "Lecture Plans"
+            }
+          ],
+          "outlines": []
+        },
+        {
+          "code": "PHY-1201",
+          "title": "Physics II • Electromagnetism, Optics and Modern Physics",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "Electricity_Math solution",
+              "url": "https://drive.google.com/file/d/1r146sPyjkSt83Wpdc1QFA-amt4gs-cTr/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "imp-problems",
+              "url": "https://drive.google.com/file/d/1oosxF2V4dFY4iiBjnQWlpYJ-MDCpT215/view",
+              "description": "Image",
+              "section": "Midterm"
+            },
+            {
+              "title": "Magnetism_theory+math",
+              "url": "https://drive.google.com/file/d/1yijCQf7Bs_462ud8zBPQhOGLFPfnu19V/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "photo_6080241740909581166_x",
+              "url": "https://drive.google.com/file/d/11MYCFcAE1xSXpqe7aXHFIDbU_1bzGA8n/view",
+              "description": "Image",
+              "section": "Midterm"
+            },
+            {
+              "title": "photo_6087121891970716526_y",
+              "url": "https://drive.google.com/file/d/1UHhQF_UfKGVq6hM2Wj-tFmVsuqZLpkpe/view",
+              "description": "Image",
+              "section": "Midterm"
+            },
+            {
+              "title": "2ndPhyFinal_ModernPhy",
+              "url": "https://drive.google.com/file/d/1przddEPuaU2ekbQHEPeztbTNVOwE8OEt/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "2ndPhyFinal_Radioactivity",
+              "url": "https://drive.google.com/file/d/1vV_bb3TJQwilbThSVjOFuVKBx8an4Pv5/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "2ndPhyFinal_Relativity",
+              "url": "https://drive.google.com/file/d/1byAK0U-d9y0JcSOiajRfdNW4lLurzOnP/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "2ndPhyFinal_Struc.OfMatter",
+              "url": "https://drive.google.com/file/d/1_BmmxCYVIwA5CcMjvYfJZC8iAtGsdR79/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Assignment_2nd_Semester",
+              "url": "https://drive.google.com/file/d/1YW9ghMR9LjqODyZN8s5zY_qHEPheUR2s/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Related Math Problem",
+              "url": "https://drive.google.com/file/d/1CiXiJDygAqtV-Vbj377w6DAfqXQPLDQH/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "PHY-1201 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1V1FgIGl_oP9vNiFEZjxwcRiZZnoW47bs/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "PHY-1201-MID (Midterm)",
+              "url": "https://drive.google.com/file/d/1EoGOSxqHa1SFCq8SGGeEAPGzJ_N_H3j5/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "Physics math All_Final",
+              "url": "https://drive.google.com/file/d/1jXgysk4NOMNb0LSUUu75eC80ennMZ6gs/view",
+              "description": "PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "8.02x - MIT Physics II: Electricity and Magnetism",
+              "url": "https://www.youtube.com/playlist?list=PLyQSN7X0ro2314mKyUiOILaOC2hk6Pc3j",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/rtlJoXxlSFE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLDnARzgP7BOacZCQrfp3U1gKtMnfQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "Alternating Current",
+              "url": "https://drive.google.com/file/d/15uYRqaDlJiabpL4DTtPLmdQPU-gekYNM/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "chap-1(Alternating Current)",
+              "url": "https://drive.google.com/file/d/1ac9yZDM4xH-lZEQvZDBF-708z4EF3BPo/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Charge___Matter",
+              "url": "https://drive.google.com/file/d/1UGp4WGR4Nq55Igh0MjavP8mDRKLYcSpj/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Electricity & Magnetism",
+              "url": "https://drive.google.com/file/d/1o6neu7qveLIuIX_IaS2JBv56Cin5zU9k/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "R-C_Circuit",
+              "url": "https://drive.google.com/file/d/1u-FFu7H1oJArrxisW-kA4LBfxYp2bb-h/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "R-C_Circuit_2",
+              "url": "https://drive.google.com/file/d/1y1BebqB3MV2nHAHf4y-8u9hfXFWQ5zfx/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "Defects & Bond in Solid_(ch-5)",
+              "url": "https://drive.google.com/file/d/1RTpjMXP8HN32hOAWAKD50Y0pDuz_O6kX/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Defects___Bonds_in_Solid",
+              "url": "https://drive.google.com/file/d/1gXXmQYZii0eGUFkrYW1hFmWIT3_lyI4E/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Modern Physics (Chapter-7)",
+              "url": "https://drive.google.com/file/d/1qNmq_UFRbtVh0YVa2BL9gdkPQCS97Z3V/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Modern_Physics_SP_17",
+              "url": "https://drive.google.com/file/d/1yS-WEYhjJtrbuSpSwpCNudbh5t9CxK__/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Radioactivity (Ch-8)",
+              "url": "https://drive.google.com/file/d/1fiKlx3sT5OqA5OIVrkYwcVae9vJ6kxJf/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Radioactivity..",
+              "url": "https://drive.google.com/file/d/1aqpxcu2HxhCuhz9sH7v9f0xQOdEMvkc1/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Relativity_SP_17",
+              "url": "https://drive.google.com/file/d/1NPhq6ODzH1daKlSJrNz3O0rsaaBlq1OH/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Relativity- (chapter-6)",
+              "url": "https://drive.google.com/file/d/1XViU7nDKdapXCKeixCOvvLGKG9M1Oxyy/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Solid_state_physics_AU_17_",
+              "url": "https://drive.google.com/file/d/1d_y6uZXcwkGrYgfu0XekHKF1gh65M8ZL/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Solid_state_physics_SP_17",
+              "url": "https://drive.google.com/file/d/1J2yxs95Wht0Dv1MOHTWNpV0ZqWwlh9Cu/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Structure of matter (ch_4)",
+              "url": "https://drive.google.com/file/d/14wHwjSCdk07VHa09Rlk5GVlJpqT4mL3j/view",
+              "description": "PDF",
+              "section": "Final"
+            }
+          ],
+          "outlines": [
+            {
+              "title": "Topic outline_Final Exam_2nd",
+              "url": "https://drive.google.com/file/d/1C5t3j2wKOi7yMZI0hI6qTVLdlvhM3Lxy/view",
+              "description": "PDF",
+              "section": "Syllabus & Outlines"
+            }
+          ]
+        },
+        {
+          "code": "PHY-1204",
+          "title": "Physics II Lab",
+          "credits": "1.5",
+          "notes": [
+            {
+              "title": "Physics_Laboratory_Manual",
+              "url": "https://drive.google.com/file/d/1Lr9CXASWF3AIlX7E0RZkNDfaXj2BZcsm/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "PHY-1204-Lab-Report-Sample",
+              "url": "https://drive.google.com/file/d/1rL7UwQ7rHIYk1xHcdcJ962EnPb4NjBnD/view",
+              "description": "PDF",
+              "section": "Lab"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "8.02x - MIT Physics II: Electricity and Magnetism",
+              "url": "https://www.youtube.com/playlist?list=PLyQSN7X0ro2314mKyUiOILaOC2hk6Pc3j",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/rtlJoXxlSFE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLDnARzgP7BOacZCQrfp3U1gKtMnfQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-1230",
+          "title": "Competitive Programming 1",
+          "credits": "1",
+          "notes": [
+            {
+              "title": "sheet 1",
+              "url": "https://drive.google.com/file/d/1ot9hDPvG9KE7gJ-pGfIg6PRkvPrXFr8d/view",
+              "description": "PDF",
+              "section": "Midterm"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Competitive Programming/DSA Course | Hindi",
+              "url": "https://www.youtube.com/playlist?list=PLauivoElc3ggagradg8MfOZreCMmXMmJ-",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/OMcxQ3IY-qc/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLDOoX2AEC7m-oyugQmdRs-T_ur4TA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [
+            {
+              "title": "Arrays & Strings",
+              "url": "https://drive.google.com/file/d/1pgwOl7vQ4Pr-FrJ6xddU-cEGMSXS-Y1E/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Number_Theory",
+              "url": "https://drive.google.com/file/d/1GcaflVLP3r7RgLl0ui6-XxRER0-TogP6/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Sorting_Searching",
+              "url": "https://drive.google.com/file/d/1kWnfNTW5rB_kRRelbt1bkYko8X6jRyF_/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "CSE-1230 Lab Manual",
+              "url": "https://drive.google.com/file/d/1IqQTlcL4A9BvEQGrF6lToh8-_enVKszG/view",
+              "description": "PDF",
+              "section": "Lab"
+            }
+          ],
+          "outlines": []
+        },
+        {
+          "code": "GEED-1201",
+          "title": "Basic Principles of Islam",
+          "credits": "2",
+          "notes": [
+            {
+              "title": "GEED-1201 Hand Notes",
+              "url": "https://drive.google.com/file/d/1viMFJ_phNxon82Uavl3hgn6rysPjQ7RD/view",
+              "description": "PDF",
+              "section": "General"
+            },
+            {
+              "title": "URED-1201 BY ISHN",
+              "url": "https://drive.google.com/file/d/11GgJSsyN0aji_zk3F-Wg3sXdGuQMZfUi/view",
+              "description": "PDF",
+              "section": "General"
+            },
+            {
+              "title": "GEED-1201 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1kMWMeDZZWuGEZRU3onUeCGCuE_TisZcD/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "GEED-1201-MID (Midterm)",
+              "url": "https://drive.google.com/file/d/1LUTbIcziQ8_HpLEvo2YMr8AknpiQHC0n/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "GEED-1201 MID Previous Solutions",
+              "url": "https://drive.google.com/file/d/1H_LPNaa0vBRWAvg-ltC4kJsUVHwAV7-O/view",
+              "description": "Solution • PDF",
+              "section": "Past Solutions"
+            }
+          ],
+          "youtube": [],
+          "sheets": [
+            {
+              "title": "GEED-1201 MID Lecture Sheet",
+              "url": "https://drive.google.com/file/d/1DcD2sBvH79n1uQkfIYXfp2e_d2axSkKv/view",
+              "description": "PDF",
+              "section": "Midterm"
+            },
+            {
+              "title": "GEED-1201 Final Lecture Sheet",
+              "url": "https://drive.google.com/file/d/1M8KJvD7eyq4bTWMySlqI3Usu-QEHo56V/view",
+              "description": "PDF",
+              "section": "Final"
+            },
+            {
+              "title": "Conditions of Ibadah",
+              "url": "https://drive.google.com/file/d/1gDyh2mif_XT_Jy9O34oK6iA4GXtb9wco/view",
+              "description": "PDF",
+              "section": "General"
+            },
+            {
+              "title": "Meaning of Ibadah",
+              "url": "https://drive.google.com/file/d/1czA4njrta9ojM1flEvfnYo5PRf26Yb1a/view",
+              "description": "PDF",
+              "section": "General"
+            }
+          ],
+          "outlines": []
+        }
+      ]
+    },
+    {
+      "syllabus": [],
+      "resources": [],
+      "courses": [
+        {
+          "code": "CSE-2321",
+          "title": "Data Structures",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CSE-2321 Final Term Question",
+              "url": "https://drive.google.com/file/d/1wnHeU2FZvbHoNZsA8zpzSLHX_Oz7R9hi/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-2321 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/1NJgFZZ6CPyDsiEh3-TP9tDEdKFCmBhHc/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Data Structures and Algorithms",
+              "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31bbKJzrsKfMpo_grxuLl8LU",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/AT14lCXuMKI/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBVdclhoAT4jULJvtIEC16meFyqZA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-2322",
+          "title": "Data Structures Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Data Structures and Algorithms",
+              "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31bbKJzrsKfMpo_grxuLl8LU",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/AT14lCXuMKI/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBVdclhoAT4jULJvtIEC16meFyqZA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-2323",
+          "title": "Digital Logic Design",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CSE-2323 Final Term Question",
+              "url": "https://drive.google.com/file/d/1-zOMspjosCgynYPsjG7jt2l_gUKzfoPg/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-2323 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/168lc-F17UbwpIVcklOoJ63OXfecTJdVD/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "undefined",
+              "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRjMH3mWf6kwqiTbT798eA0M",
+              "type": "playlist",
+              "thumbnail": "",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-2324",
+          "title": "Digital Logic Design Lab",
+          "credits": "1.5",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "undefined",
+              "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRjMH3mWf6kwqiTbT798eA0M",
+              "type": "playlist",
+              "thumbnail": "",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "MATH-2307",
+          "title": "Mathematics III",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "MATH-2307 Final Term Question",
+              "url": "https://drive.google.com/file/d/1NFq6ubO5HOrPorkI0LvLXVSHl8gmguIU/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "MATH-2307 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/1QuX7b38MG-PWwgFKVZxBAW36Xvew-vUQ/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Gilbert Strang lectures on Linear Algebra (MIT)",
+              "url": "https://www.youtube.com/playlist?list=PL49CF3715CB9EF31D",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/ZK3O402wf1c/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBqZqY76Fyr1kOa0dt8plJpBfjwgg&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "STAT-2311",
+          "title": "Probability and Statistics",
+          "credits": "2",
+          "notes": [
+            {
+              "title": "STAT-2311 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1qd-1glqMV1UOX1ZBQqR9mQuvDJTfIdXg/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "STAT-2311 Mid Term Question (Midterm)",
+              "url": "https://drive.google.com/file/d/1rRVLTOWyl45fA_N5JGmSD4jdTeis4dkn/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Probability and Statistics (Complete Playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiFjZP4z1_3Kr3m3J5wu5Q8V",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/Q_u3Lt5AV3c/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAH0zzV2lq0wX7OkSCkgjiX_V96fw&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CHEM-2301",
+          "title": "Chemistry",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CHEM-2301 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1JsiyCE6C_-W7QesOqq8SSpW6p14nlU6o/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CHEM-2301 Mid Term Question (Midterm)",
+              "url": "https://drive.google.com/file/d/1M04iJBPOea5lXy0ufRc63IrlfVLZYxBp/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "RGPV Engineering Chemistry B.Tech 1st Year | Complete Lectures, Notes & Syllabus",
+              "url": "https://www.youtube.com/playlist?list=PL7IhposCM6bVt3xn0pU8ZjnATp9YsFXOt",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/tEYMBxvzu8M/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLD4bhq-BbEHlX51ItRQXooHtariPw&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-2340",
+          "title": "Software Development 1",
+          "credits": "2",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "GEED-2302",
+          "title": "Sciences of Quran and Hadith",
+          "credits": "1",
+          "notes": [
+            {
+              "title": "GEED-2302 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1z3Pee94IHtUJGPYFFX_W2Y9RX9fhwo_V/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "GEED-2302 Mid Term Question (Midterm)",
+              "url": "https://drive.google.com/file/d/1foTOV8cOngv3O47GW2IFhkpbtCVTGQsX/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        }
+      ]
+    },
+    {
+      "syllabus": [],
+      "resources": [],
+      "courses": [
+        {
+          "code": "CSE-2421",
+          "title": "Computer Algorithms",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CSE-2421 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1Z_HeL31CN8_q8FcdCOBqg2-AMgLoG0gM/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-2421 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/1JLSTT1-aNdlUxKEBWnH3Ml6zDoy61dbl/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Design and Analysis of Algorithms(DAA)",
+              "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31ZTn2P9vF02bkb3SC8uiUUn",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/9mjGoOBy8vs/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLC3zzPTvazeTt_TV53xU39aptf0ww&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-2422",
+          "title": "Computer Algorithms Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Design and Analysis of Algorithms(DAA)",
+              "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31ZTn2P9vF02bkb3SC8uiUUn",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/9mjGoOBy8vs/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLC3zzPTvazeTt_TV53xU39aptf0ww&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-2423",
+          "title": "Database Management Systems",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CSE 2423 Final Term Questions",
+              "url": "https://drive.google.com/file/d/11uTfk13pn85v-UPRddodD0GknS8oCGEL/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-2423 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/1UuPRpbUgREmdsqfx7lcrDKDj2SG_4bmK/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "DBMS (Database Management system) Complete Playlist",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/kBdlM6hNDAE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLABKIwBfY85Bs9mQWZepHBSy-PKMg&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-2424",
+          "title": "Database Management Systems Lab",
+          "credits": "1.5",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "DBMS (Database Management system) Complete Playlist",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/kBdlM6hNDAE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLABKIwBfY85Bs9mQWZepHBSy-PKMg&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-2427",
+          "title": "Theory of Computation",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CSE-2427 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/10Oyl8e4KCFkNux9fJXqDuGLE3rx0WsFm/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-2427(TOC) Final Term Questions",
+              "url": "https://drive.google.com/file/d/1sBOWnpxU0hA6aKBMq2ZvsrtBhMksPi1d/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "TOC(Theory of Computation)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiFM9Lj5G9G_76adtyb4ef7i",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/XslI8h7cGDs/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLCm4fIdooH6gvCWbY3KdlITQLGIIA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "MATH-2407",
+          "title": "Mathematics IV",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "MATH-2407 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1D8pmgLeme7aSI3g-06x3tsNbYZVQne7H/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "MATH-2407 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/1aYR_tO7oFmay1wcHnB_VlACtVWKyzQiQ/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Engineering Math: Crash Course in Complex Analysis",
+              "url": "https://www.youtube.com/playlist?list=PLMrJAkhIeNNQBRslPb7I0yTnES981R8Cg",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/_mv0q7-WF4E/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBZd2-ptGsRVrS_iO-nadH_BZ9DWQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "EEE-2421",
+          "title": "Electrical Drives and Instrumentation",
+          "credits": "2",
+          "notes": [
+            {
+              "title": "EEE-2421 Final Term Question",
+              "url": "https://drive.google.com/file/d/1tDZ6Uy-08GMc4i1WZaxtuAv8K-eeI6LK/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "EEE-2421 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/1tstlUvT5uoaCFnrrvmIO1oUh-5Lk_XKA/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "EEE-2422",
+          "title": "Electrical Drives and Instrumentation Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "ME-2412",
+          "title": "Engineering Drawing Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-2430",
+          "title": "Competitive Programming 2",
+          "credits": "1",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Competitive Programming/DSA Course | Hindi",
+              "url": "https://www.youtube.com/playlist?list=PLauivoElc3ggagradg8MfOZreCMmXMmJ-",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/OMcxQ3IY-qc/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLDOoX2AEC7m-oyugQmdRs-T_ur4TA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "GEBL-2401",
+          "title": "Bengali Language & Literature",
+          "credits": "2",
+          "notes": [
+            {
+              "title": "GEBL-2401 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1G215Glxo1bVbZolrDnlvPog85AXnbgom/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "GEBL-2401 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/1mea4DYaoa-lCu94kj33xpfMZaKeWDzN3/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "GEHE-3601",
+          "title": "History of the Emergence of Bangladesh",
+          "credits": "2",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        }
+      ]
+    },
+    {
+      "syllabus": [],
+      "resources": [],
+      "courses": [
+        {
+          "code": "CSE-3521",
+          "title": "Computer Architecture",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CSE-3521 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1CQvyO01fYEQTGPv4dNy8-LrQod_pn86-/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-3521 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/1dpK4273-NBmlz1HkItShP4E4nOEfwrrV/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Computer Organization and Architecture (Complete Playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/L9X7XXfHYdU/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAQ5O96WZE_SaCOm096eSP3JFzb0Q&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3523",
+          "title": "Microprocessors, Microcontrollers and Embedded Systems",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CSE-3523 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1vKdecenvAeTy0x1YXZohxkwIazSLTshR/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-3523 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/1dFaPiN6Rc-KXwL_-MuOXukGexCBMX7i5/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "8086 | Bharat Acharya",
+              "url": "https://www.youtube.com/playlist?list=PLfzBO7vcQZ1Kyq7RNPJM5NUP-PWwRVZOX",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/pl_c/PLfzBO7vcQZ1Kyq7RNPJM5NUP-PWwRVZOX/studio_square_thumbnail.jpg?sqp=CM2J29kG-oaymwEICKoDEPABSFqi85f_AwYIv-blvgY=&amp;rs=AOn4CLDHXaM340lS05c6t8Fg-Ocnodswtw&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3524",
+          "title": "Microprocessors, Microcontrollers and Embedded Systems Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "8086 | Bharat Acharya",
+              "url": "https://www.youtube.com/playlist?list=PLfzBO7vcQZ1Kyq7RNPJM5NUP-PWwRVZOX",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/pl_c/PLfzBO7vcQZ1Kyq7RNPJM5NUP-PWwRVZOX/studio_square_thumbnail.jpg?sqp=CM2J29kG-oaymwEICKoDEPABSFqi85f_AwYIv-blvgY=&amp;rs=AOn4CLDHXaM340lS05c6t8Fg-Ocnodswtw&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3525",
+          "title": "Data Communication",
+          "credits": "3",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Computer Networks",
+              "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgMCUAG0XRw78UA8qnv6jEx",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/VwN91x5i25g/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBRj3NDpGz89H5GuLB3BNIAe4amrg&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3527",
+          "title": "Compiler",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CSE-3527 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1X5zrhGowGbbxWQHzsqbKBk3Uf06EIZZU/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-3527 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/19WmSnW8ErNUiagveFgMxzcSAt50mxPf1/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Compiler Design (Complete Playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/XUsw5igq4DM/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLB2fier4vYIEKAhtWfqgHKkoozonA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3528",
+          "title": "Compiler Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Compiler Design (Complete Playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/XUsw5igq4DM/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLB2fier4vYIEKAhtWfqgHKkoozonA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3529",
+          "title": "Systems Analysis and Design",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CSE-3529 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1QXRlTQ4p_b-GzrpDxDYD8otJxSSSOudd/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "CSE-3529 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/1J-IYIsl5Gp9HXsFk5OYKaLVsIVSq2CuS/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "System Analysis and Design",
+              "url": "https://www.youtube.com/playlist?list=PLWxTHN2c_6cbuRXdCpsYYMxy0N4SSfIX9",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/kuy3lj2zGfI/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLCKutduTjFFxqLrokFwsNJcMi3VYQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3532",
+          "title": "Tools and Technologies for Internet Programming",
+          "credits": "2",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "HTML,CSS,JavaScript, Project, Git & GitHub",
+              "url": "https://www.youtube.com/playlist?list=PLfqMhTWNBTe0PY9xunOzsP5kmYIz2Hu7i",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/HcOc7P5BMi4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLCbvHsQunEpvQaM6tCi5XZ6GT64PA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "GEED-3508",
+          "title": "Introduction to Political Thoughts and Social Behavior",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        }
+      ]
+    },
+    {
+      "syllabus": [],
+      "resources": [],
+      "courses": [
+        {
+          "code": "CSE-3631",
+          "title": "Operating Systems",
+          "credits": "3",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Operating System (Complete Playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/bkSWJJZNgf8/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAMvcLtC5ExG40OHrLWO0CreaAl_Q&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3632",
+          "title": "Operating Systems Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Operating System (Complete Playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/bkSWJJZNgf8/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAMvcLtC5ExG40OHrLWO0CreaAl_Q&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3633",
+          "title": "Computer Networks",
+          "credits": "3",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Computer Networks (Complete Playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/JFF2vJaN0Cw/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLByL9H1DGFLDsx5LgBRzXUV5e021w&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3634",
+          "title": "Computer Networks Lab",
+          "credits": "1.5",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Computer Networks (Complete Playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/JFF2vJaN0Cw/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLByL9H1DGFLDsx5LgBRzXUV5e021w&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3635",
+          "title": "Artificial Intelligence",
+          "credits": "3",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Artificial Intelligence (Complete Playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiHGhOHV-nwb0HR5US5GFKFI",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/uB3i-qV6VdM/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLCSaMwEHp08orUgfJMaJUCLZdJcBg&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3636",
+          "title": "Artificial Intelligence Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Artificial Intelligence (Complete Playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiHGhOHV-nwb0HR5US5GFKFI",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/uB3i-qV6VdM/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLCSaMwEHp08orUgfJMaJUCLZdJcBg&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3641",
+          "title": "Software Engineering",
+          "credits": "3",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Software Engineering",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/uJpQlyT_CK4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAmWOB-mHtZYan1VdKWyA_yUwEnxg&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3642",
+          "title": "Software Engineering Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Software Engineering",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/uJpQlyT_CK4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAmWOB-mHtZYan1VdKWyA_yUwEnxg&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-3644",
+          "title": "Software Development 2",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "ACC-2401",
+          "title": "Financial and Managerial Accounting",
+          "credits": "2",
+          "notes": [
+            {
+              "title": "ACC 2401 Final Term Questions",
+              "url": "https://drive.google.com/file/d/1Bfu7l0j6iVVMUD8kv-j-nP6pM46Mabs7/view",
+              "description": "Final Question • PDF",
+              "section": "Past Questions"
+            },
+            {
+              "title": "ACC 2401 Mid Term Questions (Midterm)",
+              "url": "https://drive.google.com/file/d/1jFQ8O_E2QdYcN_H4CmBCk9mm9Z6r2gDd/view",
+              "description": "Midterm Question • PDF",
+              "section": "Past Questions"
+            }
+          ],
+          "youtube": [
+            {
+              "title": "Tony Bell's Free Financial Accounting Playlist",
+              "url": "https://www.youtube.com/playlist?list=PLSlzC-HFo7w5MA7vJy_m6T5ub_UvB2d10",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/pl_c/PLSlzC-HFo7w5MA7vJy_m6T5ub_UvB2d10/studio_square_thumbnail.jpg?sqp=CKiP29kG-oaymwEICKoDEPABSFqi85f_AwYIsLPYxgY=&amp;rs=AOn4CLCd0Myis_vBvwcAIhTAZYydfR9giQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "GEED-3604",
+          "title": "Life and Teachings of the Prophet",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        }
+      ]
+    },
+    {
+      "syllabus": [],
+      "resources": [],
+      "courses": [
+        {
+          "code": "CSE-4741",
+          "title": "Computer Graphics",
+          "credits": "3",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Computer Graphics (Complete Playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiH2neELedJ9eXc8iR49oNVV",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/wibh3x3h03I/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBrNPN3B--Mv0ghqA77uZfZc2FH0g&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-4742",
+          "title": "Computer Graphics Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Computer Graphics (Complete Playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiH2neELedJ9eXc8iR49oNVV",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/wibh3x3h03I/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLBrNPN3B--Mv0ghqA77uZfZc2FH0g&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-4743",
+          "title": "Computer Security",
+          "credits": "2",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Cryptography & Network Security",
+              "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgJU3EsOYDTW7m6SUmW6kII",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/JoeiLuFNBc4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAfk3vhWCMJXBxFpmRlLf6N6RiKxQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-4744",
+          "title": "Computer Security Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Cryptography & Network Security",
+              "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgJU3EsOYDTW7m6SUmW6kII",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/JoeiLuFNBc4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAfk3vhWCMJXBxFpmRlLf6N6RiKxQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-4745",
+          "title": "Numerical Methods",
+          "credits": "2",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Numerical Methods",
+              "url": "https://www.youtube.com/playlist?list=PLEHGYFbPuuMGfyIXGx8V-Xhi0HRSjT8Ak",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/Y6sx1u5cDmo/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAjmi-LC2bUNjK_GIq54iyn5LeFxQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-4746",
+          "title": "Numerical Methods Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Numerical Methods",
+              "url": "https://www.youtube.com/playlist?list=PLEHGYFbPuuMGfyIXGx8V-Xhi0HRSjT8Ak",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/Y6sx1u5cDmo/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAjmi-LC2bUNjK_GIq54iyn5LeFxQ&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-4747",
+          "title": "Mathematical Analysis for Computer Science",
+          "credits": "3",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-4750",
+          "title": "Technical Writing and Presentation",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "ECON-3501",
+          "title": "Principles of Economics",
+          "credits": "2",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Mankiw - Principles of Economics",
+              "url": "https://www.youtube.com/playlist?list=PL-fORSyPTUEKH75R0AoZ8lJ6Fn6adEuR0",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/7Z844jaEBhY/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLAlDgNbAB27Nk9SGwn6Ng75SPjivA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-4708",
+          "title": "Field Work",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-4800",
+          "title": "Project / Thesis",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "GEIH-4701",
+          "title": "A Survey of Islamic History and Culture",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        }
+      ]
+    },
+    {
+      "syllabus": [],
+      "resources": [],
+      "courses": [
+        {
+          "code": "CSE-4805",
+          "title": "Social, Professional and Ethical Issues in Computing",
+          "credits": "2",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-48xy",
+          "title": "Option 1",
+          "credits": "3",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-48xy",
+          "title": "Option 1 Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-48xy",
+          "title": "Option 2",
+          "credits": "3",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-48xy",
+          "title": "Option 2 Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-48xy",
+          "title": "Option 3",
+          "credits": "3",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-48xy",
+          "title": "Option 3 Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "MGT-3601",
+          "title": "Industrial Management",
+          "credits": "2",
+          "notes": [],
+          "youtube": [
+            {
+              "title": "Principle of industrial engineering",
+              "url": "https://www.youtube.com/playlist?list=PLLy_2iUCG87D5n9zraFS2QYajk0OAOlVK",
+              "type": "playlist",
+              "thumbnail": "https://i.ytimg.com/vi/yhywrCChJBQ/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&amp;rs=AOn4CLDAGPH8m8VhbA7UumkWoC87YvZnwA&amp;days_since_epoch=20818",
+              "description": "YouTube Playlist",
+              "section": "YouTube Lectures"
+            }
+          ],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-4800",
+          "title": "Project / Thesis",
+          "credits": "3",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        },
+        {
+          "code": "CSE-4822",
+          "title": "General Viva",
+          "credits": "1",
+          "notes": [],
+          "youtube": [],
+          "sheets": [],
+          "outlines": []
+        }
+      ]
+    }
+  ]
+}
