@@ -1,0 +1,1075 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "group": "University",
+      "title": "IIUC website",
+      "description": "News and notices",
+      "url": "https://www.iiuc.ac.bd/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.iiuc.ac.bd",
+      "pinned": false,
+      "asset": "assets/icons/www.iiuc.ac.bd.png"
+    },
+    {
+      "group": "University",
+      "title": "Student Portal",
+      "description": "Results, registration and payments",
+      "url": "https://portal.iiuc.ac.bd/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=portal.iiuc.ac.bd",
+      "pinned": true,
+      "asset": "assets/icons/portal.iiuc.ac.bd.png"
+    },
+    {
+      "group": "Android apps",
+      "title": "Student Dashboard",
+      "description": "Open the Play Store listing",
+      "url": "https://play.google.com/store/apps/details?id=com.blogspot.softlabsja.iiucstudentapp",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=play.google.com",
+      "pinned": false,
+      "asset": "assets/icons/play.google.com.png"
+    },
+    {
+      "group": "Transport",
+      "title": "Live buses",
+      "description": "Bus tracking and seats",
+      "url": "https://transport.iiuc.ac.bd/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=transport.iiuc.ac.bd",
+      "pinned": true,
+      "asset": "assets/icons/transport.iiuc.ac.bd.png"
+    },
+    {
+      "group": "Transport",
+      "title": "Bus schedule",
+      "description": "Routes and departure times",
+      "url": "https://www.iiuc.ac.bd/web/transport-schedule",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=www.iiuc.ac.bd",
+      "pinned": true,
+      "asset": "assets/icons/www.iiuc.ac.bd.png"
+    },
+    {
+      "group": "Library",
+      "title": "Central Library",
+      "description": "Books and research papers",
+      "url": "https://library.iiuc.ac.bd/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=library.iiuc.ac.bd",
+      "pinned": true,
+      "asset": "assets/icons/library.iiuc.ac.bd.png"
+    },
+    {
+      "group": "Library",
+      "title": "Online services",
+      "description": "Writing tools and e-resources",
+      "url": "https://library.iiuc.ac.bd/library/services",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=library.iiuc.ac.bd",
+      "pinned": false,
+      "asset": "assets/icons/library.iiuc.ac.bd.png"
+    },
+    {
+      "group": "Campus tools",
+      "title": "3D Campus",
+      "description": "Explore the campus in 3D",
+      "url": "https://iiuc-3d-campus.netlify.app/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=iiuc-3d-campus.netlify.app",
+      "pinned": false,
+      "asset": "assets/icons/iiuc-3d-campus.netlify.app.png"
+    },
+    {
+      "group": "Campus tools",
+      "title": "Campus map",
+      "description": "Find your way in 2D",
+      "url": "https://hang-kulung.github.io/2d_college_map/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=hang-kulung.github.io",
+      "pinned": false
+    },
+    {
+      "group": "Campus tools",
+      "title": "Cover Page Studio",
+      "description": "Assignment and lab covers",
+      "url": "https://iiuccoverpage.vercel.app/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=iiuccoverpage.vercel.app",
+      "pinned": true
+    },
+    {
+      "group": "Campus tools",
+      "title": "IIUC Network",
+      "description": "Community tools and bots",
+      "url": "https://iiuc.net/",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=iiuc.net",
+      "pinned": false,
+      "asset": "assets/icons/iiuc.net.png"
+    },
+    {
+      "group": "Android apps",
+      "title": "IIUC.NET",
+      "description": "Open the Play Store listing",
+      "url": "https://play.google.com/store/apps/details?id=com.iiuc.net",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=play.google.com",
+      "pinned": false,
+      "asset": "assets/icons/play.google.com.png"
+    },
+    {
+      "group": "Campus tools",
+      "title": "Network archive",
+      "description": "Lost and found, cards and more",
+      "url": "https://iiuc.net/v/5/index.html",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=iiuc.net",
+      "pinned": false,
+      "asset": "assets/icons/iiuc.net.png"
+    },
+    {
+      "group": "Campus tools",
+      "title": "MentorBridge",
+      "description": "MentorBridge dashboard",
+      "url": "https://iiuc-mentorbridge.vercel.app/dashboard",
+      "favicon": "https://www.google.com/s2/favicons?sz=64&domain=iiuc-mentorbridge.vercel.app",
+      "pinned": false
+    }
+  ],
+  "syllabus": [
+    {
+      "title": "CSE four-year syllabus",
+      "url": "https://drive.google.com/file/d/1jVT3CKkQMMuKfYgGzE91SA3pBN-8kYwP/view"
+    },
+    {
+      "title": "CSE curriculum overview",
+      "url": "https://drive.google.com/file/d/1Dk_gaSoVOfqofjjlAkVuxIacEqTzCe2b/view"
+    }
+  ],
+  "resources": [
+    {
+      "title": "Index & Cover Page Templates",
+      "url": "https://drive.google.com/drive/folders/1trX6nAJ6RN8nfvtnd9rQkrkqSheBl6Ss"
+    },
+    {
+      "title": "Previous Questions",
+      "url": "https://drive.google.com/drive/folders/1QLIaQLjmcpRTd9JcHB2r3siIO3xdys5t"
+    },
+    {
+      "title": "Previous Solutions",
+      "url": "https://drive.google.com/drive/folders/1_OUPbG83VlS0MGFs-3YBi6H1hUh8ZRYV"
+    }
+  ],
+  "semesters": [
+    {
+      "syllabus": [
+        {
+          "title": "1st Semester midterm syllabus",
+          "url": "https://drive.google.com/file/d/1ZdwpOt_LLlVli4VYRKB7h8jIS2M_jQRj/view"
+        },
+        {
+          "title": "1st Semester final syllabus",
+          "url": "https://drive.google.com/file/d/1dXEFouNwtgBxJcaOL5VLPuNu5NvMqyfm/view"
+        }
+      ],
+      "resources": [
+        {
+          "title": "1st Extra Resources",
+          "url": "https://drive.google.com/drive/folders/1l3m9uTTQ2sCpkkK-ft8s7bavg_DS4wg-"
+        },
+        {
+          "title": "1st Live Experiment Videos",
+          "url": "https://drive.google.com/drive/folders/1IrKVpYvOTPT_CF4D0iOYsuXzOSUT777t"
+        }
+      ],
+      "courses": [
+        {
+          "code": "CSE-1121",
+          "title": "Computer Programming 1",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CSE-1121-22 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1DBweE6KbBNhx4osUgf4KbhYngxD1HTaH"
+            },
+            {
+              "title": "CSE-1121-22 • Final materials",
+              "url": "https://drive.google.com/drive/folders/1oBtM4CbWpDFl7D5xKMeEcqiAaDB1Y8bB"
+            },
+            {
+              "title": "CSE-1121-22 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1LXus3sIVxBt6-57QXw_9AOgSJv3jpynX"
+            },
+            {
+              "title": "CSE-1121 Lecture Plan",
+              "url": "https://drive.google.com/file/d/1_Y_HM9nOaDypK3BHBaEeANFkrMbtZ0f0/view"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "CSE-1122",
+          "title": "Computer Programming 1 Lab",
+          "credits": "1.5",
+          "notes": [
+            {
+              "title": "CSE-1121-22 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1DBweE6KbBNhx4osUgf4KbhYngxD1HTaH"
+            },
+            {
+              "title": "CSE-1121-22 • Final materials",
+              "url": "https://drive.google.com/drive/folders/1oBtM4CbWpDFl7D5xKMeEcqiAaDB1Y8bB"
+            },
+            {
+              "title": "CSE-1121-22 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1LXus3sIVxBt6-57QXw_9AOgSJv3jpynX"
+            },
+            {
+              "title": "CSE-1122 Lab Manual MSK",
+              "url": "https://drive.google.com/file/d/1pem-MD5JkUhxP6bXSvDfBaQ_p-Y4Legb/view"
+            },
+            {
+              "title": "CSE-1122 Lab Lecture Plan",
+              "url": "https://drive.google.com/file/d/1q1GjO3X7jefjSwabA0MOyEUgu890twEd/view"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "EEE-1121",
+          "title": "Basic Electrical Engineering",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "EEE-1121-22 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1d3zORwKL0_4FWgNErXtFSU1WYqvlkJwj"
+            },
+            {
+              "title": "EEE-1121-22 • Final materials",
+              "url": "https://drive.google.com/drive/folders/1LtYDiIgVWzorwxGXpTeA_1XphDUXAaQO"
+            },
+            {
+              "title": "EEE-1121-22 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1xi14ktzg5i4MqgwkiDkssB1VWnImuX8e"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "EEE-1122",
+          "title": "Basic Electrical Engineering Lab",
+          "credits": "1.5",
+          "notes": [
+            {
+              "title": "EEE-1121-22 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1d3zORwKL0_4FWgNErXtFSU1WYqvlkJwj"
+            },
+            {
+              "title": "EEE-1121-22 • Final materials",
+              "url": "https://drive.google.com/drive/folders/1LtYDiIgVWzorwxGXpTeA_1XphDUXAaQO"
+            },
+            {
+              "title": "EEE-1121-22 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1xi14ktzg5i4MqgwkiDkssB1VWnImuX8e"
+            },
+            {
+              "title": "EEE-1122 Lab Report Sample by Humaira Afroja",
+              "url": "https://drive.google.com/file/d/1R-WkB27yv3lbHDMq0V0E7i0yhvRB4koE/view"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "MATH-1107",
+          "title": "Mathematics I • Differential and Integral Calculus",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "MATH-1107 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1_dbfIdRO4bbM8gZ5FIQEbmnU9CJu7VJg"
+            },
+            {
+              "title": "MATH-1107 • Final materials",
+              "url": "https://drive.google.com/drive/folders/1XytC0yNcB1Svj2QVz3ou_Y4ZZRDNy5sM"
+            },
+            {
+              "title": "MATH-1107 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1jznNY9Wudah65aVVhBWKpVRjUUQ9JZ-q"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "PHY-1101",
+          "title": "Physics I • Mechanics, Waves, Heat and Thermodynamics",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "PHY-1101 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1B86iTosPvFsdtJhKbXWeWaVvBPZeWvV7"
+            },
+            {
+              "title": "PHY-1101 • Final materials",
+              "url": "https://drive.google.com/drive/folders/1dWKnxMA6w1Y9IzDYTNARwubGee40jOgP"
+            },
+            {
+              "title": "PHY-1101 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1SL0u4_pfopGkPPuX1R_LPLqbVgxuciCx"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "GEEL-1106",
+          "title": "Advanced English",
+          "credits": "2",
+          "notes": [
+            {
+              "title": "GEEL-1106 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1E-CXZNVel-C_1xVHQs0bbPeRs-JuvDWG"
+            },
+            {
+              "title": "GEEL-1106 • Final materials",
+              "url": "https://drive.google.com/drive/folders/1APsmTZlygl5e_R1ikkWN9SQ4XjBwNLh_"
+            },
+            {
+              "title": "GEEL-1106 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1foTUT3ZV5NboI7eOz05L2waZxujLDcKS"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "GEEM-1101",
+          "title": "Text of Ethics and Morality",
+          "credits": "1",
+          "notes": [
+            {
+              "title": "GEEM-1101 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1o8xvqBqz1DQTixpnSovhKrNG92-qHwOM"
+            },
+            {
+              "title": "GEEM-1101 Final Sheet",
+              "url": "https://drive.google.com/file/d/144V1D-3WTF2hxk68rqIIWe6DH6ZU63rQ/view"
+            },
+            {
+              "title": "GEEM-1101 Midterm sheet",
+              "url": "https://drive.google.com/file/d/12z66Jvu_5CVHcUWWHlDw4yIKHDJTbwf1/view"
+            }
+          ],
+          "youtube": []
+        }
+      ]
+    },
+    {
+      "syllabus": [
+        {
+          "title": "2nd Semester midterm syllabus",
+          "url": "https://drive.google.com/file/d/1oBtB-z02H0sw95serdOGZ2KFYLweEhEd/view"
+        },
+        {
+          "title": "2nd Semester final syllabus",
+          "url": "https://drive.google.com/file/d/1g_XC7od-wUYrOnuUd490Z06BvQsLKkNu/view"
+        }
+      ],
+      "resources": [
+        {
+          "title": "2nd Extra Resources",
+          "url": "https://drive.google.com/drive/folders/1KtO0r8Tgnx_Ypxpbkuvp_qmLQlPquMOf"
+        },
+        {
+          "title": "2nd MDP-1202 resources",
+          "url": "https://drive.google.com/drive/folders/1IQH9lzcHep7nFfD3avxSobht11KQLbrB"
+        }
+      ],
+      "courses": [
+        {
+          "code": "CSE-1221",
+          "title": "Computer Programming 2",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CSE-1221-22 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1NkOlyntqTRPKvmkEbdTxQq-rE8oCjNQ8"
+            },
+            {
+              "title": "CSE-1221-22 • Final materials",
+              "url": "https://drive.google.com/drive/folders/14hrohrkJdSpPzvH6IQEFFT28yJymeqqB"
+            },
+            {
+              "title": "CSE-1221-22 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1DyhkJcW9fcQKEfmTL8B8sQNRvRwDOMd2"
+            },
+            {
+              "title": "CSE-1221 Lecture plan",
+              "url": "https://drive.google.com/file/d/1GupimX9rNAkrUWjepJjvMvLrQkRORFpg/view"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "CSE-1222",
+          "title": "Computer Programming 2 Lab",
+          "credits": "1.5",
+          "notes": [
+            {
+              "title": "CSE-1221-22 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1NkOlyntqTRPKvmkEbdTxQq-rE8oCjNQ8"
+            },
+            {
+              "title": "CSE-1221-22 • Final materials",
+              "url": "https://drive.google.com/drive/folders/14hrohrkJdSpPzvH6IQEFFT28yJymeqqB"
+            },
+            {
+              "title": "CSE-1221-22 • Lab materials",
+              "url": "https://drive.google.com/drive/folders/1ndMIwX1RL5wK9CgFsj4o4X5PTc1TudnX"
+            },
+            {
+              "title": "CSE-1221-22 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1DyhkJcW9fcQKEfmTL8B8sQNRvRwDOMd2"
+            },
+            {
+              "title": "CSE-1222 Lab Lecture plan",
+              "url": "https://drive.google.com/file/d/1Ql0SWmj9ZGisMoSg1ocQTFktKVQ80yRF/view"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "CSE-1223",
+          "title": "Discrete Mathematics",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "CSE-1223 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1B-v-kyBlHspXE6OeT6I0jVW_XuEtkFm7"
+            },
+            {
+              "title": "CSE-1223 • Final materials",
+              "url": "https://drive.google.com/drive/folders/1bgzyhYS0RfNBtjJ388mckPycNVMaHI1E"
+            },
+            {
+              "title": "CSE-1223 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1LfzxoU531XMDAG7CLxYURjWLZ0ibPe1Y"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "EEE-1221",
+          "title": "Electronics",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "EEE-1221-22 • Class materials",
+              "url": "https://drive.google.com/drive/folders/145_te-ejuSQ2xma2Z6kkuU_LzN83HL65"
+            },
+            {
+              "title": "EEE-1221-22 • Final materials",
+              "url": "https://drive.google.com/drive/folders/14L4YNG1u62k6dvpqotxRSzc4DhvFrZJH"
+            },
+            {
+              "title": "EEE-1221-22 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1plsvi0QIxTbuAo81j1n2UAK5UrQx72t3"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "EEE-1222",
+          "title": "Electronics Lab",
+          "credits": "1.5",
+          "notes": [
+            {
+              "title": "EEE-1221-22 • Class materials",
+              "url": "https://drive.google.com/drive/folders/145_te-ejuSQ2xma2Z6kkuU_LzN83HL65"
+            },
+            {
+              "title": "EEE-1221-22 • Final materials",
+              "url": "https://drive.google.com/drive/folders/14L4YNG1u62k6dvpqotxRSzc4DhvFrZJH"
+            },
+            {
+              "title": "EEE-1221-22 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1plsvi0QIxTbuAo81j1n2UAK5UrQx72t3"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "MATH-1207",
+          "title": "Mathematics II • Geometry and Differential Equations",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "MATH-1207 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1aJp5IpM0_JIBxw9Z9OzTtO6nKzDMzO6p"
+            },
+            {
+              "title": "Formula (MATH-1207) by MRI",
+              "url": "https://drive.google.com/file/d/1_SG9kjWJ10xPwo2LuQgSRSd4WmT8Pu8p/view"
+            },
+            {
+              "title": "MATH-1207 • Midterm questions by Humaira Afroja",
+              "url": "https://drive.google.com/file/d/1irg3WeI1HpC4byngVrXPvflshpMDG2bt/view"
+            },
+            {
+              "title": "MATH-1207 (Final)",
+              "url": "https://drive.google.com/file/d/1w8Jq3gzlGNGq1E0YFX_7rpTe3tpheyWF/view"
+            },
+            {
+              "title": "MATH-1207 (Mid) by MRI",
+              "url": "https://drive.google.com/file/d/1GNnw4JUp9fXoI2ZjeRp3dN9zV8l4TnxW/view"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "PHY-1201",
+          "title": "Physics II • Electromagnetism, Optics and Modern Physics",
+          "credits": "3",
+          "notes": [
+            {
+              "title": "PHY-1201-04 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1ES4352RGPCCS-bzuelsXOw0voB8oDn_t"
+            },
+            {
+              "title": "PHY-1201-04 • Final materials",
+              "url": "https://drive.google.com/drive/folders/1KtLlaO_aQj0ITaYLvcLA4OQHIwoR9YWQ"
+            },
+            {
+              "title": "PHY-1201-04 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1b4bjQ9gqLGj0WBNJvTJlurUBz5BeEteM"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "PHY-1204",
+          "title": "Physics II Lab",
+          "credits": "1.5",
+          "notes": [
+            {
+              "title": "PHY-1201-04 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1ES4352RGPCCS-bzuelsXOw0voB8oDn_t"
+            },
+            {
+              "title": "PHY-1201-04 • Final materials",
+              "url": "https://drive.google.com/drive/folders/1KtLlaO_aQj0ITaYLvcLA4OQHIwoR9YWQ"
+            },
+            {
+              "title": "PHY-1201-04 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/1b4bjQ9gqLGj0WBNJvTJlurUBz5BeEteM"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "CSE-1230",
+          "title": "Competitive Programming 1",
+          "credits": "1",
+          "notes": [
+            {
+              "title": "CSE-1230 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1qpOZrI-_-sIKY0iEyzEhGy7OdqigkAkm"
+            },
+            {
+              "title": "CSE-1230 • Final materials",
+              "url": "https://drive.google.com/drive/folders/1rmQvnq2sLQLPrGQSROxjDTOL4-Aw_qB5"
+            },
+            {
+              "title": "CSE-1230 • Midterm materials",
+              "url": "https://drive.google.com/drive/folders/12xjkQUObkIAOcIJSHVovOnwqn-1T2y-m"
+            }
+          ],
+          "youtube": []
+        },
+        {
+          "code": "GEED-1201",
+          "title": "Basic Principles of Islam",
+          "credits": "2",
+          "notes": [
+            {
+              "title": "GEED-1201 • Class materials",
+              "url": "https://drive.google.com/drive/folders/1Yq1U-dXaJtaoDqcpAb8gBsUb6MacgX5y"
+            },
+            {
+              "title": "GEED-1201 Final Lecture Sheet",
+              "url": "https://drive.google.com/file/d/1N_46BUxbLeKM2-j5I-nYDacD8T0Ou2LD/view"
+            },
+            {
+              "title": "GEED-1201 Midterm lecture Sheet",
+              "url": "https://drive.google.com/file/d/1qdciUUrPaH0SFlDl6NaWU8elmm1Tv4Wr/view"
+            }
+          ],
+          "youtube": []
+        }
+      ]
+    },
+    {
+      "syllabus": [],
+      "resources": [],
+      "courses": [
+        {
+          "code": "CSE-2321",
+          "title": "Data Structures",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-2322",
+          "title": "Data Structures Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-2323",
+          "title": "Digital Logic Design",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-2324",
+          "title": "Digital Logic Design Lab",
+          "credits": "1.5",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "MATH-2307",
+          "title": "Mathematics III",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "STAT-2311",
+          "title": "Probability and Statistics",
+          "credits": "2",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CHEM-2301",
+          "title": "Chemistry",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-2340",
+          "title": "Software Development 1",
+          "credits": "2",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "GEED-2302",
+          "title": "Sciences of Quran and Hadith",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        }
+      ]
+    },
+    {
+      "syllabus": [],
+      "resources": [],
+      "courses": [
+        {
+          "code": "CSE-2421",
+          "title": "Computer Algorithms",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-2422",
+          "title": "Computer Algorithms Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-2423",
+          "title": "Database Management Systems",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-2424",
+          "title": "Database Management Systems Lab",
+          "credits": "1.5",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-2427",
+          "title": "Theory of Computation",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "MATH-2407",
+          "title": "Mathematics IV",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "EEE-2421",
+          "title": "Electrical Drives and Instrumentation",
+          "credits": "2",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "EEE-2422",
+          "title": "Electrical Drives and Instrumentation Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "ME-2412",
+          "title": "Engineering Drawing Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-2430",
+          "title": "Competitive Programming 2",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "GEBL-2401",
+          "title": "Bengali Language & Literature",
+          "credits": "2",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "GEHE-3601",
+          "title": "History of the Emergence of Bangladesh",
+          "credits": "2",
+          "notes": [],
+          "youtube": []
+        }
+      ]
+    },
+    {
+      "syllabus": [],
+      "resources": [],
+      "courses": [
+        {
+          "code": "CSE-3521",
+          "title": "Computer Architecture",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3523",
+          "title": "Microprocessors, Microcontrollers and Embedded Systems",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3524",
+          "title": "Microprocessors, Microcontrollers and Embedded Systems Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3525",
+          "title": "Data Communication",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3527",
+          "title": "Compiler",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3528",
+          "title": "Compiler Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3529",
+          "title": "Systems Analysis and Design",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3532",
+          "title": "Tools and Technologies for Internet Programming",
+          "credits": "2",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "GEED-3508",
+          "title": "Introduction to Political Thoughts and Social Behavior",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        }
+      ]
+    },
+    {
+      "syllabus": [],
+      "resources": [],
+      "courses": [
+        {
+          "code": "CSE-3631",
+          "title": "Operating Systems",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3632",
+          "title": "Operating Systems Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3633",
+          "title": "Computer Networks",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3634",
+          "title": "Computer Networks Lab",
+          "credits": "1.5",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3635",
+          "title": "Artificial Intelligence",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3636",
+          "title": "Artificial Intelligence Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3641",
+          "title": "Software Engineering",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3642",
+          "title": "Software Engineering Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-3644",
+          "title": "Software Development 2",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "ACC-2401",
+          "title": "Financial and Managerial Accounting",
+          "credits": "2",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "GEED-3604",
+          "title": "Life and Teachings of the Prophet",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        }
+      ]
+    },
+    {
+      "syllabus": [],
+      "resources": [],
+      "courses": [
+        {
+          "code": "CSE-4741",
+          "title": "Computer Graphics",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-4742",
+          "title": "Computer Graphics Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-4743",
+          "title": "Computer Security",
+          "credits": "2",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-4744",
+          "title": "Computer Security Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-4745",
+          "title": "Numerical Methods",
+          "credits": "2",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-4746",
+          "title": "Numerical Methods Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-4747",
+          "title": "Mathematical Analysis for Computer Science",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-4750",
+          "title": "Technical Writing and Presentation",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "ECON-3501",
+          "title": "Principles of Economics",
+          "credits": "2",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-4708",
+          "title": "Field Work",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-4800",
+          "title": "Project / Thesis",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "GEIH-4701",
+          "title": "A Survey of Islamic History and Culture",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        }
+      ]
+    },
+    {
+      "syllabus": [],
+      "resources": [],
+      "courses": [
+        {
+          "code": "CSE-4805",
+          "title": "Social, Professional and Ethical Issues in Computing",
+          "credits": "2",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-48xy",
+          "title": "Option 1",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-48xy",
+          "title": "Option 1 Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-48xy",
+          "title": "Option 2",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-48xy",
+          "title": "Option 2 Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-48xy",
+          "title": "Option 3",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-48xy",
+          "title": "Option 3 Lab",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "MGT-3601",
+          "title": "Industrial Management",
+          "credits": "2",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-4800",
+          "title": "Project / Thesis",
+          "credits": "3",
+          "notes": [],
+          "youtube": []
+        },
+        {
+          "code": "CSE-4822",
+          "title": "General Viva",
+          "credits": "1",
+          "notes": [],
+          "youtube": []
+        }
+      ]
+    }
+  ]
+}
