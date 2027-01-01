@@ -4,7 +4,11 @@ import { Repository } from './data/repository';
 import type { Catalog, DriveIndex, Resource } from './models/catalog';
 import { StoreProvider, useStore } from './services/store';
 import { subscribeAuth } from './services/firebase';
-import { recordUserHeartbeat, type AnalyticsTab } from './services/analytics';
+import {
+  recordAnonymousVisit,
+  recordUserHeartbeat,
+  type AnalyticsTab,
+} from './services/analytics';
 import type { Route, TabIndex } from './types/navigation';
 import { Heading, Toast } from './components/Common';
 import {
@@ -149,6 +153,16 @@ function Shell({
 
   useEffect(() => {
     const tabMap: AnalyticsTab[] = ['home', 'lessons', 'apps', 'arena'];
+    const currentTab = tabMap[tab] ?? 'home';
+
+    // Track anonymous site visitors (no sign-in required), skipping direct Admin Panel loads
+    if (activeRoute?.name !== 'admin') {
+      void recordAnonymousVisit({
+        activeTerm: tracker.activeTerm,
+        lastTab: currentTab,
+      });
+    }
+
     const sendHeartbeat = () => {
       const completedTopics = data.courses.reduce(
         (sum, course) => sum + tracker.progress(course).done,
@@ -159,7 +173,7 @@ function Shell({
         activeTerm: tracker.activeTerm,
         completedTopics,
         bookmarksCount: saved.length,
-        lastTab: tabMap[tab] ?? 'home',
+        lastTab: currentTab,
       });
     };
 
@@ -167,7 +181,7 @@ function Shell({
       if (user?.emailVerified) sendHeartbeat();
     });
     return unsub;
-  }, [data, tracker, player, saved.length, tab]);
+  }, [data, tracker, player, saved.length, tab, activeRoute?.name]);
 
   return (
     <div className="min-h-screen bg-[var(--bg)] text-[var(--ink)]">

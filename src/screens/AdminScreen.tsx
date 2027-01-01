@@ -2,7 +2,9 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { User } from 'firebase/auth';
 import {
   Activity,
+  Eye,
   Gamepad2,
+  Globe,
   Loader2,
   LogOut,
   Monitor,
@@ -37,6 +39,12 @@ import {
 
 const GAME_NAMES = ['Chess', 'Connect 4', 'Tic-Tac-Toe'] as const;
 const SHORT_TERMS = ['', '1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8th'] as const;
+const TAB_LABELS = [
+  ['home', 'Home'],
+  ['lessons', 'Lessons'],
+  ['apps', 'Apps'],
+  ['arena', 'Arena'],
+] as const;
 
 function formatRelative(ms: number | undefined): string {
   if (!ms) return '—';
@@ -147,7 +155,12 @@ export function AdminScreen({ onBack }: { onBack: () => void }) {
 
   const maxTermCount = useMemo(() => {
     if (!stats) return 1;
-    return Math.max(1, ...Object.values(stats.usersByTerm));
+    return Math.max(1, ...Object.values(stats.visitorTerms));
+  }, [stats]);
+
+  const maxTabCount = useMemo(() => {
+    if (!stats) return 1;
+    return Math.max(1, ...Object.values(stats.visitorTabs));
   }, [stats]);
 
   const maxGameCount = useMemo(() => {
@@ -255,28 +268,61 @@ export function AdminScreen({ onBack }: { onBack: () => void }) {
             ) : (
               stats && (
                 <>
-                  {/* Hero KPI grid */}
+                  {/* Hero KPI grid — ALL visitors (no sign-in needed) */}
                   <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
                     <StatTile
-                      icon={<Users className="h-4 w-4" />}
-                      label="Signed-in users"
-                      value={stats.totalUsers}
+                      icon={<Globe className="h-4 w-4" />}
+                      label="Total visitors"
+                      value={stats.totalVisitors}
+                      sub="Unique browsers"
+                    />
+                    <StatTile
+                      icon={<Eye className="h-4 w-4" />}
+                      label="Total visits"
+                      value={stats.totalVisits}
+                      sub={`${stats.visitorsToday} today (UTC)`}
                     />
                     <StatTile
                       icon={<Activity className="h-4 w-4" />}
                       label="Active (24h)"
-                      value={stats.activeToday}
+                      value={stats.visitorsLast24h}
+                      sub={`${stats.visitorsLast7d} in 7 days`}
                     />
                     <StatTile
-                      icon={<Activity className="h-4 w-4" />}
-                      label="Active (7d)"
-                      value={stats.activeThisWeek}
+                      icon={<Users className="h-4 w-4" />}
+                      label="Signed-in users"
+                      value={stats.totalUsers}
+                      sub={`${stats.activeToday} active (24h)`}
                     />
+                  </div>
+
+                  {/* Secondary overview row */}
+                  <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
                     <StatTile
                       icon={<Gamepad2 className="h-4 w-4" />}
                       label="Online matches"
                       value={stats.totalMatches}
                       sub={`${stats.playingMatches} live • ${stats.waitingMatches} open`}
+                    />
+                    <StatTile
+                      icon={<Smartphone className="h-4 w-4" />}
+                      label="Mobile visitors"
+                      value={stats.visitorMobile}
+                      sub={
+                        stats.totalVisitors > 0
+                          ? `${Math.round((stats.visitorMobile / stats.totalVisitors) * 100)}% of all`
+                          : undefined
+                      }
+                    />
+                    <StatTile
+                      icon={<Monitor className="h-4 w-4" />}
+                      label="Desktop visitors"
+                      value={stats.visitorDesktop}
+                      sub={
+                        stats.totalVisitors > 0
+                          ? `${Math.round((stats.visitorDesktop / stats.totalVisitors) * 100)}% of all`
+                          : undefined
+                      }
                     />
                   </div>
 
@@ -317,30 +363,32 @@ export function AdminScreen({ onBack }: { onBack: () => void }) {
 
                     <Panel>
                       <div className="mb-3 text-[12px] font-bold uppercase tracking-wider text-[var(--ink-muted)]">
-                        Devices &amp; study progress
+                        Popular tabs (latest {stats.sampledVisitorsCount} visitors)
                       </div>
-                      <div className="grid grid-cols-2 gap-2.5">
-                        <div className="rounded-[12px] bg-[var(--bg)] p-3 text-center">
-                          <Smartphone className="mx-auto h-4 w-4 text-[var(--primary)]" />
-                          <div className="font-heading mt-1 text-[20px] font-extrabold tabular-nums">
-                            {stats.mobileUsers}
-                          </div>
-                          <div className="text-[11px] font-semibold text-[var(--ink-muted)]">
-                            Mobile
-                          </div>
-                        </div>
-                        <div className="rounded-[12px] bg-[var(--bg)] p-3 text-center">
-                          <Monitor className="mx-auto h-4 w-4 text-[var(--primary)]" />
-                          <div className="font-heading mt-1 text-[20px] font-extrabold tabular-nums">
-                            {stats.desktopUsers}
-                          </div>
-                          <div className="text-[11px] font-semibold text-[var(--ink-muted)]">
-                            Desktop
-                          </div>
-                        </div>
+                      <div className="space-y-2.5">
+                        {TAB_LABELS.map(([key, label]) => {
+                          const count = stats.visitorTabs[key] ?? 0;
+                          const pct = Math.round((count / maxTabCount) * 100);
+                          return (
+                            <div key={key}>
+                              <div className="mb-1 flex justify-between text-[13px] font-semibold">
+                                <span>{label}</span>
+                                <span className="tabular-nums text-[var(--primary)]">{count}</span>
+                              </div>
+                              <div className="h-2 overflow-hidden rounded-full bg-[var(--outline)]">
+                                <div
+                                  className="h-full rounded-full bg-[var(--primary)] transition-[width]"
+                                  style={{ width: `${pct}%` }}
+                                />
+                              </div>
+                            </div>
+                          );
+                        })}
                       </div>
                       <div className="mt-3 flex items-center justify-between rounded-[12px] bg-[var(--primary-container)]/60 px-3 py-2 text-[12.5px]">
-                        <span className="font-medium text-[var(--ink)]">Topics checked (sample)</span>
+                        <span className="font-medium text-[var(--ink)]">
+                          Topics checked (signed-in sample)
+                        </span>
                         <span className="font-heading font-extrabold tabular-nums text-[var(--primary)]">
                           {stats.totalTopicsCheckedSample}
                         </span>
@@ -348,14 +396,14 @@ export function AdminScreen({ onBack }: { onBack: () => void }) {
                     </Panel>
                   </div>
 
-                  {/* Students by semester */}
+                  {/* Visitors by semester */}
                   <Panel>
                     <div className="mb-3 text-[12px] font-bold uppercase tracking-wider text-[var(--ink-muted)]">
-                      Students by semester (latest {stats.sampledUsersCount})
+                      Visitors by semester (latest {stats.sampledVisitorsCount})
                     </div>
                     <div className="grid grid-cols-8 items-end gap-1.5 pt-2">
                       {[1, 2, 3, 4, 5, 6, 7, 8].map((sem) => {
-                        const count = stats.usersByTerm[sem] ?? 0;
+                        const count = stats.visitorTerms[sem] ?? 0;
                         const heightPct = count > 0 ? Math.max(12, Math.round((count / maxTermCount) * 100)) : 4;
                         return (
                           <div key={sem} className="flex flex-col items-center gap-1">
@@ -405,8 +453,46 @@ export function AdminScreen({ onBack }: { onBack: () => void }) {
                     </div>
                   </Panel>
 
+                  {/* Recent Anonymous Visitors */}
+                  <SectionHeader title={`Recent visitors (${stats.recentVisitors.length})`} />
+                  {stats.recentVisitors.length === 0 ? (
+                    <p className="rounded-[14px] border border-dashed border-[var(--outline)] px-4 py-4 text-center text-[13px] text-[var(--ink-muted)]">
+                      No visits recorded yet. Anonymous visits appear automatically as students open
+                      the site (no sign-in needed).
+                    </p>
+                  ) : (
+                    <Panel paddingClass="p-0">
+                      {stats.recentVisitors.map((v, idx) => (
+                        <div
+                          key={v.id}
+                          className={`flex items-center justify-between gap-3 px-4 py-3 ${
+                            idx > 0 ? 'border-t border-[var(--outline)]' : ''
+                          }`}
+                        >
+                          <div className="min-w-0 flex-1">
+                            <div className="truncate text-[14px] font-bold text-[var(--ink)]">
+                              Visitor #{v.id.slice(-4).toUpperCase()}
+                            </div>
+                            <div className="text-[12px] capitalize text-[var(--ink-muted)]">
+                              {SHORT_TERMS[v.activeTerm] ?? `${v.activeTerm}th`} sem • {v.visits}{' '}
+                              {v.visits === 1 ? 'visit' : 'visits'} • {v.lastTab}
+                            </div>
+                          </div>
+                          <div className="shrink-0 text-right">
+                            <div className="text-[12px] font-semibold text-[var(--primary)]">
+                              {formatRelative(v.lastSeenAt?.toMillis())}
+                            </div>
+                            <div className="text-[11px] capitalize text-[var(--ink-muted)]">
+                              {v.device}
+                            </div>
+                          </div>
+                        </div>
+                      ))}
+                    </Panel>
+                  )}
+
                   {/* Recent Signed-in Students */}
-                  <SectionHeader title={`Recent students (${stats.recentUsers.length})`} />
+                  <SectionHeader title={`Recent signed-in students (${stats.recentUsers.length})`} />
                   {stats.recentUsers.length === 0 ? (
                     <p className="rounded-[14px] border border-dashed border-[var(--outline)] px-4 py-4 text-center text-[13px] text-[var(--ink-muted)]">
                       No student activity recorded yet. Metrics appear after students sign in with Google.
@@ -491,8 +577,9 @@ export function AdminScreen({ onBack }: { onBack: () => void }) {
                   )}
 
                   <p className="pt-1 text-center text-[11.5px] leading-relaxed text-[var(--ink-muted)]">
-                    Counts reflect Google-signed-in students and live Arena matches (no student emails
-                    are stored). Heartbeats update at most once every 30 minutes per device.
+                    Total visitors and visits count every browser automatically (no sign-in needed,
+                    no emails or IPs stored). Visits update at most once every 30 minutes per
+                    browser.
                   </p>
                 </>
               )

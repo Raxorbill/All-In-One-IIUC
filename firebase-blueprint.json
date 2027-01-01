@@ -172,6 +172,58 @@
         "createdAt",
         "lastSeenAt"
       ]
+    },
+    "SiteVisitor": {
+      "title": "SiteVisitor",
+      "description": "Anonymous, zero-PII visitor record for tracking unique browsers and site visits without requiring sign-in.",
+      "type": "object",
+      "properties": {
+        "device": {
+          "type": "string",
+          "enum": ["mobile", "desktop"],
+          "description": "Coarse form factor of the visitor's browser."
+        },
+        "activeTerm": {
+          "type": "integer",
+          "enum": [1, 2, 3, 4, 5, 6, 7, 8],
+          "description": "Currently selected semester on this browser."
+        },
+        "lastTab": {
+          "type": "string",
+          "enum": ["home", "lessons", "apps", "arena"],
+          "description": "Most recent top-level tab opened on this visit."
+        },
+        "visits": {
+          "type": "integer",
+          "description": "Approximate visit count (incremented by 1 at most once per 30 minutes)."
+        },
+        "dayKey": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "description": "UTC date key (YYYY-MM-DD) of the latest visit."
+        },
+        "firstSeenAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the first recorded visit from this browser."
+        },
+        "lastSeenAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the latest visit from this browser."
+        }
+      },
+      "required": [
+        "device",
+        "activeTerm",
+        "lastTab",
+        "visits",
+        "dayKey",
+        "firstSeenAt",
+        "lastSeenAt"
+      ]
     }
   },
   "firestore": {
@@ -186,6 +238,12 @@
         "$ref": "#/entities/AnalyticsUser"
       },
       "description": "Per-user aggregated usage metrics readable only by the site owner (no PII)."
+    },
+    "/site_visitors/{visitorId}": {
+      "schema": {
+        "$ref": "#/entities/SiteVisitor"
+      },
+      "description": "Anonymous, zero-PII visitor metrics writable without sign-in and readable only by the site owner."
     }
   }
 }

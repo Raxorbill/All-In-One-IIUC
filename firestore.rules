@@ -225,5 +225,48 @@ service cloud.firestore {
 
       allow delete: if isAdmin();
     }
+
+    function isValidVisitorId(id) {
+      return id is string && id.size() >= 22 && id.size() <= 34 && id.matches('^v_[a-zA-Z0-9]{20,32}$');
+    }
+
+    function isValidSiteVisitor(data) {
+      return data.keys().hasAll([
+          'device', 'activeTerm', 'lastTab', 'visits', 'dayKey', 'firstSeenAt', 'lastSeenAt'
+        ]) &&
+        data.keys().hasOnly([
+          'device', 'activeTerm', 'lastTab', 'visits', 'dayKey', 'firstSeenAt', 'lastSeenAt'
+        ]) &&
+        data.device is string && data.device in ['mobile', 'desktop'] &&
+        data.activeTerm is int && data.activeTerm >= 1 && data.activeTerm <= 8 &&
+        data.lastTab is string && data.lastTab in ['home', 'lessons', 'apps', 'arena'] &&
+        data.visits is int && data.visits >= 1 && data.visits <= 100000 &&
+        data.dayKey is string && data.dayKey.size() == 10 && data.dayKey.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$') &&
+        data.firstSeenAt is timestamp &&
+        data.lastSeenAt is timestamp;
+    }
+
+    match /site_visitors/{visitorId} {
+      // Strictly owner-only read/list/delete — visitors can never read or enumerate anyone's data
+      allow get: if isAdmin();
+      allow list: if isAdmin();
+      allow delete: if isAdmin();
+
+      // Anonymous browsers may record their own strictly validated, zero-PII visit counter
+      allow create: if isValidVisitorId(visitorId) &&
+        isValidSiteVisitor(incoming()) &&
+        incoming().visits == 1 &&
+        incoming().firstSeenAt == request.time &&
+        incoming().lastSeenAt == request.time;
+
+      allow update: if isValidVisitorId(visitorId) &&
+        isValidSiteVisitor(incoming()) &&
+        incoming().firstSeenAt == existing().firstSeenAt &&
+        incoming().visits == existing().visits + 1 &&
+        incoming().lastSeenAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'device', 'activeTerm', 'lastTab', 'visits', 'dayKey', 'lastSeenAt'
+        ]);
+    }
   }
 }
