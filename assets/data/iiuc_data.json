@@ -362,7 +362,110 @@
               "section": "Lecture Plans"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "computer-organization-and-software-types",
+              "title": "Computer organization and software types",
+              "section": "Midterm"
+            },
+            {
+              "id": "problem-solving-and-flowcharts",
+              "title": "Problem solving and flowcharts",
+              "section": "Midterm"
+            },
+            {
+              "id": "c-program-structure-identifiers-and-keywords",
+              "title": "C program structure, identifiers and keywords",
+              "section": "Midterm"
+            },
+            {
+              "id": "data-types-variables-and-constants",
+              "title": "Data types, variables and constants",
+              "section": "Midterm"
+            },
+            {
+              "id": "arithmetic-unary-relational-logical-and-assignment-operators",
+              "title": "Arithmetic, unary, relational, logical and assignment operators",
+              "section": "Midterm"
+            },
+            {
+              "id": "operator-precedence-and-type-conversion",
+              "title": "Operator precedence and type conversion",
+              "section": "Midterm"
+            },
+            {
+              "id": "console-input-and-output",
+              "title": "Console input and output",
+              "section": "Midterm"
+            },
+            {
+              "id": "if-else-and-switch-statements",
+              "title": "If, else and switch statements",
+              "section": "Midterm"
+            },
+            {
+              "id": "while-do-while-and-for-loops",
+              "title": "While, do-while and for loops",
+              "section": "Midterm"
+            },
+            {
+              "id": "nested-loops-break-continue-and-goto",
+              "title": "Nested loops, break, continue and goto",
+              "section": "Final"
+            },
+            {
+              "id": "functions-prototypes-and-arguments",
+              "title": "Functions, prototypes and arguments",
+              "section": "Final"
+            },
+            {
+              "id": "recursion-and-storage-classes",
+              "title": "Recursion and storage classes",
+              "section": "Final"
+            },
+            {
+              "id": "one-dimensional-and-multidimensional-arrays",
+              "title": "One-dimensional and multidimensional arrays",
+              "section": "Final"
+            },
+            {
+              "id": "strings-and-string-library-functions",
+              "title": "Strings and string library functions",
+              "section": "Final"
+            },
+            {
+              "id": "pointers-and-pointer-arithmetic",
+              "title": "Pointers and pointer arithmetic",
+              "section": "Final"
+            },
+            {
+              "id": "dynamic-memory-allocation",
+              "title": "Dynamic memory allocation",
+              "section": "Final"
+            },
+            {
+              "id": "structures-self-referential-structures-and-unions",
+              "title": "Structures, self-referential structures and unions",
+              "section": "Final"
+            },
+            {
+              "id": "file-creation-reading-and-writing",
+              "title": "File creation, reading and writing",
+              "section": "Final"
+            },
+            {
+              "id": "bitwise-operations-and-bit-fields",
+              "title": "Bitwise operations and bit fields",
+              "section": "Final"
+            },
+            {
+              "id": "enums-command-line-parameters-headers-and-macros",
+              "title": "Enums, command-line parameters, headers and macros",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 173
         },
         {
           "code": "CSE-1122",
@@ -430,7 +533,50 @@
               "section": "General"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "c-compiler-setup-and-basic-programs",
+              "title": "C compiler setup and basic programs",
+              "section": "Course topics"
+            },
+            {
+              "id": "conditionals-and-branching-exercises",
+              "title": "Conditionals and branching exercises",
+              "section": "Course topics"
+            },
+            {
+              "id": "loops-and-nested-loops",
+              "title": "Loops and nested loops",
+              "section": "Course topics"
+            },
+            {
+              "id": "functions-and-recursion-exercises",
+              "title": "Functions and recursion exercises",
+              "section": "Course topics"
+            },
+            {
+              "id": "arrays-and-strings",
+              "title": "Arrays and strings",
+              "section": "Course topics"
+            },
+            {
+              "id": "pointer-and-structure-exercises",
+              "title": "Pointer and structure exercises",
+              "section": "Course topics"
+            },
+            {
+              "id": "files-and-bitwise-operations",
+              "title": "Files and bitwise operations",
+              "section": "Course topics"
+            },
+            {
+              "id": "console-project",
+              "title": "Console project",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 177
         },
         {
           "code": "EEE-1121",
@@ -630,7 +776,60 @@
               "section": "Final"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "dc-circuit-quantities-and-components",
+              "title": "DC circuit quantities and components",
+              "section": "Midterm"
+            },
+            {
+              "id": "ohm-s-and-kirchhoff-s-laws",
+              "title": "Ohm's and Kirchhoff's laws",
+              "section": "Midterm"
+            },
+            {
+              "id": "network-topology-mesh-and-nodal-analysis",
+              "title": "Network topology, mesh and nodal analysis",
+              "section": "Midterm"
+            },
+            {
+              "id": "superposition-reciprocity-thevenin-and-norton-theorems",
+              "title": "Superposition, reciprocity, Thevenin and Norton theorems",
+              "section": "Midterm"
+            },
+            {
+              "id": "signal-types-and-waveforms",
+              "title": "Signal types and waveforms",
+              "section": "Final"
+            },
+            {
+              "id": "ac-quantities-rms-and-average-values",
+              "title": "AC quantities, RMS and average values",
+              "section": "Final"
+            },
+            {
+              "id": "ac-circuits-and-power",
+              "title": "AC circuits and power",
+              "section": "Final"
+            },
+            {
+              "id": "phasor-algebra-and-impedance",
+              "title": "Phasor algebra and impedance",
+              "section": "Final"
+            },
+            {
+              "id": "rl-and-rc-filters",
+              "title": "RL and RC filters",
+              "section": "Final"
+            },
+            {
+              "id": "three-phase-circuits",
+              "title": "Three-phase circuits",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 145
         },
         {
           "code": "EEE-1122",
@@ -676,7 +875,45 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "lab-instruments-and-safe-measurement",
+              "title": "Lab instruments and safe measurement",
+              "section": "Course topics"
+            },
+            {
+              "id": "verify-ohm-s-and-kirchhoff-s-laws",
+              "title": "Verify Ohm's and Kirchhoff's laws",
+              "section": "Course topics"
+            },
+            {
+              "id": "verify-superposition-and-thevenin-theorems",
+              "title": "Verify superposition and Thevenin theorems",
+              "section": "Course topics"
+            },
+            {
+              "id": "oscilloscope-and-function-generator",
+              "title": "Oscilloscope and function generator",
+              "section": "Course topics"
+            },
+            {
+              "id": "proteus-simulation",
+              "title": "Proteus simulation",
+              "section": "Course topics"
+            },
+            {
+              "id": "series-and-parallel-rlc-circuits",
+              "title": "Series and parallel RLC circuits",
+              "section": "Course topics"
+            },
+            {
+              "id": "high-pass-and-low-pass-filters",
+              "title": "High-pass and low-pass filters",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 149
         },
         {
           "code": "MATH-1107",
@@ -756,7 +993,65 @@
               "section": "Final"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "functions-limits-and-continuity",
+              "title": "Functions, limits and continuity",
+              "section": "Midterm"
+            },
+            {
+              "id": "differentiability-and-derivative-meaning",
+              "title": "Differentiability and derivative meaning",
+              "section": "Midterm"
+            },
+            {
+              "id": "successive-differentiation-and-leibniz-theorem",
+              "title": "Successive differentiation and Leibniz theorem",
+              "section": "Midterm"
+            },
+            {
+              "id": "rolle-and-mean-value-theorems",
+              "title": "Rolle and mean-value theorems",
+              "section": "Midterm"
+            },
+            {
+              "id": "taylor-and-maclaurin-expansions",
+              "title": "Taylor and Maclaurin expansions",
+              "section": "Midterm"
+            },
+            {
+              "id": "partial-derivatives-and-euler-s-formula",
+              "title": "Partial derivatives and Euler's formula",
+              "section": "Final"
+            },
+            {
+              "id": "maxima-and-minima",
+              "title": "Maxima and minima",
+              "section": "Final"
+            },
+            {
+              "id": "indefinite-integration-methods",
+              "title": "Indefinite integration methods",
+              "section": "Final"
+            },
+            {
+              "id": "definite-integrals-and-properties",
+              "title": "Definite integrals and properties",
+              "section": "Final"
+            },
+            {
+              "id": "double-and-multiple-integration-jacobians",
+              "title": "Double and multiple integration, Jacobians",
+              "section": "Final"
+            },
+            {
+              "id": "areas-and-volumes-of-revolution",
+              "title": "Areas and volumes of revolution",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 100
         },
         {
           "code": "PHY-1101",
@@ -1028,7 +1323,75 @@
               "section": "Final"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "rigid-body-motion-and-rotational-dynamics",
+              "title": "Rigid-body motion and rotational dynamics",
+              "section": "Midterm"
+            },
+            {
+              "id": "gravitation-gravitational-potential-and-compound-pendulum",
+              "title": "Gravitation, gravitational potential and compound pendulum",
+              "section": "Midterm"
+            },
+            {
+              "id": "quantum-mechanics-wave-function-and-uncertainty",
+              "title": "Quantum mechanics, wave function and uncertainty",
+              "section": "Midterm"
+            },
+            {
+              "id": "elastic-waves-wave-equation-and-standing-waves",
+              "title": "Elastic waves, wave equation and standing waves",
+              "section": "Final"
+            },
+            {
+              "id": "sound-beats-doppler-effect-and-wave-velocities",
+              "title": "Sound, beats, Doppler effect and wave velocities",
+              "section": "Final"
+            },
+            {
+              "id": "simple-harmonic-motion-and-oscillator-energy",
+              "title": "Simple harmonic motion and oscillator energy",
+              "section": "Final"
+            },
+            {
+              "id": "damped-and-forced-oscillation-resonance",
+              "title": "Damped and forced oscillation, resonance",
+              "section": "Final"
+            },
+            {
+              "id": "thermodynamic-systems-and-laws",
+              "title": "Thermodynamic systems and laws",
+              "section": "Final"
+            },
+            {
+              "id": "carnot-engine-entropy-and-maxwell-relations",
+              "title": "Carnot engine, entropy and Maxwell relations",
+              "section": "Final"
+            },
+            {
+              "id": "optical-aberrations-and-interference",
+              "title": "Optical aberrations and interference",
+              "section": "Final"
+            },
+            {
+              "id": "young-s-experiment-thin-films-and-newton-s-rings",
+              "title": "Young's experiment, thin films and Newton's rings",
+              "section": "Final"
+            },
+            {
+              "id": "diffraction-and-resolving-power",
+              "title": "Diffraction and resolving power",
+              "section": "Final"
+            },
+            {
+              "id": "polarization-brewster-and-malus-laws",
+              "title": "Polarization, Brewster and Malus laws",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 126
         },
         {
           "code": "GEEL-1106",
@@ -1264,7 +1627,60 @@
               "section": "Final"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "prescribed-reading-first-half",
+              "title": "Prescribed reading, first half",
+              "section": "Midterm"
+            },
+            {
+              "id": "unseen-reading-scanning-and-skimming",
+              "title": "Unseen reading, scanning and skimming",
+              "section": "Midterm"
+            },
+            {
+              "id": "inference-summarizing-and-comprehension",
+              "title": "Inference, summarizing and comprehension",
+              "section": "Midterm"
+            },
+            {
+              "id": "sentence-construction-tense-and-voice",
+              "title": "Sentence construction, tense and voice",
+              "section": "Midterm"
+            },
+            {
+              "id": "paragraph-and-story-writing",
+              "title": "Paragraph and story writing",
+              "section": "Midterm"
+            },
+            {
+              "id": "speaking-dialogue-listening-and-vocabulary",
+              "title": "Speaking, dialogue, listening and vocabulary",
+              "section": "Midterm"
+            },
+            {
+              "id": "prescribed-reading-second-half",
+              "title": "Prescribed reading, second half",
+              "section": "Final"
+            },
+            {
+              "id": "unseen-reading-and-comprehension-practice",
+              "title": "Unseen reading and comprehension practice",
+              "section": "Final"
+            },
+            {
+              "id": "grammar-tense-articles-and-sentence-correction",
+              "title": "Grammar, tense, articles and sentence correction",
+              "section": "Final"
+            },
+            {
+              "id": "speaking-and-listening-practice",
+              "title": "Speaking and listening practice",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 62
         },
         {
           "code": "GEEM-1101",
@@ -1305,7 +1721,70 @@
               "section": "General"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "ethics-and-morality-introductory-quranic-text",
+              "title": "Ethics and morality, introductory Quranic text",
+              "section": "Midterm"
+            },
+            {
+              "id": "arabic-alphabet-and-basic-language",
+              "title": "Arabic alphabet and basic language",
+              "section": "Midterm"
+            },
+            {
+              "id": "creation-monotheism-and-social-conduct",
+              "title": "Creation, monotheism and social conduct",
+              "section": "Midterm"
+            },
+            {
+              "id": "sun-and-moon-letters-numbers-and-prepositions",
+              "title": "Sun and moon letters, numbers and prepositions",
+              "section": "Midterm"
+            },
+            {
+              "id": "family-duties-life-and-livelihood",
+              "title": "Family duties, life and livelihood",
+              "section": "Midterm"
+            },
+            {
+              "id": "arabic-demonstrative-pronouns",
+              "title": "Arabic demonstrative pronouns",
+              "section": "Midterm"
+            },
+            {
+              "id": "interest-loans-intoxicants-and-gambling-in-ethical-texts",
+              "title": "Interest, loans, intoxicants and gambling in ethical texts",
+              "section": "Final"
+            },
+            {
+              "id": "arabic-questions-days-months-and-word-formation",
+              "title": "Arabic questions, days, months and word formation",
+              "section": "Final"
+            },
+            {
+              "id": "marriage-mahr-and-divorce-ethics",
+              "title": "Marriage, mahr and divorce ethics",
+              "section": "Final"
+            },
+            {
+              "id": "arabic-verbs-and-particles",
+              "title": "Arabic verbs and particles",
+              "section": "Final"
+            },
+            {
+              "id": "parental-advice-and-human-character",
+              "title": "Parental advice and human character",
+              "section": "Final"
+            },
+            {
+              "id": "sentence-formation-and-conversation",
+              "title": "Sentence formation and conversation",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 59
         }
       ]
     },
@@ -1681,7 +2160,95 @@
               "section": "Lecture Plans"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "oop-concepts-and-c-console-i-o",
+              "title": "OOP concepts and C++ console I/O",
+              "section": "Midterm"
+            },
+            {
+              "id": "classes-objects-and-access-specifiers",
+              "title": "Classes, objects and access specifiers",
+              "section": "Midterm"
+            },
+            {
+              "id": "constructors-and-destructors",
+              "title": "Constructors and destructors",
+              "section": "Midterm"
+            },
+            {
+              "id": "object-pointers-arrays-and-references",
+              "title": "Object pointers, arrays and references",
+              "section": "Midterm"
+            },
+            {
+              "id": "inline-friend-and-static-functions",
+              "title": "Inline, friend and static functions",
+              "section": "Midterm"
+            },
+            {
+              "id": "dynamic-memory-and-this-pointer",
+              "title": "Dynamic memory and this pointer",
+              "section": "Midterm"
+            },
+            {
+              "id": "function-and-constructor-overloading",
+              "title": "Function and constructor overloading",
+              "section": "Midterm"
+            },
+            {
+              "id": "copy-constructors-defaults-and-overload-ambiguity",
+              "title": "Copy constructors, defaults and overload ambiguity",
+              "section": "Midterm"
+            },
+            {
+              "id": "unary-and-binary-operator-overloading",
+              "title": "Unary and binary operator overloading",
+              "section": "Final"
+            },
+            {
+              "id": "single-multiple-and-hierarchical-inheritance",
+              "title": "Single, multiple and hierarchical inheritance",
+              "section": "Final"
+            },
+            {
+              "id": "virtual-base-classes-and-derived-constructors",
+              "title": "Virtual base classes and derived constructors",
+              "section": "Final"
+            },
+            {
+              "id": "virtual-functions-and-polymorphism",
+              "title": "Virtual functions and polymorphism",
+              "section": "Final"
+            },
+            {
+              "id": "abstract-classes-binding-and-pure-virtual-functions",
+              "title": "Abstract classes, binding and pure virtual functions",
+              "section": "Final"
+            },
+            {
+              "id": "function-and-class-templates",
+              "title": "Function and class templates",
+              "section": "Final"
+            },
+            {
+              "id": "exception-handling",
+              "title": "Exception handling",
+              "section": "Final"
+            },
+            {
+              "id": "stl-containers-and-algorithms",
+              "title": "STL containers and algorithms",
+              "section": "Final"
+            },
+            {
+              "id": "streams-manipulators-and-file-i-o",
+              "title": "Streams, manipulators and file I/O",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 181
         },
         {
           "code": "CSE-1222",
@@ -1731,7 +2298,50 @@
               "section": "Lecture Plans"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "c-i-o-classes-and-objects",
+              "title": "C++ I/O, classes and objects",
+              "section": "Course topics"
+            },
+            {
+              "id": "constructors-pointers-and-references",
+              "title": "Constructors, pointers and references",
+              "section": "Course topics"
+            },
+            {
+              "id": "function-and-constructor-overloading",
+              "title": "Function and constructor overloading",
+              "section": "Course topics"
+            },
+            {
+              "id": "operator-overloading",
+              "title": "Operator overloading",
+              "section": "Course topics"
+            },
+            {
+              "id": "inheritance",
+              "title": "Inheritance",
+              "section": "Course topics"
+            },
+            {
+              "id": "virtual-functions-and-polymorphism",
+              "title": "Virtual functions and polymorphism",
+              "section": "Course topics"
+            },
+            {
+              "id": "templates-exceptions-and-stl",
+              "title": "Templates, exceptions and STL",
+              "section": "Course topics"
+            },
+            {
+              "id": "streams-and-file-i-o",
+              "title": "Streams and file I/O",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 185
         },
         {
           "code": "CSE-1223",
@@ -2045,7 +2655,90 @@
               "section": "Lecture Plans"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "sets-operations-and-representation",
+              "title": "Sets, operations and representation",
+              "section": "Midterm"
+            },
+            {
+              "id": "propositional-calculus-and-equivalences",
+              "title": "Propositional calculus and equivalences",
+              "section": "Midterm"
+            },
+            {
+              "id": "predicates-and-quantifiers",
+              "title": "Predicates and quantifiers",
+              "section": "Midterm"
+            },
+            {
+              "id": "functions-growth-and-sequences",
+              "title": "Functions, growth and sequences",
+              "section": "Midterm"
+            },
+            {
+              "id": "relations-equivalence-partitions-and-closure",
+              "title": "Relations, equivalence, partitions and closure",
+              "section": "Midterm"
+            },
+            {
+              "id": "divisibility-primes-gcd-and-lcm",
+              "title": "Divisibility, primes, GCD and LCM",
+              "section": "Final"
+            },
+            {
+              "id": "modular-arithmetic-and-congruences",
+              "title": "Modular arithmetic and congruences",
+              "section": "Final"
+            },
+            {
+              "id": "chinese-remainder-theorem",
+              "title": "Chinese remainder theorem",
+              "section": "Final"
+            },
+            {
+              "id": "proof-induction-and-recursion",
+              "title": "Proof, induction and recursion",
+              "section": "Final"
+            },
+            {
+              "id": "counting-inclusion-exclusion-and-pigeonhole-principle",
+              "title": "Counting, inclusion-exclusion and pigeonhole principle",
+              "section": "Final"
+            },
+            {
+              "id": "permutations-combinations-and-binomial-coefficients",
+              "title": "Permutations, combinations and binomial coefficients",
+              "section": "Final"
+            },
+            {
+              "id": "recurrence-relations",
+              "title": "Recurrence relations",
+              "section": "Final"
+            },
+            {
+              "id": "graph-representation-isomorphism-and-connectivity",
+              "title": "Graph representation, isomorphism and connectivity",
+              "section": "Final"
+            },
+            {
+              "id": "euler-and-hamilton-paths-shortest-paths",
+              "title": "Euler and Hamilton paths, shortest paths",
+              "section": "Final"
+            },
+            {
+              "id": "planarity-and-coloring",
+              "title": "Planarity and coloring",
+              "section": "Final"
+            },
+            {
+              "id": "trees-traversal-and-spanning-trees",
+              "title": "Trees, traversal and spanning trees",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 189
         },
         {
           "code": "EEE-1221",
@@ -2396,7 +3089,50 @@
               "description": "PDF",
               "section": "Syllabus & Outlines"
             }
-          ]
+          ],
+          "topics": [
+            {
+              "id": "semiconductors-and-pn-junctions",
+              "title": "Semiconductors and PN junctions",
+              "section": "Midterm"
+            },
+            {
+              "id": "diode-rectifiers-and-wave-shaping",
+              "title": "Diode rectifiers and wave shaping",
+              "section": "Midterm"
+            },
+            {
+              "id": "bjt-characteristics-configurations-and-biasing",
+              "title": "BJT characteristics, configurations and biasing",
+              "section": "Midterm"
+            },
+            {
+              "id": "jfets-and-mosfets",
+              "title": "JFETs and MOSFETs",
+              "section": "Final"
+            },
+            {
+              "id": "transistor-switches-and-multivibrators",
+              "title": "Transistor switches and multivibrators",
+              "section": "Final"
+            },
+            {
+              "id": "operational-amplifier-fundamentals",
+              "title": "Operational amplifier fundamentals",
+              "section": "Final"
+            },
+            {
+              "id": "feedback-and-oscillators",
+              "title": "Feedback and oscillators",
+              "section": "Final"
+            },
+            {
+              "id": "nonlinear-circuits-and-comparators",
+              "title": "Nonlinear circuits and comparators",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 152
         },
         {
           "code": "EEE-1222",
@@ -2427,7 +3163,50 @@
               "section": "Lab"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "basic-lab-instruments-and-safety",
+              "title": "Basic lab instruments and safety",
+              "section": "Course topics"
+            },
+            {
+              "id": "pn-and-zener-diode-characteristics",
+              "title": "PN and Zener diode characteristics",
+              "section": "Course topics"
+            },
+            {
+              "id": "half-wave-and-full-wave-rectification",
+              "title": "Half-wave and full-wave rectification",
+              "section": "Course topics"
+            },
+            {
+              "id": "midterm-experiment-review",
+              "title": "Midterm experiment review",
+              "section": "Course topics"
+            },
+            {
+              "id": "oscilloscope-and-signal-generation",
+              "title": "Oscilloscope and signal generation",
+              "section": "Course topics"
+            },
+            {
+              "id": "diode-circuits-and-waveform-analysis",
+              "title": "Diode circuits and waveform analysis",
+              "section": "Course topics"
+            },
+            {
+              "id": "transistor-and-amplifier-experiments",
+              "title": "Transistor and amplifier experiments",
+              "section": "Course topics"
+            },
+            {
+              "id": "circuit-simulation-and-project-implementation",
+              "title": "Circuit simulation and project implementation",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 156
         },
         {
           "code": "MATH-1207",
@@ -2579,7 +3358,65 @@
               "section": "Lecture Plans"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "change-of-axes-and-pairs-of-straight-lines",
+              "title": "Change of axes and pairs of straight lines",
+              "section": "Midterm"
+            },
+            {
+              "id": "general-second-degree-equation",
+              "title": "General second-degree equation",
+              "section": "Midterm"
+            },
+            {
+              "id": "3d-coordinates-direction-cosines-and-projections",
+              "title": "3D coordinates, direction cosines and projections",
+              "section": "Midterm"
+            },
+            {
+              "id": "plane-equations",
+              "title": "Plane equations",
+              "section": "Midterm"
+            },
+            {
+              "id": "3d-lines-angles-and-shortest-distance",
+              "title": "3D lines, angles and shortest distance",
+              "section": "Midterm"
+            },
+            {
+              "id": "spheres",
+              "title": "Spheres",
+              "section": "Midterm"
+            },
+            {
+              "id": "first-order-differential-equations",
+              "title": "First-order differential equations",
+              "section": "Final"
+            },
+            {
+              "id": "higher-order-linear-differential-equations",
+              "title": "Higher-order linear differential equations",
+              "section": "Final"
+            },
+            {
+              "id": "bessel-functions-and-legendre-polynomials",
+              "title": "Bessel functions and Legendre polynomials",
+              "section": "Final"
+            },
+            {
+              "id": "partial-differential-equations",
+              "title": "Partial differential equations",
+              "section": "Final"
+            },
+            {
+              "id": "applications-of-differential-equations",
+              "title": "Applications of differential equations",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 105
         },
         {
           "code": "PHY-1201",
@@ -2792,7 +3629,85 @@
               "description": "PDF",
               "section": "Syllabus & Outlines"
             }
-          ]
+          ],
+          "topics": [
+            {
+              "id": "electric-charge-electric-field-and-coulomb-s-law",
+              "title": "Electric charge, electric field and Coulomb's law",
+              "section": "Midterm"
+            },
+            {
+              "id": "gauss-s-law-and-potential",
+              "title": "Gauss's law and potential",
+              "section": "Midterm"
+            },
+            {
+              "id": "electric-dipoles-and-dielectrics",
+              "title": "Electric dipoles and dielectrics",
+              "section": "Midterm"
+            },
+            {
+              "id": "magnetic-induction-forces-and-hall-effect",
+              "title": "Magnetic induction, forces and Hall effect",
+              "section": "Midterm"
+            },
+            {
+              "id": "faraday-and-lenz-laws-self-and-mutual-induction",
+              "title": "Faraday and Lenz laws, self and mutual induction",
+              "section": "Midterm"
+            },
+            {
+              "id": "magnetic-materials-and-hysteresis",
+              "title": "Magnetic materials and hysteresis",
+              "section": "Midterm"
+            },
+            {
+              "id": "current-resistance-and-rc-circuits",
+              "title": "Current, resistance and RC circuits",
+              "section": "Midterm"
+            },
+            {
+              "id": "crystalline-and-non-crystalline-solids",
+              "title": "Crystalline and non-crystalline solids",
+              "section": "Final"
+            },
+            {
+              "id": "crystal-defects-and-bonding",
+              "title": "Crystal defects and bonding",
+              "section": "Final"
+            },
+            {
+              "id": "special-relativity-and-lorentz-transformations",
+              "title": "Special relativity and Lorentz transformations",
+              "section": "Final"
+            },
+            {
+              "id": "time-dilation-length-contraction-and-energy-mass-relation",
+              "title": "Time dilation, length contraction and energy-mass relation",
+              "section": "Final"
+            },
+            {
+              "id": "atomic-models-and-binding-energy",
+              "title": "Atomic models and binding energy",
+              "section": "Final"
+            },
+            {
+              "id": "photoelectric-and-compton-effects-matter-waves",
+              "title": "Photoelectric and Compton effects, matter waves",
+              "section": "Final"
+            },
+            {
+              "id": "x-rays-atomic-spectra-and-zeeman-effect",
+              "title": "X-rays, atomic spectra and Zeeman effect",
+              "section": "Final"
+            },
+            {
+              "id": "radioactive-decay-fission-and-fusion",
+              "title": "Radioactive decay, fission and fusion",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 130
         },
         {
           "code": "PHY-1204",
@@ -2823,7 +3738,8 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": []
         },
         {
           "code": "CSE-1230",
@@ -2873,7 +3789,60 @@
               "section": "Lab"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "console-i-o",
+              "title": "Console I/O",
+              "section": "Course topics"
+            },
+            {
+              "id": "branching",
+              "title": "Branching",
+              "section": "Course topics"
+            },
+            {
+              "id": "loops-and-arrays",
+              "title": "Loops and arrays",
+              "section": "Course topics"
+            },
+            {
+              "id": "strings-and-pattern-matching",
+              "title": "Strings and pattern matching",
+              "section": "Course topics"
+            },
+            {
+              "id": "stl-containers-algorithms-and-comparators",
+              "title": "STL containers, algorithms and comparators",
+              "section": "Course topics"
+            },
+            {
+              "id": "gcd-modular-arithmetic-and-primes",
+              "title": "GCD, modular arithmetic and primes",
+              "section": "Course topics"
+            },
+            {
+              "id": "functions-and-recursion",
+              "title": "Functions and recursion",
+              "section": "Course topics"
+            },
+            {
+              "id": "complexity-prefix-sums-and-counting-sort",
+              "title": "Complexity, prefix sums and counting sort",
+              "section": "Course topics"
+            },
+            {
+              "id": "binary-search-and-bounds",
+              "title": "Binary search and bounds",
+              "section": "Course topics"
+            },
+            {
+              "id": "binary-search-on-the-answer",
+              "title": "Binary search on the answer",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 192
         },
         {
           "code": "GEED-1201",
@@ -2938,7 +3907,55 @@
               "section": "General"
             }
           ],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "islam-and-islamic-creed",
+              "title": "Islam and Islamic creed",
+              "section": "Midterm"
+            },
+            {
+              "id": "belief-in-allah-and-monotheism",
+              "title": "Belief in Allah and monotheism",
+              "section": "Midterm"
+            },
+            {
+              "id": "belief-in-prophets-and-other-articles-of-faith",
+              "title": "Belief in prophets and other articles of faith",
+              "section": "Midterm"
+            },
+            {
+              "id": "meaning-and-types-of-worship",
+              "title": "Meaning and types of worship",
+              "section": "Final"
+            },
+            {
+              "id": "characteristics-of-worship-and-servants-of-allah",
+              "title": "Characteristics of worship and servants of Allah",
+              "section": "Final"
+            },
+            {
+              "id": "prayer-and-its-rules",
+              "title": "Prayer and its rules",
+              "section": "Final"
+            },
+            {
+              "id": "zakah-and-its-rules",
+              "title": "Zakah and its rules",
+              "section": "Final"
+            },
+            {
+              "id": "fasting-and-pilgrimage",
+              "title": "Fasting and pilgrimage",
+              "section": "Final"
+            },
+            {
+              "id": "ethical-concepts-of-defense-and-jihad",
+              "title": "Ethical concepts of defense and jihad",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 67
         }
       ]
     },
@@ -2975,7 +3992,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "data-organization-types-and-structures",
+              "title": "Data organization, types and structures",
+              "section": "Midterm"
+            },
+            {
+              "id": "array-storage-and-operations",
+              "title": "Array storage and operations",
+              "section": "Midterm"
+            },
+            {
+              "id": "linked-lists-and-operations",
+              "title": "Linked lists and operations",
+              "section": "Midterm"
+            },
+            {
+              "id": "stacks-and-applications",
+              "title": "Stacks and applications",
+              "section": "Final"
+            },
+            {
+              "id": "queues-deques-and-priority-queues",
+              "title": "Queues, deques and priority queues",
+              "section": "Final"
+            },
+            {
+              "id": "complexity-and-asymptotic-notation",
+              "title": "Complexity and asymptotic notation",
+              "section": "Final"
+            },
+            {
+              "id": "trees-and-binary-tree-traversals",
+              "title": "Trees and binary tree traversals",
+              "section": "Final"
+            },
+            {
+              "id": "graph-representations-and-traversal",
+              "title": "Graph representations and traversal",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 195
         },
         {
           "code": "CSE-2322",
@@ -2993,7 +4053,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "data-organization-and-basic-structures",
+              "title": "Data organization and basic structures",
+              "section": "Course topics"
+            },
+            {
+              "id": "implement-array-operations",
+              "title": "Implement array operations",
+              "section": "Course topics"
+            },
+            {
+              "id": "implement-linked-lists",
+              "title": "Implement linked lists",
+              "section": "Course topics"
+            },
+            {
+              "id": "implement-stacks",
+              "title": "Implement stacks",
+              "section": "Course topics"
+            },
+            {
+              "id": "implement-queues-and-priority-queues",
+              "title": "Implement queues and priority queues",
+              "section": "Course topics"
+            },
+            {
+              "id": "algorithm-complexity",
+              "title": "Algorithm complexity",
+              "section": "Course topics"
+            },
+            {
+              "id": "implement-trees-and-traversals",
+              "title": "Implement trees and traversals",
+              "section": "Course topics"
+            },
+            {
+              "id": "implement-graphs",
+              "title": "Implement graphs",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 199
         },
         {
           "code": "CSE-2323",
@@ -3024,7 +4127,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "number-systems-and-codes",
+              "title": "Number systems and codes",
+              "section": "Midterm"
+            },
+            {
+              "id": "boolean-algebra-and-logic-gates",
+              "title": "Boolean algebra and logic gates",
+              "section": "Midterm"
+            },
+            {
+              "id": "karnaugh-maps-and-boolean-simplification",
+              "title": "Karnaugh maps and Boolean simplification",
+              "section": "Midterm"
+            },
+            {
+              "id": "combinational-logic-adders-and-subtractors",
+              "title": "Combinational logic, adders and subtractors",
+              "section": "Midterm"
+            },
+            {
+              "id": "msi-and-lsi-logic-decoders-and-multiplexers",
+              "title": "MSI and LSI logic, decoders and multiplexers",
+              "section": "Final"
+            },
+            {
+              "id": "flip-flops-and-sequential-circuits",
+              "title": "Flip-flops and sequential circuits",
+              "section": "Final"
+            },
+            {
+              "id": "registers-counters-and-memory",
+              "title": "Registers, counters and memory",
+              "section": "Final"
+            },
+            {
+              "id": "register-transfers-and-processor-logic",
+              "title": "Register transfers and processor logic",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 202
         },
         {
           "code": "CSE-2324",
@@ -3042,7 +4188,45 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "number-systems-and-logic-gates",
+              "title": "Number systems and logic gates",
+              "section": "Course topics"
+            },
+            {
+              "id": "boolean-simplification-and-k-maps",
+              "title": "Boolean simplification and K-maps",
+              "section": "Course topics"
+            },
+            {
+              "id": "combinational-circuits",
+              "title": "Combinational circuits",
+              "section": "Course topics"
+            },
+            {
+              "id": "msi-and-lsi-circuits",
+              "title": "MSI and LSI circuits",
+              "section": "Course topics"
+            },
+            {
+              "id": "flip-flops-and-sequential-logic",
+              "title": "Flip-flops and sequential logic",
+              "section": "Course topics"
+            },
+            {
+              "id": "registers-counters-and-memory",
+              "title": "Registers, counters and memory",
+              "section": "Course topics"
+            },
+            {
+              "id": "register-transfers-and-processor-logic",
+              "title": "Register transfers and processor logic",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 206
         },
         {
           "code": "MATH-2307",
@@ -3073,7 +4257,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "matrix-algebra-and-operations",
+              "title": "Matrix algebra and operations",
+              "section": "Midterm"
+            },
+            {
+              "id": "linear-equations-and-vector-spaces",
+              "title": "Linear equations and vector spaces",
+              "section": "Midterm"
+            },
+            {
+              "id": "eigenvalues-and-eigenvectors",
+              "title": "Eigenvalues and eigenvectors",
+              "section": "Midterm"
+            },
+            {
+              "id": "matrix-factorization-and-svd",
+              "title": "Matrix factorization and SVD",
+              "section": "Final"
+            },
+            {
+              "id": "vector-algebra",
+              "title": "Vector algebra",
+              "section": "Final"
+            },
+            {
+              "id": "gradient-divergence-and-curl",
+              "title": "Gradient, divergence and curl",
+              "section": "Final"
+            },
+            {
+              "id": "line-surface-and-volume-integrals",
+              "title": "Line, surface and volume integrals",
+              "section": "Final"
+            },
+            {
+              "id": "divergence-green-and-stokes-theorems",
+              "title": "Divergence, Green and Stokes theorems",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 110
         },
         {
           "code": "STAT-2311",
@@ -3104,7 +4331,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "statistics-and-data-presentation",
+              "title": "Statistics and data presentation",
+              "section": "Midterm"
+            },
+            {
+              "id": "measures-of-central-tendency",
+              "title": "Measures of central tendency",
+              "section": "Midterm"
+            },
+            {
+              "id": "measures-of-dispersion",
+              "title": "Measures of dispersion",
+              "section": "Midterm"
+            },
+            {
+              "id": "correlation-and-regression",
+              "title": "Correlation and regression",
+              "section": "Final"
+            },
+            {
+              "id": "probability-and-conditional-probability",
+              "title": "Probability and conditional probability",
+              "section": "Final"
+            },
+            {
+              "id": "random-variables-and-expectation",
+              "title": "Random variables and expectation",
+              "section": "Final"
+            },
+            {
+              "id": "binomial-poisson-and-normal-distributions",
+              "title": "Binomial, Poisson and normal distributions",
+              "section": "Final"
+            },
+            {
+              "id": "estimation-and-hypothesis-tests",
+              "title": "Estimation and hypothesis tests",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 121
         },
         {
           "code": "CHEM-2301",
@@ -3135,7 +4405,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "periodic-table-and-periodic-properties",
+              "title": "Periodic table and periodic properties",
+              "section": "Midterm"
+            },
+            {
+              "id": "chemical-bonds",
+              "title": "Chemical bonds",
+              "section": "Midterm"
+            },
+            {
+              "id": "transition-and-inner-transition-elements",
+              "title": "Transition and inner-transition elements",
+              "section": "Midterm"
+            },
+            {
+              "id": "electrochemistry",
+              "title": "Electrochemistry",
+              "section": "Final"
+            },
+            {
+              "id": "solutions-and-concentration",
+              "title": "Solutions and concentration",
+              "section": "Final"
+            },
+            {
+              "id": "chemical-equilibrium",
+              "title": "Chemical equilibrium",
+              "section": "Final"
+            },
+            {
+              "id": "chemical-kinetics",
+              "title": "Chemical kinetics",
+              "section": "Final"
+            },
+            {
+              "id": "surface-chemistry-and-adsorption",
+              "title": "Surface chemistry and adsorption",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 140
         },
         {
           "code": "CSE-2340",
@@ -3144,7 +4457,60 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "introduction-to-software-development",
+              "title": "Introduction to software development",
+              "section": "Midterm"
+            },
+            {
+              "id": "file-i-o-and-exception-handling",
+              "title": "File I/O and exception handling",
+              "section": "Midterm"
+            },
+            {
+              "id": "data-structures-oop-inheritance-and-interfaces",
+              "title": "Data structures, OOP, inheritance and interfaces",
+              "section": "Midterm"
+            },
+            {
+              "id": "debugging-and-logging",
+              "title": "Debugging and logging",
+              "section": "Midterm"
+            },
+            {
+              "id": "multithreading",
+              "title": "Multithreading",
+              "section": "Final"
+            },
+            {
+              "id": "regular-expressions-and-unit-tests",
+              "title": "Regular expressions and unit tests",
+              "section": "Final"
+            },
+            {
+              "id": "web-sockets-html-and-http",
+              "title": "Web, sockets, HTML and HTTP",
+              "section": "Final"
+            },
+            {
+              "id": "servers-cookies-and-sessions",
+              "title": "Servers, cookies and sessions",
+              "section": "Final"
+            },
+            {
+              "id": "sql-and-jdbc",
+              "title": "SQL and JDBC",
+              "section": "Final"
+            },
+            {
+              "id": "final-project-and-review",
+              "title": "Final project and review",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 209
         },
         {
           "code": "GEED-2302",
@@ -3166,7 +4532,50 @@
           ],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "introduction-to-quranic-sciences",
+              "title": "Introduction to Quranic sciences",
+              "section": "Course topics"
+            },
+            {
+              "id": "revelation-and-wahi",
+              "title": "Revelation and Wahi",
+              "section": "Course topics"
+            },
+            {
+              "id": "verses-chapters-and-text-divisions",
+              "title": "Verses, chapters and text divisions",
+              "section": "Course topics"
+            },
+            {
+              "id": "makki-and-madani-revelation",
+              "title": "Makki and Madani revelation",
+              "section": "Course topics"
+            },
+            {
+              "id": "transmission-and-compilation",
+              "title": "Transmission and compilation",
+              "section": "Course topics"
+            },
+            {
+              "id": "inimitability-of-the-quran",
+              "title": "Inimitability of the Quran",
+              "section": "Course topics"
+            },
+            {
+              "id": "sunnah-and-hadith",
+              "title": "Sunnah and Hadith",
+              "section": "Course topics"
+            },
+            {
+              "id": "hadith-terminology-and-classifications",
+              "title": "Hadith terminology and classifications",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 73
         }
       ]
     },
@@ -3203,7 +4612,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "algorithm-analysis-and-complexity",
+              "title": "Algorithm analysis and complexity",
+              "section": "Midterm"
+            },
+            {
+              "id": "divide-and-conquer-sorting-and-heaps",
+              "title": "Divide-and-conquer sorting and heaps",
+              "section": "Midterm"
+            },
+            {
+              "id": "dynamic-programming",
+              "title": "Dynamic programming",
+              "section": "Midterm"
+            },
+            {
+              "id": "greedy-algorithms-and-string-matching",
+              "title": "Greedy algorithms and string matching",
+              "section": "Final"
+            },
+            {
+              "id": "graph-representation-and-traversals",
+              "title": "Graph representation and traversals",
+              "section": "Final"
+            },
+            {
+              "id": "shortest-path-algorithms",
+              "title": "Shortest path algorithms",
+              "section": "Final"
+            },
+            {
+              "id": "computational-geometry-and-number-theory",
+              "title": "Computational geometry and number theory",
+              "section": "Final"
+            },
+            {
+              "id": "np-completeness-and-hard-problems",
+              "title": "NP-completeness and hard problems",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 213
         },
         {
           "code": "CSE-2422",
@@ -3221,7 +4673,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "insertion-merge-and-quick-sort",
+              "title": "Insertion, merge and quick sort",
+              "section": "Course topics"
+            },
+            {
+              "id": "heap-sort-and-priority-queues",
+              "title": "Heap sort and priority queues",
+              "section": "Course topics"
+            },
+            {
+              "id": "dynamic-programming-and-optimization",
+              "title": "Dynamic programming and optimization",
+              "section": "Course topics"
+            },
+            {
+              "id": "greedy-algorithms-and-huffman-coding",
+              "title": "Greedy algorithms and Huffman coding",
+              "section": "Course topics"
+            },
+            {
+              "id": "bfs-dfs-and-minimum-spanning-trees",
+              "title": "BFS, DFS and minimum spanning trees",
+              "section": "Course topics"
+            },
+            {
+              "id": "advanced-shortest-paths",
+              "title": "Advanced shortest paths",
+              "section": "Course topics"
+            },
+            {
+              "id": "string-matching-algorithms",
+              "title": "String matching algorithms",
+              "section": "Course topics"
+            },
+            {
+              "id": "extended-euclidean-algorithm-and-problem-solving",
+              "title": "Extended Euclidean algorithm and problem solving",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 218
         },
         {
           "code": "CSE-2423",
@@ -3252,7 +4747,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "database-concepts-and-architecture",
+              "title": "Database concepts and architecture",
+              "section": "Midterm"
+            },
+            {
+              "id": "entity-relationship-modeling",
+              "title": "Entity-relationship modeling",
+              "section": "Midterm"
+            },
+            {
+              "id": "relational-algebra-and-sql",
+              "title": "Relational algebra and SQL",
+              "section": "Midterm"
+            },
+            {
+              "id": "integrity-security-and-relational-design",
+              "title": "Integrity, security and relational design",
+              "section": "Final"
+            },
+            {
+              "id": "functional-dependencies-and-normalization",
+              "title": "Functional dependencies and normalization",
+              "section": "Final"
+            },
+            {
+              "id": "indexing-and-hashing",
+              "title": "Indexing and hashing",
+              "section": "Final"
+            },
+            {
+              "id": "transactions-and-acid",
+              "title": "Transactions and ACID",
+              "section": "Final"
+            },
+            {
+              "id": "concurrency-control-recovery-and-distributed-databases",
+              "title": "Concurrency control, recovery and distributed databases",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 222
         },
         {
           "code": "CSE-2424",
@@ -3270,7 +4808,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "relational-databases-and-oracle-sql",
+              "title": "Relational databases and Oracle SQL",
+              "section": "Course topics"
+            },
+            {
+              "id": "select-and-filtering",
+              "title": "SELECT and filtering",
+              "section": "Course topics"
+            },
+            {
+              "id": "single-row-functions",
+              "title": "Single-row functions",
+              "section": "Course topics"
+            },
+            {
+              "id": "multi-table-queries-and-joins",
+              "title": "Multi-table queries and joins",
+              "section": "Course topics"
+            },
+            {
+              "id": "aggregation-and-subqueries",
+              "title": "Aggregation and subqueries",
+              "section": "Course topics"
+            },
+            {
+              "id": "data-manipulation-tables-and-constraints",
+              "title": "Data manipulation, tables and constraints",
+              "section": "Course topics"
+            },
+            {
+              "id": "pl-sql-variables-and-executable-statements",
+              "title": "PL/SQL variables and executable statements",
+              "section": "Course topics"
+            },
+            {
+              "id": "nosql-and-mongodb",
+              "title": "NoSQL and MongoDB",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 226
         },
         {
           "code": "CSE-2427",
@@ -3301,7 +4882,45 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "regular-languages-and-finite-automata",
+              "title": "Regular languages and finite automata",
+              "section": "Midterm"
+            },
+            {
+              "id": "nfa-dfa-and-regular-expressions",
+              "title": "NFA, DFA and regular expressions",
+              "section": "Midterm"
+            },
+            {
+              "id": "properties-and-limits-of-regular-languages",
+              "title": "Properties and limits of regular languages",
+              "section": "Midterm"
+            },
+            {
+              "id": "context-free-grammars-and-languages",
+              "title": "Context-free grammars and languages",
+              "section": "Final"
+            },
+            {
+              "id": "pushdown-automata",
+              "title": "Pushdown automata",
+              "section": "Final"
+            },
+            {
+              "id": "church-turing-thesis-and-turing-machines",
+              "title": "Church-Turing thesis and Turing machines",
+              "section": "Final"
+            },
+            {
+              "id": "computability-and-undecidability",
+              "title": "Computability and undecidability",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 229
         },
         {
           "code": "MATH-2407",
@@ -3332,7 +4951,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "complex-functions-and-mappings",
+              "title": "Complex functions and mappings",
+              "section": "Midterm"
+            },
+            {
+              "id": "complex-differentiation-and-cauchy-riemann-equations",
+              "title": "Complex differentiation and Cauchy-Riemann equations",
+              "section": "Midterm"
+            },
+            {
+              "id": "contour-integration-and-cauchy-s-theorem",
+              "title": "Contour integration and Cauchy's theorem",
+              "section": "Midterm"
+            },
+            {
+              "id": "fourier-series",
+              "title": "Fourier series",
+              "section": "Final"
+            },
+            {
+              "id": "spectral-analysis-and-convolution",
+              "title": "Spectral analysis and convolution",
+              "section": "Final"
+            },
+            {
+              "id": "fourier-transform-and-inverse",
+              "title": "Fourier transform and inverse",
+              "section": "Final"
+            },
+            {
+              "id": "laplace-transforms",
+              "title": "Laplace transforms",
+              "section": "Final"
+            },
+            {
+              "id": "fourier-analysis-in-matlab",
+              "title": "Fourier analysis in MATLAB",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 115
         },
         {
           "code": "EEE-2421",
@@ -3354,7 +5016,50 @@
           ],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "electrical-machines-and-drives",
+              "title": "Electrical machines and drives",
+              "section": "Midterm"
+            },
+            {
+              "id": "transformers",
+              "title": "Transformers",
+              "section": "Midterm"
+            },
+            {
+              "id": "dc-motor-drives",
+              "title": "DC motor drives",
+              "section": "Midterm"
+            },
+            {
+              "id": "induction-motor-drives",
+              "title": "Induction motor drives",
+              "section": "Final"
+            },
+            {
+              "id": "synchronous-stepper-and-reluctance-motor-drives",
+              "title": "Synchronous, stepper and reluctance motor drives",
+              "section": "Final"
+            },
+            {
+              "id": "measurements-and-instrumentation",
+              "title": "Measurements and instrumentation",
+              "section": "Final"
+            },
+            {
+              "id": "instrumentation-amplifiers",
+              "title": "Instrumentation amplifiers",
+              "section": "Final"
+            },
+            {
+              "id": "transducers-and-non-electrical-measurement",
+              "title": "Transducers and non-electrical measurement",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 159
         },
         {
           "code": "EEE-2422",
@@ -3363,7 +5068,50 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "lab-instruments",
+              "title": "Lab instruments",
+              "section": "Course topics"
+            },
+            {
+              "id": "microcontrollers-and-arduino-uno",
+              "title": "Microcontrollers and Arduino Uno",
+              "section": "Course topics"
+            },
+            {
+              "id": "arduino-control-projects",
+              "title": "Arduino control projects",
+              "section": "Course topics"
+            },
+            {
+              "id": "sensors",
+              "title": "Sensors",
+              "section": "Course topics"
+            },
+            {
+              "id": "midterm-review",
+              "title": "Midterm review",
+              "section": "Course topics"
+            },
+            {
+              "id": "output-devices",
+              "title": "Output devices",
+              "section": "Course topics"
+            },
+            {
+              "id": "sensor-based-control",
+              "title": "Sensor-based control",
+              "section": "Course topics"
+            },
+            {
+              "id": "arduino-project",
+              "title": "Arduino project",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 168
         },
         {
           "code": "ME-2412",
@@ -3372,7 +5120,45 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "engineering-drawing-basics",
+              "title": "Engineering drawing basics",
+              "section": "Course topics"
+            },
+            {
+              "id": "orthographic-projection",
+              "title": "Orthographic projection",
+              "section": "Course topics"
+            },
+            {
+              "id": "isometric-drawing",
+              "title": "Isometric drawing",
+              "section": "Course topics"
+            },
+            {
+              "id": "dimensioning",
+              "title": "Dimensioning",
+              "section": "Course topics"
+            },
+            {
+              "id": "cad-basics",
+              "title": "CAD basics",
+              "section": "Course topics"
+            },
+            {
+              "id": "advanced-2d-drafting",
+              "title": "Advanced 2D drafting",
+              "section": "Course topics"
+            },
+            {
+              "id": "final-technical-drawing",
+              "title": "Final technical drawing",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 164
         },
         {
           "code": "CSE-2430",
@@ -3390,7 +5176,60 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "time-and-space-complexity",
+              "title": "Time and space complexity",
+              "section": "Course topics"
+            },
+            {
+              "id": "stl-containers-and-algorithms",
+              "title": "STL containers and algorithms",
+              "section": "Course topics"
+            },
+            {
+              "id": "binary-search",
+              "title": "Binary search",
+              "section": "Course topics"
+            },
+            {
+              "id": "linked-lists",
+              "title": "Linked lists",
+              "section": "Course topics"
+            },
+            {
+              "id": "brute-force-and-greedy-approaches",
+              "title": "Brute force and greedy approaches",
+              "section": "Course topics"
+            },
+            {
+              "id": "recursion",
+              "title": "Recursion",
+              "section": "Course topics"
+            },
+            {
+              "id": "sorting",
+              "title": "Sorting",
+              "section": "Course topics"
+            },
+            {
+              "id": "graph-and-tree-algorithms",
+              "title": "Graph and tree algorithms",
+              "section": "Course topics"
+            },
+            {
+              "id": "number-theory",
+              "title": "Number theory",
+              "section": "Course topics"
+            },
+            {
+              "id": "dynamic-programming",
+              "title": "Dynamic programming",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 233
         },
         {
           "code": "GEBL-2401",
@@ -3412,7 +5251,55 @@
           ],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "bengali-language-origins-and-development",
+              "title": "Bengali language origins and development",
+              "section": "Course topics"
+            },
+            {
+              "id": "letters-and-sounds",
+              "title": "Letters and sounds",
+              "section": "Course topics"
+            },
+            {
+              "id": "spelling-and-punctuation",
+              "title": "Spelling and punctuation",
+              "section": "Course topics"
+            },
+            {
+              "id": "translation-and-short-writing",
+              "title": "Translation and short writing",
+              "section": "Course topics"
+            },
+            {
+              "id": "report-statement-and-letter-writing",
+              "title": "Report, statement and letter writing",
+              "section": "Course topics"
+            },
+            {
+              "id": "prescribed-poems",
+              "title": "Prescribed poems",
+              "section": "Course topics"
+            },
+            {
+              "id": "prescribed-short-stories",
+              "title": "Prescribed short stories",
+              "section": "Course topics"
+            },
+            {
+              "id": "prescribed-essays",
+              "title": "Prescribed essays",
+              "section": "Course topics"
+            },
+            {
+              "id": "drama-kabar",
+              "title": "Drama: Kabar",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 84
         },
         {
           "code": "GEHE-3601",
@@ -3421,7 +5308,8 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": []
         }
       ]
     },
@@ -3458,7 +5346,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "computer-architecture-and-performance",
+              "title": "Computer architecture and performance",
+              "section": "Midterm"
+            },
+            {
+              "id": "instruction-sets-and-data-access",
+              "title": "Instruction sets and data access",
+              "section": "Midterm"
+            },
+            {
+              "id": "arithmetic-and-logic-operations-alu-and-floating-point",
+              "title": "Arithmetic and logic operations, ALU and floating point",
+              "section": "Midterm"
+            },
+            {
+              "id": "single-cycle-datapath-and-control",
+              "title": "Single-cycle datapath and control",
+              "section": "Final"
+            },
+            {
+              "id": "multi-cycle-datapath-and-control",
+              "title": "Multi-cycle datapath and control",
+              "section": "Final"
+            },
+            {
+              "id": "pipelining-and-hazards",
+              "title": "Pipelining and hazards",
+              "section": "Final"
+            },
+            {
+              "id": "memory-hierarchy-and-cache",
+              "title": "Memory hierarchy and cache",
+              "section": "Final"
+            },
+            {
+              "id": "i-o-systems-interrupts-and-dma",
+              "title": "I/O systems, interrupts and DMA",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 236
         },
         {
           "code": "CSE-3523",
@@ -3489,7 +5420,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "microprocessor-fundamentals-and-buses",
+              "title": "Microprocessor fundamentals and buses",
+              "section": "Midterm"
+            },
+            {
+              "id": "8086-architecture-registers-and-addressing",
+              "title": "8086 architecture, registers and addressing",
+              "section": "Midterm"
+            },
+            {
+              "id": "instruction-sets-and-execution-cycles",
+              "title": "Instruction sets and execution cycles",
+              "section": "Midterm"
+            },
+            {
+              "id": "interrupt-systems",
+              "title": "Interrupt systems",
+              "section": "Final"
+            },
+            {
+              "id": "advanced-microprocessors-pipelines-and-dma",
+              "title": "Advanced microprocessors, pipelines and DMA",
+              "section": "Final"
+            },
+            {
+              "id": "i-o-interfaces-and-8255a",
+              "title": "I/O interfaces and 8255A",
+              "section": "Final"
+            },
+            {
+              "id": "8051-microcontrollers-and-embedded-systems",
+              "title": "8051 microcontrollers and embedded systems",
+              "section": "Final"
+            },
+            {
+              "id": "internet-of-things",
+              "title": "Internet of Things",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 241
         },
         {
           "code": "CSE-3524",
@@ -3507,7 +5481,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "8086-trainer-arithmetic",
+              "title": "8086 trainer arithmetic",
+              "section": "Course topics"
+            },
+            {
+              "id": "assembly-programming",
+              "title": "Assembly programming",
+              "section": "Course topics"
+            },
+            {
+              "id": "8086-serial-monitor",
+              "title": "8086 serial monitor",
+              "section": "Course topics"
+            },
+            {
+              "id": "8051-and-simulation-tools",
+              "title": "8051 and simulation tools",
+              "section": "Course topics"
+            },
+            {
+              "id": "led-matrix-and-seven-segment-displays",
+              "title": "LED matrix and seven-segment displays",
+              "section": "Course topics"
+            },
+            {
+              "id": "arduino-led-and-potentiometer",
+              "title": "Arduino LED and potentiometer",
+              "section": "Course topics"
+            },
+            {
+              "id": "arduino-lcd-interface",
+              "title": "Arduino LCD interface",
+              "section": "Course topics"
+            },
+            {
+              "id": "final-project-proposal",
+              "title": "Final project proposal",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 245
         },
         {
           "code": "CSE-3525",
@@ -3525,7 +5542,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "communication-and-network-models",
+              "title": "Communication and network models",
+              "section": "Course topics"
+            },
+            {
+              "id": "analog-and-digital-signals",
+              "title": "Analog and digital signals",
+              "section": "Course topics"
+            },
+            {
+              "id": "digital-encoding",
+              "title": "Digital encoding",
+              "section": "Course topics"
+            },
+            {
+              "id": "digital-to-analog-modulation",
+              "title": "Digital-to-analog modulation",
+              "section": "Course topics"
+            },
+            {
+              "id": "multiplexing",
+              "title": "Multiplexing",
+              "section": "Course topics"
+            },
+            {
+              "id": "data-link-control-and-error-detection",
+              "title": "Data link control and error detection",
+              "section": "Course topics"
+            },
+            {
+              "id": "wired-and-wireless-lans",
+              "title": "Wired and wireless LANs",
+              "section": "Course topics"
+            },
+            {
+              "id": "cellular-satellite-and-sonet-sdh-networks",
+              "title": "Cellular, satellite and SONET/SDH networks",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 318
         },
         {
           "code": "CSE-3527",
@@ -3556,7 +5616,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "compiler-structure-and-phases",
+              "title": "Compiler structure and phases",
+              "section": "Midterm"
+            },
+            {
+              "id": "grammars-and-parse-trees",
+              "title": "Grammars and parse trees",
+              "section": "Midterm"
+            },
+            {
+              "id": "lexical-analysis-and-automata",
+              "title": "Lexical analysis and automata",
+              "section": "Midterm"
+            },
+            {
+              "id": "top-down-parsing-first-and-follow",
+              "title": "Top-down parsing, FIRST and FOLLOW",
+              "section": "Final"
+            },
+            {
+              "id": "bottom-up-parsing-and-lr-parsers",
+              "title": "Bottom-up parsing and LR parsers",
+              "section": "Final"
+            },
+            {
+              "id": "syntax-directed-translation-and-types",
+              "title": "Syntax-directed translation and types",
+              "section": "Final"
+            },
+            {
+              "id": "runtime-storage-and-intermediate-code",
+              "title": "Runtime storage and intermediate code",
+              "section": "Final"
+            },
+            {
+              "id": "code-generation-and-optimization",
+              "title": "Code generation and optimization",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 249
         },
         {
           "code": "CSE-3528",
@@ -3574,7 +5677,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "compiler-construction-foundations",
+              "title": "Compiler construction foundations",
+              "section": "Course topics"
+            },
+            {
+              "id": "lexical-analysis",
+              "title": "Lexical analysis",
+              "section": "Course topics"
+            },
+            {
+              "id": "lex-and-yacc",
+              "title": "LEX and YACC",
+              "section": "Course topics"
+            },
+            {
+              "id": "syntax-analysis",
+              "title": "Syntax analysis",
+              "section": "Course topics"
+            },
+            {
+              "id": "grammar-transformations",
+              "title": "Grammar transformations",
+              "section": "Course topics"
+            },
+            {
+              "id": "parsing-tables",
+              "title": "Parsing tables",
+              "section": "Course topics"
+            },
+            {
+              "id": "integrated-compiler-project",
+              "title": "Integrated compiler project",
+              "section": "Course topics"
+            },
+            {
+              "id": "lab-report-and-project-review",
+              "title": "Lab report and project review",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 254
         },
         {
           "code": "CSE-3529",
@@ -3605,7 +5751,45 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "system-and-information-concepts",
+              "title": "System and information concepts",
+              "section": "Course topics"
+            },
+            {
+              "id": "information-gathering-and-sdlc",
+              "title": "Information gathering and SDLC",
+              "section": "Course topics"
+            },
+            {
+              "id": "feasibility-and-cost-benefit-analysis",
+              "title": "Feasibility and cost-benefit analysis",
+              "section": "Course topics"
+            },
+            {
+              "id": "data-flow-diagrams-and-decision-tools",
+              "title": "Data flow diagrams and decision tools",
+              "section": "Course topics"
+            },
+            {
+              "id": "system-design-and-construction",
+              "title": "System design and construction",
+              "section": "Course topics"
+            },
+            {
+              "id": "testing-and-quality-assurance",
+              "title": "Testing and quality assurance",
+              "section": "Course topics"
+            },
+            {
+              "id": "system-implementation-and-maintenance",
+              "title": "System implementation and maintenance",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 259
         },
         {
           "code": "CSE-3532",
@@ -3623,7 +5807,45 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "html-structure-and-forms",
+              "title": "HTML structure and forms",
+              "section": "Course topics"
+            },
+            {
+              "id": "css-styles-and-layout",
+              "title": "CSS styles and layout",
+              "section": "Course topics"
+            },
+            {
+              "id": "javascript-and-dom",
+              "title": "JavaScript and DOM",
+              "section": "Course topics"
+            },
+            {
+              "id": "php-syntax-and-form-handling",
+              "title": "PHP syntax and form handling",
+              "section": "Course topics"
+            },
+            {
+              "id": "php-sessions-and-databases",
+              "title": "PHP sessions and databases",
+              "section": "Course topics"
+            },
+            {
+              "id": "mysql-queries-and-joins",
+              "title": "MySQL queries and joins",
+              "section": "Course topics"
+            },
+            {
+              "id": "mysql-tables-keys-views-and-aggregation",
+              "title": "MySQL tables, keys, views and aggregation",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 264
         },
         {
           "code": "GEED-3508",
@@ -3632,7 +5854,36 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "politics-law-constitution-and-government",
+              "title": "Politics, law, constitution and government",
+              "section": "Course topics"
+            },
+            {
+              "id": "citizenship-and-citizen-state-relationships",
+              "title": "Citizenship and citizen-state relationships",
+              "section": "Course topics"
+            },
+            {
+              "id": "personal-family-and-social-behavior",
+              "title": "Personal, family and social behavior",
+              "section": "Course topics"
+            },
+            {
+              "id": "ethical-principles-for-dress-food-and-drink",
+              "title": "Ethical principles for dress, food and drink",
+              "section": "Course topics"
+            },
+            {
+              "id": "islamic-economic-system-and-festivals",
+              "title": "Islamic economic system and festivals",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 77,
+          "topic_source_note": "Learning outcomes only; the detailed topic table is missing."
         }
       ]
     },
@@ -3656,7 +5907,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "operating-system-fundamentals",
+              "title": "Operating system fundamentals",
+              "section": "Midterm"
+            },
+            {
+              "id": "processes-and-cpu-scheduling",
+              "title": "Processes and CPU scheduling",
+              "section": "Midterm"
+            },
+            {
+              "id": "synchronization-and-critical-sections",
+              "title": "Synchronization and critical sections",
+              "section": "Midterm"
+            },
+            {
+              "id": "deadlocks",
+              "title": "Deadlocks",
+              "section": "Final"
+            },
+            {
+              "id": "memory-management",
+              "title": "Memory management",
+              "section": "Final"
+            },
+            {
+              "id": "virtual-memory",
+              "title": "Virtual memory",
+              "section": "Final"
+            },
+            {
+              "id": "file-systems",
+              "title": "File systems",
+              "section": "Final"
+            },
+            {
+              "id": "protection-and-security",
+              "title": "Protection and security",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 278
         },
         {
           "code": "CSE-3632",
@@ -3674,7 +5968,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "system-administration",
+              "title": "System administration",
+              "section": "Midterm"
+            },
+            {
+              "id": "process-listing-and-monitoring",
+              "title": "Process listing and monitoring",
+              "section": "Midterm"
+            },
+            {
+              "id": "cpu-scheduling-exercises",
+              "title": "CPU scheduling exercises",
+              "section": "Midterm"
+            },
+            {
+              "id": "process-synchronization",
+              "title": "Process synchronization",
+              "section": "Final"
+            },
+            {
+              "id": "deadlock-management",
+              "title": "Deadlock management",
+              "section": "Final"
+            },
+            {
+              "id": "memory-management",
+              "title": "Memory management",
+              "section": "Final"
+            },
+            {
+              "id": "disk-scheduling",
+              "title": "Disk scheduling",
+              "section": "Final"
+            },
+            {
+              "id": "mini-project",
+              "title": "Mini project",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 283
         },
         {
           "code": "CSE-3633",
@@ -3692,7 +6029,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "internet-architecture-osi-and-tcp-ip",
+              "title": "Internet architecture, OSI and TCP/IP",
+              "section": "Midterm"
+            },
+            {
+              "id": "data-link-protocols-and-aloha",
+              "title": "Data link protocols and ALOHA",
+              "section": "Midterm"
+            },
+            {
+              "id": "csma-and-wireless-networks",
+              "title": "CSMA and wireless networks",
+              "section": "Midterm"
+            },
+            {
+              "id": "network-layer-routing-and-switching",
+              "title": "Network layer, routing and switching",
+              "section": "Midterm"
+            },
+            {
+              "id": "network-addressing-and-internetworking",
+              "title": "Network addressing and internetworking",
+              "section": "Final"
+            },
+            {
+              "id": "transport-layer-protocols",
+              "title": "Transport layer protocols",
+              "section": "Final"
+            },
+            {
+              "id": "congestion-and-flow-control",
+              "title": "Congestion and flow control",
+              "section": "Final"
+            },
+            {
+              "id": "application-layer-protocols",
+              "title": "Application layer protocols",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 288
         },
         {
           "code": "CSE-3634",
@@ -3710,7 +6090,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "network-simulator-setup-and-two-node-network",
+              "title": "Network simulator setup and two-node network",
+              "section": "Course topics"
+            },
+            {
+              "id": "network-enhancement",
+              "title": "Network enhancement",
+              "section": "Course topics"
+            },
+            {
+              "id": "throughput-and-delay-analysis",
+              "title": "Throughput and delay analysis",
+              "section": "Course topics"
+            },
+            {
+              "id": "real-world-network-simulation",
+              "title": "Real-world network simulation",
+              "section": "Course topics"
+            },
+            {
+              "id": "aloha-experiments",
+              "title": "ALOHA experiments",
+              "section": "Course topics"
+            },
+            {
+              "id": "ieee-802-11-experiments",
+              "title": "IEEE 802.11 experiments",
+              "section": "Course topics"
+            },
+            {
+              "id": "gns3-and-network-device-commands",
+              "title": "GNS3 and network device commands",
+              "section": "Course topics"
+            },
+            {
+              "id": "final-project-report-and-viva",
+              "title": "Final project, report and viva",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 294
         },
         {
           "code": "CSE-3635",
@@ -3728,7 +6151,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "ai-foundations-and-intelligent-agents",
+              "title": "AI foundations and intelligent agents",
+              "section": "Midterm"
+            },
+            {
+              "id": "uninformed-and-heuristic-search",
+              "title": "Uninformed and heuristic search",
+              "section": "Midterm"
+            },
+            {
+              "id": "game-playing-and-alpha-beta-pruning",
+              "title": "Game playing and alpha-beta pruning",
+              "section": "Midterm"
+            },
+            {
+              "id": "propositional-and-first-order-logic",
+              "title": "Propositional and first-order logic",
+              "section": "Final"
+            },
+            {
+              "id": "probabilistic-reasoning-and-bayes-theorem",
+              "title": "Probabilistic reasoning and Bayes theorem",
+              "section": "Final"
+            },
+            {
+              "id": "expert-systems",
+              "title": "Expert systems",
+              "section": "Final"
+            },
+            {
+              "id": "machine-learning-and-decision-trees",
+              "title": "Machine learning and decision trees",
+              "section": "Final"
+            },
+            {
+              "id": "natural-language-processing",
+              "title": "Natural language processing",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 298
         },
         {
           "code": "CSE-3636",
@@ -3746,7 +6212,30 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "python-setup-syntax-and-functions",
+              "title": "Python setup, syntax and functions",
+              "section": "Course topics"
+            },
+            {
+              "id": "uniform-cost-and-greedy-search",
+              "title": "Uniform-cost and greedy search",
+              "section": "Course topics"
+            },
+            {
+              "id": "hill-climbing-and-search-exercises",
+              "title": "Hill climbing and search exercises",
+              "section": "Course topics"
+            },
+            {
+              "id": "ai-project-work",
+              "title": "AI project work",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 302
         },
         {
           "code": "CSE-3641",
@@ -3764,7 +6253,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "software-engineering-fundamentals",
+              "title": "Software engineering fundamentals",
+              "section": "Midterm"
+            },
+            {
+              "id": "software-processes-and-process-models",
+              "title": "Software processes and process models",
+              "section": "Midterm"
+            },
+            {
+              "id": "functional-and-nonfunctional-requirements",
+              "title": "Functional and nonfunctional requirements",
+              "section": "Midterm"
+            },
+            {
+              "id": "requirements-engineering-processes",
+              "title": "Requirements engineering processes",
+              "section": "Final"
+            },
+            {
+              "id": "software-design-and-architecture",
+              "title": "Software design and architecture",
+              "section": "Final"
+            },
+            {
+              "id": "verification-and-validation",
+              "title": "Verification and validation",
+              "section": "Final"
+            },
+            {
+              "id": "software-evolution-and-maintenance",
+              "title": "Software evolution and maintenance",
+              "section": "Final"
+            },
+            {
+              "id": "software-management",
+              "title": "Software management",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 305
         },
         {
           "code": "CSE-3642",
@@ -3782,7 +6314,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "software-development-phases",
+              "title": "Software development phases",
+              "section": "Midterm"
+            },
+            {
+              "id": "software-process-models",
+              "title": "Software process models",
+              "section": "Midterm"
+            },
+            {
+              "id": "requirements-engineering-and-specifications",
+              "title": "Requirements engineering and specifications",
+              "section": "Midterm"
+            },
+            {
+              "id": "uml-and-system-modeling",
+              "title": "UML and system modeling",
+              "section": "Final"
+            },
+            {
+              "id": "prototyping-tools",
+              "title": "Prototyping tools",
+              "section": "Final"
+            },
+            {
+              "id": "architecture-and-mvc",
+              "title": "Architecture and MVC",
+              "section": "Final"
+            },
+            {
+              "id": "object-oriented-design-and-patterns",
+              "title": "Object-oriented design and patterns",
+              "section": "Final"
+            },
+            {
+              "id": "testing-and-prototype-evaluation",
+              "title": "Testing and prototype evaluation",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 309
         },
         {
           "code": "CSE-3644",
@@ -3791,7 +6366,50 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "software-development-models-and-project-ideas",
+              "title": "Software development models and project ideas",
+              "section": "Midterm"
+            },
+            {
+              "id": "requirements-engineering",
+              "title": "Requirements engineering",
+              "section": "Midterm"
+            },
+            {
+              "id": "requirements-elicitation",
+              "title": "Requirements elicitation",
+              "section": "Midterm"
+            },
+            {
+              "id": "prototyping-tools",
+              "title": "Prototyping tools",
+              "section": "Final"
+            },
+            {
+              "id": "low-fidelity-prototypes",
+              "title": "Low-fidelity prototypes",
+              "section": "Final"
+            },
+            {
+              "id": "interactive-prototypes-and-test-cases",
+              "title": "Interactive prototypes and test cases",
+              "section": "Final"
+            },
+            {
+              "id": "usability-tests-and-refinement",
+              "title": "Usability tests and refinement",
+              "section": "Final"
+            },
+            {
+              "id": "project-documentation-and-presentation",
+              "title": "Project documentation and presentation",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 313
         },
         {
           "code": "ACC-2401",
@@ -3822,7 +6440,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "accounting-fundamentals",
+              "title": "Accounting fundamentals",
+              "section": "Midterm"
+            },
+            {
+              "id": "recording-transactions-and-accounts",
+              "title": "Recording transactions and accounts",
+              "section": "Midterm"
+            },
+            {
+              "id": "double-entry-bookkeeping",
+              "title": "Double-entry bookkeeping",
+              "section": "Midterm"
+            },
+            {
+              "id": "adjustments-and-measurement",
+              "title": "Adjustments and measurement",
+              "section": "Final"
+            },
+            {
+              "id": "accounting-cycle-and-statements",
+              "title": "Accounting cycle and statements",
+              "section": "Final"
+            },
+            {
+              "id": "cost-concepts-and-behavior",
+              "title": "Cost concepts and behavior",
+              "section": "Final"
+            },
+            {
+              "id": "relevant-cost-cvp-and-marginal-costing",
+              "title": "Relevant cost, CVP and marginal costing",
+              "section": "Final"
+            },
+            {
+              "id": "budgeting-and-profit-planning",
+              "title": "Budgeting and profit planning",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 91
         },
         {
           "code": "GEED-3604",
@@ -3831,7 +6492,8 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": []
         }
       ]
     },
@@ -3855,7 +6517,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "graphics-fundamentals-and-line-rasterization",
+              "title": "Graphics fundamentals and line rasterization",
+              "section": "Midterm"
+            },
+            {
+              "id": "circle-rasterization",
+              "title": "Circle rasterization",
+              "section": "Midterm"
+            },
+            {
+              "id": "2d-transformations",
+              "title": "2D transformations",
+              "section": "Midterm"
+            },
+            {
+              "id": "2d-viewing-and-clipping",
+              "title": "2D viewing and clipping",
+              "section": "Final"
+            },
+            {
+              "id": "3d-objects-and-transformations",
+              "title": "3D objects and transformations",
+              "section": "Final"
+            },
+            {
+              "id": "projection-and-composite-transformations",
+              "title": "Projection and composite transformations",
+              "section": "Final"
+            },
+            {
+              "id": "hidden-surfaces-and-z-buffering",
+              "title": "Hidden surfaces and z-buffering",
+              "section": "Final"
+            },
+            {
+              "id": "ray-tracing-and-modeling",
+              "title": "Ray tracing and modeling",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 322
         },
         {
           "code": "CSE-4742",
@@ -3873,7 +6578,70 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "line-rasterization",
+              "title": "Line rasterization",
+              "section": "Course topics"
+            },
+            {
+              "id": "circle-algorithms",
+              "title": "Circle algorithms",
+              "section": "Course topics"
+            },
+            {
+              "id": "ellipse-drawing",
+              "title": "Ellipse drawing",
+              "section": "Course topics"
+            },
+            {
+              "id": "arcs-and-sectors",
+              "title": "Arcs and sectors",
+              "section": "Course topics"
+            },
+            {
+              "id": "bitmap-and-outline-characters",
+              "title": "Bitmap and outline characters",
+              "section": "Course topics"
+            },
+            {
+              "id": "2d-rotations",
+              "title": "2D rotations",
+              "section": "Course topics"
+            },
+            {
+              "id": "magnification",
+              "title": "Magnification",
+              "section": "Course topics"
+            },
+            {
+              "id": "opengl-3d-cube-rotation",
+              "title": "OpenGL 3D cube rotation",
+              "section": "Course topics"
+            },
+            {
+              "id": "3d-projection",
+              "title": "3D projection",
+              "section": "Course topics"
+            },
+            {
+              "id": "line-and-polygon-clipping",
+              "title": "Line and polygon clipping",
+              "section": "Course topics"
+            },
+            {
+              "id": "opengl-project",
+              "title": "OpenGL project",
+              "section": "Course topics"
+            },
+            {
+              "id": "additional-assigned-experiments",
+              "title": "Additional assigned experiments",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 325
         },
         {
           "code": "CSE-4743",
@@ -3891,7 +6659,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "security-concepts-threats-and-services",
+              "title": "Security concepts, threats and services",
+              "section": "Midterm"
+            },
+            {
+              "id": "symmetric-cryptography",
+              "title": "Symmetric cryptography",
+              "section": "Midterm"
+            },
+            {
+              "id": "number-theory-and-encryption-concepts",
+              "title": "Number theory and encryption concepts",
+              "section": "Midterm"
+            },
+            {
+              "id": "public-key-cryptography-and-rsa",
+              "title": "Public-key cryptography and RSA",
+              "section": "Final"
+            },
+            {
+              "id": "cryptographic-hashes-and-authentication",
+              "title": "Cryptographic hashes and authentication",
+              "section": "Final"
+            },
+            {
+              "id": "ip-and-web-security",
+              "title": "IP and web security",
+              "section": "Final"
+            },
+            {
+              "id": "wireless-and-mobile-security",
+              "title": "Wireless and mobile security",
+              "section": "Final"
+            },
+            {
+              "id": "network-privacy-and-blockchain-concepts",
+              "title": "Network privacy and blockchain concepts",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 329
         },
         {
           "code": "CSE-4744",
@@ -3909,7 +6720,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "security-lab-setup-and-network-scanning-concepts",
+              "title": "Security lab setup and network scanning concepts",
+              "section": "Course topics"
+            },
+            {
+              "id": "authorized-lab-scanning-and-cryptanalysis",
+              "title": "Authorized lab scanning and cryptanalysis",
+              "section": "Course topics"
+            },
+            {
+              "id": "encryption-and-hashing-for-secure-storage",
+              "title": "Encryption and hashing for secure storage",
+              "section": "Course topics"
+            },
+            {
+              "id": "transposition-ciphers-and-cryptography",
+              "title": "Transposition ciphers and cryptography",
+              "section": "Course topics"
+            },
+            {
+              "id": "rsa-signatures",
+              "title": "RSA signatures",
+              "section": "Course topics"
+            },
+            {
+              "id": "wireless-security-lab-concepts",
+              "title": "Wireless security lab concepts",
+              "section": "Course topics"
+            },
+            {
+              "id": "database-privileges-and-secure-application-design",
+              "title": "Database privileges and secure application design",
+              "section": "Course topics"
+            },
+            {
+              "id": "database-security-experiments",
+              "title": "Database security experiments",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 333
         },
         {
           "code": "CSE-4745",
@@ -3927,7 +6781,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "numerical-errors-and-precision",
+              "title": "Numerical errors and precision",
+              "section": "Midterm"
+            },
+            {
+              "id": "nonlinear-equations-and-root-finding",
+              "title": "Nonlinear equations and root finding",
+              "section": "Midterm"
+            },
+            {
+              "id": "interpolation",
+              "title": "Interpolation",
+              "section": "Midterm"
+            },
+            {
+              "id": "linear-equation-systems",
+              "title": "Linear equation systems",
+              "section": "Final"
+            },
+            {
+              "id": "curve-fitting",
+              "title": "Curve fitting",
+              "section": "Final"
+            },
+            {
+              "id": "numerical-differentiation",
+              "title": "Numerical differentiation",
+              "section": "Final"
+            },
+            {
+              "id": "numerical-integration",
+              "title": "Numerical integration",
+              "section": "Final"
+            },
+            {
+              "id": "numerical-ode-solutions",
+              "title": "Numerical ODE solutions",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 336
         },
         {
           "code": "CSE-4746",
@@ -3945,7 +6842,55 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "precision-and-errors",
+              "title": "Precision and errors",
+              "section": "Course topics"
+            },
+            {
+              "id": "root-finding-programs",
+              "title": "Root finding programs",
+              "section": "Course topics"
+            },
+            {
+              "id": "interpolation-programs",
+              "title": "Interpolation programs",
+              "section": "Course topics"
+            },
+            {
+              "id": "matrix-and-linear-system-programs",
+              "title": "Matrix and linear system programs",
+              "section": "Course topics"
+            },
+            {
+              "id": "least-squares-curve-fitting",
+              "title": "Least-squares curve fitting",
+              "section": "Course topics"
+            },
+            {
+              "id": "numerical-differentiation",
+              "title": "Numerical differentiation",
+              "section": "Course topics"
+            },
+            {
+              "id": "trapezoidal-and-simpson-integration",
+              "title": "Trapezoidal and Simpson integration",
+              "section": "Course topics"
+            },
+            {
+              "id": "euler-and-runge-kutta-methods",
+              "title": "Euler and Runge-Kutta methods",
+              "section": "Course topics"
+            },
+            {
+              "id": "final-project",
+              "title": "Final project",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 340
         },
         {
           "code": "CSE-4747",
@@ -3954,7 +6899,50 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "recurrence-relations",
+              "title": "Recurrence relations",
+              "section": "Midterm"
+            },
+            {
+              "id": "sums-and-approximations",
+              "title": "Sums and approximations",
+              "section": "Midterm"
+            },
+            {
+              "id": "generating-functions",
+              "title": "Generating functions",
+              "section": "Midterm"
+            },
+            {
+              "id": "combinatorial-probability",
+              "title": "Combinatorial probability",
+              "section": "Final"
+            },
+            {
+              "id": "random-variables-and-modeling",
+              "title": "Random variables and modeling",
+              "section": "Final"
+            },
+            {
+              "id": "randomized-techniques",
+              "title": "Randomized techniques",
+              "section": "Final"
+            },
+            {
+              "id": "markov-chains-and-random-walks",
+              "title": "Markov chains and random walks",
+              "section": "Final"
+            },
+            {
+              "id": "queueing-theory",
+              "title": "Queueing theory",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 346
         },
         {
           "code": "CSE-4750",
@@ -3963,7 +6951,45 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "technical-writing-planning",
+              "title": "Technical writing planning",
+              "section": "Course topics"
+            },
+            {
+              "id": "effective-oral-presentation",
+              "title": "Effective oral presentation",
+              "section": "Course topics"
+            },
+            {
+              "id": "reading-and-literature-search",
+              "title": "Reading and literature search",
+              "section": "Course topics"
+            },
+            {
+              "id": "mathematical-definitions-and-proofs",
+              "title": "Mathematical definitions and proofs",
+              "section": "Course topics"
+            },
+            {
+              "id": "proposals-reports-papers-and-theses",
+              "title": "Proposals, reports, papers and theses",
+              "section": "Course topics"
+            },
+            {
+              "id": "book-reviews-and-referee-reports",
+              "title": "Book reviews and referee reports",
+              "section": "Course topics"
+            },
+            {
+              "id": "latex-and-diagram-tools",
+              "title": "LaTeX and diagram tools",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 350
         },
         {
           "code": "ECON-3501",
@@ -3981,7 +7007,50 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "economic-fundamentals",
+              "title": "Economic fundamentals",
+              "section": "Midterm"
+            },
+            {
+              "id": "demand-supply-elasticity-and-utility",
+              "title": "Demand, supply, elasticity and utility",
+              "section": "Midterm"
+            },
+            {
+              "id": "production-functions-productivity-and-costs",
+              "title": "Production functions, productivity and costs",
+              "section": "Midterm"
+            },
+            {
+              "id": "market-structures-and-distribution",
+              "title": "Market structures and distribution",
+              "section": "Final"
+            },
+            {
+              "id": "macroeconomics-income-and-inflation",
+              "title": "Macroeconomics, income and inflation",
+              "section": "Final"
+            },
+            {
+              "id": "monetary-fiscal-and-trade-policy",
+              "title": "Monetary, fiscal and trade policy",
+              "section": "Final"
+            },
+            {
+              "id": "development-economics",
+              "title": "Development economics",
+              "section": "Final"
+            },
+            {
+              "id": "economic-planning",
+              "title": "Economic planning",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 95
         },
         {
           "code": "CSE-4708",
@@ -3990,7 +7059,50 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "orientation-and-safety",
+              "title": "Orientation and safety",
+              "section": "Course topics"
+            },
+            {
+              "id": "field-site-overview",
+              "title": "Field-site overview",
+              "section": "Course topics"
+            },
+            {
+              "id": "industry-observations",
+              "title": "Industry observations",
+              "section": "Course topics"
+            },
+            {
+              "id": "industry-expert-interaction",
+              "title": "Industry expert interaction",
+              "section": "Course topics"
+            },
+            {
+              "id": "connect-theory-and-practice",
+              "title": "Connect theory and practice",
+              "section": "Course topics"
+            },
+            {
+              "id": "mid-trip-reflection",
+              "title": "Mid-trip reflection",
+              "section": "Course topics"
+            },
+            {
+              "id": "data-collection",
+              "title": "Data collection",
+              "section": "Course topics"
+            },
+            {
+              "id": "presentation-and-reflection",
+              "title": "Presentation and reflection",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 354
         },
         {
           "code": "CSE-4800",
@@ -3999,7 +7111,31 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "identify-the-problem",
+              "title": "Identify the problem",
+              "section": "Course topics"
+            },
+            {
+              "id": "literature-review",
+              "title": "Literature review",
+              "section": "Course topics"
+            },
+            {
+              "id": "project-objectives-and-proposal",
+              "title": "Project objectives and proposal",
+              "section": "Course topics"
+            },
+            {
+              "id": "requirements-and-solution-architecture",
+              "title": "Requirements and solution architecture",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 357,
+          "topic_source_note": "Project milestones span both semesters; confirm timing with your supervisor."
         },
         {
           "code": "GEIH-4701",
@@ -4008,7 +7144,45 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "caliphate-origin-definition-and-duties",
+              "title": "Caliphate: origin, definition and duties",
+              "section": "Midterm"
+            },
+            {
+              "id": "four-early-caliphs-and-their-contributions",
+              "title": "Four early caliphs and their contributions",
+              "section": "Midterm"
+            },
+            {
+              "id": "early-islamic-administration",
+              "title": "Early Islamic administration",
+              "section": "Midterm"
+            },
+            {
+              "id": "umayyad-caliphate-and-administration",
+              "title": "Umayyad caliphate and administration",
+              "section": "Final"
+            },
+            {
+              "id": "abbasid-caliphate-and-contributions",
+              "title": "Abbasid caliphate and contributions",
+              "section": "Final"
+            },
+            {
+              "id": "umayyads-in-spain-and-fatimids",
+              "title": "Umayyads in Spain and Fatimids",
+              "section": "Final"
+            },
+            {
+              "id": "contributions-to-civilization-and-sciences",
+              "title": "Contributions to civilization and sciences",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 78
         }
       ]
     },
@@ -4023,7 +7197,50 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "computing-history-and-social-impact",
+              "title": "Computing history and social impact",
+              "section": "Midterm"
+            },
+            {
+              "id": "privacy-and-personal-information",
+              "title": "Privacy and personal information",
+              "section": "Midterm"
+            },
+            {
+              "id": "cyber-laws-and-online-expression",
+              "title": "Cyber laws and online expression",
+              "section": "Midterm"
+            },
+            {
+              "id": "computer-and-software-reliability",
+              "title": "Computer and software reliability",
+              "section": "Final"
+            },
+            {
+              "id": "intellectual-property",
+              "title": "Intellectual property",
+              "section": "Final"
+            },
+            {
+              "id": "computer-crime-and-ethics",
+              "title": "Computer crime and ethics",
+              "section": "Final"
+            },
+            {
+              "id": "computers-and-work",
+              "title": "Computers and work",
+              "section": "Final"
+            },
+            {
+              "id": "professional-ethics-and-responsibilities",
+              "title": "Professional ethics and responsibilities",
+              "section": "Final"
+            }
+          ],
+          "topic_source_page": 364
         },
         {
           "code": "CSE-48xy",
@@ -4032,7 +7249,8 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": []
         },
         {
           "code": "CSE-48xy",
@@ -4041,7 +7259,8 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": []
         },
         {
           "code": "CSE-48xy",
@@ -4050,7 +7269,8 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": []
         },
         {
           "code": "CSE-48xy",
@@ -4059,7 +7279,8 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": []
         },
         {
           "code": "CSE-48xy",
@@ -4068,7 +7289,8 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": []
         },
         {
           "code": "CSE-48xy",
@@ -4077,7 +7299,8 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": []
         },
         {
           "code": "MGT-3601",
@@ -4095,7 +7318,8 @@
             }
           ],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": []
         },
         {
           "code": "CSE-4800",
@@ -4104,7 +7328,31 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "partial-implementation-and-testing",
+              "title": "Partial implementation and testing",
+              "section": "Course topics"
+            },
+            {
+              "id": "ethical-integration-and-pre-defense",
+              "title": "Ethical integration and pre-defense",
+              "section": "Course topics"
+            },
+            {
+              "id": "full-implementation",
+              "title": "Full implementation",
+              "section": "Course topics"
+            },
+            {
+              "id": "demonstration-and-final-report",
+              "title": "Demonstration and final report",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 357,
+          "topic_source_note": "Project milestones span both semesters; confirm timing with your supervisor."
         },
         {
           "code": "CSE-4822",
@@ -4113,7 +7361,70 @@
           "notes": [],
           "youtube": [],
           "sheets": [],
-          "outlines": []
+          "outlines": [],
+          "topics": [
+            {
+              "id": "course-overview",
+              "title": "Course overview",
+              "section": "Course topics"
+            },
+            {
+              "id": "algorithms-and-data-structures",
+              "title": "Algorithms and data structures",
+              "section": "Course topics"
+            },
+            {
+              "id": "programming-paradigms",
+              "title": "Programming paradigms",
+              "section": "Course topics"
+            },
+            {
+              "id": "software-engineering",
+              "title": "Software engineering",
+              "section": "Course topics"
+            },
+            {
+              "id": "computer-architecture",
+              "title": "Computer architecture",
+              "section": "Course topics"
+            },
+            {
+              "id": "databases",
+              "title": "Databases",
+              "section": "Course topics"
+            },
+            {
+              "id": "operating-systems",
+              "title": "Operating systems",
+              "section": "Course topics"
+            },
+            {
+              "id": "networking-and-security",
+              "title": "Networking and security",
+              "section": "Course topics"
+            },
+            {
+              "id": "web-development",
+              "title": "Web development",
+              "section": "Course topics"
+            },
+            {
+              "id": "artificial-intelligence",
+              "title": "Artificial intelligence",
+              "section": "Course topics"
+            },
+            {
+              "id": "machine-learning",
+              "title": "Machine learning",
+              "section": "Course topics"
+            },
+            {
+              "id": "mock-viva-practice",
+              "title": "Mock viva practice",
+              "section": "Course topics"
+            }
+          ],
+          "topic_source_page": 369
         }
       ]
     }

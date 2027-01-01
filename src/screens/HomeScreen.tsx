@@ -9,6 +9,7 @@ import {
   Search,
   SlidersHorizontal,
 } from 'lucide-react';
+import { TrackerShortcut } from './StudyTrackerScreen';
 import { Repository } from '../data/repository';
 import type { Resource } from '../models/catalog';
 import { useStore } from '../services/store';
@@ -95,6 +96,10 @@ export function HomeScreen({
             />
           </button>
         )}
+      </div>
+
+      <div className="mt-3.5">
+        <TrackerShortcut summary onClick={() => onNavigate({ name: 'studyTracker' })} />
       </div>
 
       <SectionHeader
@@ -375,7 +380,7 @@ export function SettingsScreen({ onBack }: { onBack: () => void }) {
 
         <SectionHeader title="Privacy & offline use" />
         <p className="text-[14px] leading-relaxed text-[var(--ink)]">
-          Your Arena ID, bookmarks and recent study link stay on this device. Opening links requires
+          Your Arena ID, bookmarks, study progress and recent study link stay on this device. Opening links requires
           internet access. Icons load through Google’s favicon service.
         </p>
 

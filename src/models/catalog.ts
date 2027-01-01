@@ -1,3 +1,5 @@
+import { parseStudyTopics, type StudyTopic } from './studyTopic.ts';
+
 export type RawJson = Record<string, unknown>;
 
 const ORDINALS = ['', 'st', 'nd', 'rd', 'th', 'th', 'th', 'th', 'th'] as const;
@@ -183,6 +185,12 @@ export class Course {
   readonly notes: Resource[];
   readonly outlines: Resource[];
   readonly videos: Resource[];
+  readonly topics: StudyTopic[];
+  readonly topicSourcePage: number | null;
+  readonly topicSourceNote: string;
+  get trackerId(): string {
+    return `${this.term}:${this.code}${this.code.toLowerCase().includes('xy') ? ':' + this.title : ''}`;
+  }
 
   constructor(term: number, raw: RawJson) {
     this.term = term;
@@ -193,6 +201,9 @@ export class Course {
     this.notes = parseLinks(raw.notes);
     this.outlines = Array.isArray(raw.outlines) ? parseLinks(raw.outlines) : [];
     this.videos = parseLinks(raw.youtube);
+    this.topics = parseStudyTopics(raw.topics);
+    this.topicSourcePage = typeof raw.topic_source_page === 'number' ? raw.topic_source_page : null;
+    this.topicSourceNote = typeof raw.topic_source_note === 'string' ? raw.topic_source_note : '';
 
     for (const v of this.videos) {
       if (v.driveVideo) {

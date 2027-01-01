@@ -27,6 +27,7 @@
   --ink: #102018;
   --ink-muted: #465a50;
   --primary: #0a5c36;
+  --on-primary: #ffffff;
   --primary-container: #dff6eb;
   --on-primary-container: #0a5c36;
   --outline: #dce8e1;
@@ -48,6 +49,7 @@
   --ink: #effbf4;
   --ink-muted: #a6beb2;
   --primary: #59e5b1;
+  --on-primary: #003716;
   --primary-container: #174535;
   --on-primary-container: #59e5b1;
   --outline: #293f34;

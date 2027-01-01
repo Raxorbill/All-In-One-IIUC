@@ -17,6 +17,7 @@ import {
   LessonsScreen,
   TermScreen,
 } from './screens/LessonsScreen';
+import { CourseTrackerScreen, StudyTrackerScreen } from './screens/StudyTrackerScreen';
 import { ArenaScreen, MatchScreen } from './screens/ArenaScreen';
 import { CachedViewerLayer, FolderScreen } from './screens/DriveScreen';
 
@@ -104,8 +105,10 @@ function Shell({
                 <TermScreen term={activeRoute.term} onBack={pop} onNavigate={push} />
               )}
               {activeRoute.name === 'course' && (
-                <CourseScreen course={activeRoute.course} onBack={pop} />
+                <CourseScreen course={activeRoute.course} onBack={pop} onNavigate={push} />
               )}
+              {activeRoute.name === 'studyTracker' && <StudyTrackerScreen onBack={pop} onNavigate={push} />}
+              {activeRoute.name === 'courseTracker' && <CourseTrackerScreen course={activeRoute.course} onBack={pop} />}
               {activeRoute.name === 'folder' && (
                 <FolderScreen
                   folderId={activeRoute.folderId}

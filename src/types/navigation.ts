@@ -4,6 +4,8 @@ export type TabIndex = 0 | 1 | 2 | 3;
 
 export type Route =
   | { name: 'settings' }
+  | { name: 'studyTracker' }
+  | { name: 'courseTracker'; course: Course }
   | { name: 'bookmarks' }
   | { name: 'finder' }
   | { name: 'term'; term: Term }

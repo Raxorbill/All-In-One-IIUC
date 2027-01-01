@@ -1,12 +1,14 @@
 import { useMemo, useState } from 'react';
 import {
   ArrowUpRight,
+  ChevronRight,
   FileText,
   GraduationCap,
   Layers,
   SearchX,
   Youtube,
 } from 'lucide-react';
+import { ProgressBar, TrackerShortcut } from './StudyTrackerScreen';
 import { semesterLabel, type Course, type Resource, type Term } from '../models/catalog';
 import { useStore } from '../services/store';
 import type { Route } from '../types/navigation';
@@ -30,6 +32,9 @@ export function LessonsScreen({ onNavigate }: { onNavigate: (route: Route) => vo
         Computer Science &amp; Engineering
       </p>
 
+      <div className="mt-3.5">
+        <TrackerShortcut onClick={() => onNavigate({ name: 'studyTracker' })} />
+      </div>
       <div className="mt-5 grid grid-cols-1 gap-3 min-[300px]:grid-cols-2 min-[650px]:grid-cols-4">
         {data.terms.map((t) => (
           <Panel key={t.number} onClick={() => onNavigate({ name: 'term', term: t })}>
@@ -93,6 +98,7 @@ export function TermScreen({
 }
 
 export function CourseRow({ course, onClick }: { course: Course; onClick: () => void }) {
+  const { tracker } = useStore();
   const parts: string[] = [];
   if (course.notes.length > 0) {
     parts.push(`${course.notes.length} ${course.notes.length === 1 ? 'note' : 'notes'}`);
@@ -116,6 +122,7 @@ export function CourseRow({ course, onClick }: { course: Course; onClick: () => 
                 {parts.join(' • ')}
               </p>
             )}
+            <div className="mt-2.5"><ProgressBar progress={tracker.progress(course)} compact /></div>
           </div>
           {course.credits && (
             <span className="shrink-0 rounded-[9px] bg-[var(--primary-container)] px-2 py-2 text-[12px] font-bold text-[var(--primary)]">
@@ -213,8 +220,8 @@ function SectionedList({
 
 const COURSE_TABS = ['Notes', 'Sheets', 'Videos', 'Syllabus'] as const;
 
-export function CourseScreen({ course, onBack }: { course: Course; onBack: () => void }) {
-  const { data } = useStore();
+export function CourseScreen({ course, onBack, onNavigate }: { course: Course; onBack: () => void; onNavigate: (route: Route) => void }) {
+  const { data, tracker } = useStore();
   const [tab, setTab] = useState<0 | 1 | 2 | 3>(0);
 
   const syllabusLinks = useMemo(
@@ -290,8 +297,18 @@ export function CourseScreen({ course, onBack }: { course: Course; onBack: () =>
           />
         )}
 
-        {tab === 3 &&
-          syllabusLinks.map((r) => <LinkCard key={r.url} resource={r} />)}
+        {tab === 3 && <>
+          <div className="mb-3">
+            <Panel onClick={() => onNavigate({ name: 'courseTracker', course })}>
+              <div className="mb-2 flex items-center justify-between">
+                <Heading className="text-[17px]">Study tracker</Heading>
+                <ChevronRight size={18} className="text-[var(--primary)]" />
+              </div>
+              <ProgressBar progress={tracker.progress(course)} compact />
+            </Panel>
+          </div>
+          {syllabusLinks.map((r) => <LinkCard key={r.url} resource={r} />)}
+        </>}
       </Feed>
     </div>
   );
