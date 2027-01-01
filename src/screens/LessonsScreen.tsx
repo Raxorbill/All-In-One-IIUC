@@ -114,9 +114,11 @@ export function CourseRow({ course, onClick }: { course: Course; onClick: () => 
     <div className="mb-2.5">
       <Panel onClick={onClick}>
         <div className="flex items-center gap-2">
-          <div className="min-w-0 flex-1">
+          <div className="min-w-0 flex-1 overflow-hidden">
             <div className="text-[12px] font-extrabold text-[var(--primary)]">{course.code}</div>
-            <Heading className="mt-1.5 text-[16px]">{course.title}</Heading>
+            <Heading className="mt-1.5 break-words [overflow-wrap:anywhere] text-[16px]">
+              {course.title}
+            </Heading>
             {parts.length > 0 && (
               <p className="mt-1 text-[12px] font-medium text-[var(--ink-muted)]">
                 {parts.join(' • ')}
@@ -162,10 +164,24 @@ function SectionedList({
 }) {
   const groups = useMemo(() => groupBySection(items), [items]);
   const [filter, setFilter] = useState<string>('All');
+  const [collapsed, setCollapsed] = useState<Set<string>>(() => {
+    // Keep long resource tabs calm by expanding only the first two groups initially
+    if (items.length <= 10 || groups.length <= 2) return new Set();
+    return new Set(groups.slice(2).map((g) => g.name));
+  });
 
   if (items.length === 0) {
     return <EmptyState title={emptyTitle} hint={emptyHint} icon={emptyIcon} />;
   }
+
+  const toggleGroup = (name: string) => {
+    setCollapsed((prev) => {
+      const next = new Set(prev);
+      if (next.has(name)) next.delete(name);
+      else next.add(name);
+      return next;
+    });
+  };
 
   const visibleGroups =
     filter === 'All' ? groups : groups.filter((g) => g.name === filter);
@@ -173,7 +189,7 @@ function SectionedList({
   return (
     <div>
       {groups.length > 1 && (
-        <div className="no-scrollbar -mx-[18px] mb-3 flex gap-2 overflow-x-auto px-[18px] pb-1">
+        <div className="no-scrollbar -mx-[18px] mb-3.5 flex gap-2 overflow-x-auto px-[18px] pb-1">
           {['All', ...groups.map((g) => g.name)].map((name) => {
             const active = filter === name;
             const count =
@@ -198,22 +214,30 @@ function SectionedList({
         </div>
       )}
 
-      {visibleGroups.map((group, idx) => (
-        <div key={group.name}>
-          {groups.length > 1 && (
-            <div
-              className={`mb-2 text-[12px] font-bold uppercase tracking-wider text-[var(--ink-muted)] ${
-                idx > 0 ? 'mt-4' : ''
-              }`}
-            >
-              {group.name} ({group.items.length})
-            </div>
-          )}
-          {group.items.map((r) => (
-            <LinkCard key={r.url} resource={r} />
-          ))}
-        </div>
-      ))}
+      {visibleGroups.map((group, idx) => {
+        const showHeader = groups.length > 1;
+        const isClosed = showHeader && filter === 'All' && collapsed.has(group.name);
+        return (
+          <div key={group.name} className={idx > 0 ? 'mt-3' : ''}>
+            {showHeader && (
+              <button
+                type="button"
+                aria-expanded={!isClosed}
+                onClick={() => toggleGroup(group.name)}
+                className="mb-2 flex w-full items-center justify-between gap-2 rounded-xl px-1 py-1 text-left transition hover:bg-[var(--primary-container)]/40"
+              >
+                <span className="text-[12px] font-bold uppercase tracking-wider text-[var(--ink-muted)]">
+                  {group.name} ({group.items.length})
+                </span>
+                <span className="text-[11px] font-semibold text-[var(--primary)]">
+                  {isClosed ? 'Show' : 'Hide'}
+                </span>
+              </button>
+            )}
+            {!isClosed && group.items.map((r) => <LinkCard key={r.url} resource={r} />)}
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -240,7 +264,9 @@ export function CourseScreen({ course, onBack, onNavigate }: { course: Course; o
     <div className="flex flex-col">
       <SubPageHeader title={course.code} onBack={onBack} />
       <div className="px-[18px] pt-1.5 pb-[14px]">
-        <Heading className="text-[21px]">{course.title}</Heading>
+        <Heading className="break-words [overflow-wrap:anywhere] text-[21px]">
+          {course.title}
+        </Heading>
       </div>
       <div className="grid grid-cols-4 border-b border-[var(--outline)]">
         {COURSE_TABS.map((label, idx) => {

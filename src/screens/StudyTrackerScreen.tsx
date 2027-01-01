@@ -330,7 +330,7 @@ export function StudyTrackerScreen({
                       {badgeText}
                     </span>
                   </div>
-                  <Heading className="mb-3 mt-1.5 text-[16px] leading-snug">
+                  <Heading className="mb-3 mt-1.5 break-words [overflow-wrap:anywhere] text-[16px] leading-snug">
                     {course.title}
                   </Heading>
                   <ProgressBar progress={progress} compact />
@@ -367,7 +367,12 @@ export function CourseTrackerScreen({
   const [statusFilter, setStatusFilter] = useState<TopicStatusFilter>('all');
   const [sectionFilter, setSectionFilter] = useState<string>('All');
   const [query, setQuery] = useState('');
-  const [collapsed, setCollapsed] = useState<Set<string>>(() => new Set());
+  const [collapsed, setCollapsed] = useState<Set<string>>(() => {
+    if (topics.length <= 12 || groups.length <= 1) return new Set();
+    const firstOpen =
+      groups.find((g) => topics.some((t) => t.section === g && !t.checked)) ?? groups[0];
+    return new Set(groups.filter((g) => g !== firstOpen));
+  });
   const [adding, setAdding] = useState(false);
   const [title, setTitle] = useState('');
   const [section, setSection] = useState('Course topics');
@@ -460,10 +465,15 @@ export function CourseTrackerScreen({
       />
 
       <Feed>
-        <Heading className="text-[22px] leading-snug">{course.title}</Heading>
+        <Heading className="break-words [overflow-wrap:anywhere] text-[22px] leading-snug">
+          {course.title}
+        </Heading>
+        <p className="mt-1 text-[13px] text-[var(--ink-muted)]">
+          Take it one topic at a time — check items off as you finish them.
+        </p>
 
         {/* Course progress overview */}
-        <div className="mt-4">
+        <div className="mt-3.5">
           <Panel>
             <ProgressBar progress={progress} />
 
@@ -611,7 +621,8 @@ export function CourseTrackerScreen({
             const doneInGroup = groupAll.filter((t) => t.checked).length;
             const allChecked = doneInGroup === groupAll.length && groupAll.length > 0;
             const pct = groupAll.length ? Math.round((doneInGroup / groupAll.length) * 100) : 0;
-            const isCollapsed = collapsed.has(group) && !normalizedQuery;
+            const isCollapsed =
+              collapsed.has(group) && !normalizedQuery && sectionFilter === 'All';
 
             return (
               <Panel key={group} paddingClass="p-0">
@@ -686,7 +697,7 @@ export function CourseTrackerScreen({
                           </span>
                           <div className="min-w-0 flex-1">
                             <span
-                              className={`block break-words text-[14px] leading-snug ${
+                              className={`block break-words [overflow-wrap:anywhere] text-[14px] leading-snug ${
                                 topic.checked
                                   ? 'text-[var(--ink-muted)] line-through'
                                   : 'font-medium text-[var(--ink)]'

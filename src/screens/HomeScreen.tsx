@@ -173,7 +173,9 @@ function HeroCardContent({
           <BookOpen className="h-[18px] w-[18px] shrink-0" />
           <span className="text-[11px] font-bold tracking-[0.15em]">{eyebrow}</span>
         </div>
-        <Heading className="mt-[15px] text-[22px] text-white">{title}</Heading>
+        <Heading className="mt-[15px] break-words [overflow-wrap:anywhere] text-[22px] text-white">
+          {title}
+        </Heading>
         <div className="mt-5 inline-flex items-center gap-1.5 rounded-[12px] bg-[#c5f7df] px-3.5 py-2.5 text-[14px] font-bold text-[#003716]">
           <span>{cta}</span>
           <ArrowRight className="h-[18px] w-[18px]" />

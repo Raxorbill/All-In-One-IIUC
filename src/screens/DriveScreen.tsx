@@ -124,11 +124,11 @@ export function FolderScreen({
             className="flex min-w-0 flex-1 items-center gap-3 text-left"
           >
             <Badge icon={<EntryIcon entry={entry} />} />
-            <div className="min-w-0 flex-1">
-              <div className="break-words text-[14px] font-bold leading-snug text-[var(--ink)]">
+            <div className="min-w-0 flex-1 overflow-hidden">
+              <div className="break-words [overflow-wrap:anywhere] text-[14px] font-bold leading-snug text-[var(--ink)]">
                 {entry.title}
               </div>
-              <div className="mt-0.5 text-[12px] text-[var(--ink-muted)]">
+              <div className="mt-0.5 break-words [overflow-wrap:anywhere] text-[12px] text-[var(--ink-muted)]">
                 {entry.kind === 'folder' && Array.isArray(driveIndex[entry.id])
                   ? `${driveIndex[entry.id].length} items`
                   : entry.modified

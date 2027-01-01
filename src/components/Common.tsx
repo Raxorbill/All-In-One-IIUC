@@ -372,11 +372,15 @@ export function LinkCard({ resource }: { resource: Resource }) {
             }
           />
         ))}
-      <div className="min-w-0 flex-1">
-        <div className="text-[14px] font-bold leading-snug text-[var(--ink)]">
+      <div className="min-w-0 flex-1 overflow-hidden">
+        <div className="break-words [overflow-wrap:anywhere] text-[14px] font-bold leading-snug text-[var(--ink)]">
           {resource.title}
         </div>
-        {subtitle && <div className="text-[12px] text-[var(--ink-muted)]">{subtitle}</div>}
+        {subtitle && (
+          <div className="mt-0.5 break-words [overflow-wrap:anywhere] text-[12px] leading-snug text-[var(--ink-muted)]">
+            {subtitle}
+          </div>
+        )}
       </div>
     </>
   );
