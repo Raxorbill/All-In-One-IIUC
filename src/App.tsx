@@ -38,13 +38,66 @@ function LoadingSkeleton() {
   );
 }
 
-function IntroSplash() {
+function IntroSplash({
+  exiting,
+  onSkip,
+}: {
+  exiting: boolean;
+  onSkip: () => void;
+}) {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[var(--bg)] p-6">
-      <div className="animate-intro flex flex-col items-center text-center">
-        <img src="/assets/crest.png" alt="IIUC crest" className="h-[112px] w-auto" />
-        <Heading className="mt-5 text-[26px] text-[var(--ink)]">All-In-One IIUC</Heading>
-        <p className="mt-1 text-[14px] text-[var(--ink-muted)]">CSE Student Companion</p>
+    <div
+      role="presentation"
+      onClick={onSkip}
+      className={`fixed inset-0 z-50 flex cursor-pointer items-center justify-center overflow-hidden bg-[var(--bg)] p-6 transition-all duration-500 ease-out ${
+        exiting ? 'pointer-events-none scale-[1.04] opacity-0' : 'scale-100 opacity-100'
+      }`}
+    >
+      {/* Ambient keynote stage glow */}
+      <div className="intro-backdrop-glow animate-intro-glow pointer-events-none absolute inset-0" />
+
+      {/* Center origin ignition point & expanding pulse ring */}
+      <div className="pointer-events-none absolute inset-0">
+        <span className="animate-intro-ring absolute left-1/2 top-1/2 h-14 w-14 rounded-full border border-[var(--primary)]/60" />
+        <span className="animate-intro-point absolute left-1/2 top-1/2 h-3.5 w-3.5 rounded-full bg-[var(--primary)] shadow-[0_0_24px_rgba(16,185,129,0.75)]" />
+      </div>
+
+      {/* Main stacked presentation content */}
+      <div className="relative z-10 flex w-full max-w-[420px] flex-col items-center text-center">
+        {/* Crest rises cleanly from center divider */}
+        <div className="mb-4 overflow-hidden px-4 pt-2">
+          <img
+            src="/favicon.png"
+            alt="All-In-One IIUC logo"
+            className="animate-intro-crest mx-auto h-[104px] w-[104px] rounded-[24px] drop-shadow-[0_12px_28px_rgba(0,55,22,0.22)]"
+          />
+        </div>
+
+        {/* Title spreads outward from one center point + specular sheen */}
+        <div className="relative inline-block overflow-hidden px-2 py-0.5">
+          <Heading className="animate-intro-title whitespace-nowrap text-[clamp(26px,7vw,36px)] font-extrabold text-[var(--ink)]">
+            All-In-One IIUC
+          </Heading>
+          <span
+            aria-hidden="true"
+            className="animate-intro-sheen pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-transparent via-white/75 to-transparent dark:via-[#59e5b1]/35"
+          />
+        </div>
+
+        {/* Center-out spreading hairline divider */}
+        <div className="mt-3 flex w-full max-w-[240px] justify-center">
+          <div className="animate-intro-line h-[2px] w-full rounded-full bg-gradient-to-r from-transparent via-[var(--primary)] to-transparent" />
+        </div>
+
+        {/* Tracked keynote subtitle */}
+        <p className="animate-intro-subtitle mt-3.5 whitespace-nowrap text-[11px] font-bold uppercase text-[var(--primary)]">
+          CSE Student Companion
+        </p>
+
+        {/* Minimal progress bar */}
+        <div className="mt-8 h-[2px] w-28 overflow-hidden rounded-full bg-[var(--outline)]">
+          <div className="animate-intro-progress h-full w-full rounded-full bg-[var(--primary)]" />
+        </div>
       </div>
     </div>
   );
@@ -107,8 +160,16 @@ function Shell({
               {activeRoute.name === 'course' && (
                 <CourseScreen course={activeRoute.course} onBack={pop} onNavigate={push} />
               )}
-              {activeRoute.name === 'studyTracker' && <StudyTrackerScreen onBack={pop} onNavigate={push} />}
-              {activeRoute.name === 'courseTracker' && <CourseTrackerScreen course={activeRoute.course} onBack={pop} />}
+              {activeRoute.name === 'studyTracker' && (
+                <StudyTrackerScreen onBack={pop} onNavigate={push} />
+              )}
+              {activeRoute.name === 'courseTracker' && (
+                <CourseTrackerScreen
+                  course={activeRoute.course}
+                  onBack={pop}
+                  onNavigate={push}
+                />
+              )}
               {activeRoute.name === 'folder' && (
                 <FolderScreen
                   folderId={activeRoute.folderId}
@@ -121,6 +182,8 @@ function Shell({
                 <MatchScreen
                   game={activeRoute.game}
                   playerName={activeRoute.playerName}
+                  mode={activeRoute.mode}
+                  difficulty={activeRoute.difficulty}
                   onBack={pop}
                 />
               )}
@@ -187,7 +250,8 @@ function Shell({
 
 export default function App() {
   const repository = useMemo(() => new Repository(), []);
-  const [introDone, setIntroDone] = useState(false);
+  const [introReady, setIntroReady] = useState(false);
+  const [introHidden, setIntroHidden] = useState(false);
   const [catalog, setCatalog] = useState<Catalog | null>(null);
   const [driveIndex, setDriveIndex] = useState<DriveIndex>({});
   const [error, setError] = useState(false);
@@ -276,49 +340,60 @@ export default function App() {
 
   useEffect(() => {
     loadCatalog();
-    const timer = window.setTimeout(() => setIntroDone(true), 250);
+    const timer = window.setTimeout(() => setIntroReady(true), 1780);
     return () => window.clearTimeout(timer);
   }, [loadCatalog]);
 
-  if (!introDone && !catalog) {
-    return <IntroSplash />;
-  }
+  const shouldExitIntro = introReady && (Boolean(catalog) || error);
 
-  if (error) {
-    return (
-      <div className="flex min-h-screen items-center justify-center bg-[var(--bg)] p-6">
-        <button
-          type="button"
-          onClick={loadCatalog}
-          className="rounded-full bg-[var(--primary)] px-6 py-3 text-sm font-semibold text-white transition hover:opacity-90"
-        >
-          Could not load. Retry
-        </button>
-      </div>
-    );
-  }
+  useEffect(() => {
+    if (!shouldExitIntro || introHidden) return;
+    const timer = window.setTimeout(() => setIntroHidden(true), 510);
+    return () => window.clearTimeout(timer);
+  }, [shouldExitIntro, introHidden]);
 
-  if (!catalog) {
-    return <LoadingSkeleton />;
-  }
+  const skipIntro = useCallback(() => {
+    setIntroReady(true);
+    if (catalog || error) {
+      setIntroHidden(true);
+    }
+  }, [catalog, error]);
 
   return (
-    <StoreProvider
-      initialCatalog={catalog}
-      initialDriveIndex={driveIndex}
-      repository={repository}
-      onOpenResource={handleOpenResource}
-    >
-      <Shell
-        tab={tab}
-        stack={stack}
-        push={push}
-        pop={pop}
-        selectTab={selectTab}
-        cachedViewerIds={cachedViewerIds}
-        loadedViewerIds={loadedViewerIds}
-        onViewerLoaded={handleViewerLoaded}
-      />
-    </StoreProvider>
+    <>
+      {error ? (
+        <div className="flex min-h-screen items-center justify-center bg-[var(--bg)] p-6">
+          <button
+            type="button"
+            onClick={loadCatalog}
+            className="rounded-full bg-[var(--primary)] px-6 py-3 text-sm font-semibold text-white transition hover:opacity-90"
+          >
+            Could not load. Retry
+          </button>
+        </div>
+      ) : !catalog ? (
+        <LoadingSkeleton />
+      ) : (
+        <StoreProvider
+          initialCatalog={catalog}
+          initialDriveIndex={driveIndex}
+          repository={repository}
+          onOpenResource={handleOpenResource}
+        >
+          <Shell
+            tab={tab}
+            stack={stack}
+            push={push}
+            pop={pop}
+            selectTab={selectTab}
+            cachedViewerIds={cachedViewerIds}
+            loadedViewerIds={loadedViewerIds}
+            onViewerLoaded={handleViewerLoaded}
+          />
+        </StoreProvider>
+      )}
+
+      {!introHidden && <IntroSplash exiting={shouldExitIntro} onSkip={skipIntro} />}
+    </>
   );
 }

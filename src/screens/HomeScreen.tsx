@@ -41,7 +41,7 @@ export function HomeScreen({
   return (
     <Feed>
       <div className="flex items-center gap-2.5">
-        <img src="/assets/crest.png" alt="IIUC crest" className="h-auto w-[34px]" />
+        <img src="/favicon.png" alt="All-In-One IIUC logo" className="h-[34px] w-[34px] shrink-0 rounded-[9px]" />
         <Heading className="flex-1 text-[17px]">All-In-One IIUC</Heading>
         <button
           type="button"
@@ -385,9 +385,25 @@ export function SettingsScreen({ onBack }: { onBack: () => void }) {
         </p>
 
         <SectionHeader title="Credits" />
-        <p className="text-[14px] leading-relaxed text-[var(--ink)]">
-          Study collection compiled by Humaira Afroja. University branding belongs to IIUC.
-        </p>
+        <div className="space-y-2 text-[14px] leading-relaxed text-[var(--ink)]">
+          <p>
+            Study collection compiled by{' '}
+            <strong className="font-bold text-[var(--ink)]">Humaira Afroja</strong>. University
+            branding belongs to IIUC.
+          </p>
+          <p>
+            Developed by{' '}
+            <a
+              href="https://raxorbill.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-bold text-[var(--primary)] underline decoration-[var(--primary)]/50 underline-offset-2 transition hover:decoration-[var(--primary)]"
+            >
+              S M Tanjimul Hoque Tajim
+            </a>
+            .
+          </p>
+        </div>
 
         <div className="mt-4">
           <button

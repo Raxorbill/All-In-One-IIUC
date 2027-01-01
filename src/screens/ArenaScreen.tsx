@@ -1,16 +1,25 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Chess, type PieceSymbol, type Square } from 'chess.js';
 import {
+  Bot,
   Circle,
   Gamepad2,
   Pencil,
   Play,
   RotateCw,
+  Users,
   X,
 } from 'lucide-react';
 import { LineGame } from '../models/lineGame';
+import {
+  CHESS_ELO_LABEL,
+  chooseChessMove,
+  chooseConnect4Move,
+  chooseTicTacToeMove,
+  DIFFICULTY_LABEL,
+} from '../services/gameAi';
 import { useStore } from '../services/store';
-import type { Route } from '../types/navigation';
+import type { Difficulty, GameMode, Route } from '../types/navigation';
 import {
   Badge,
   Feed,
@@ -27,6 +36,47 @@ const GAME_SUBTITLES = [
   'Drop four in a row',
   'Line up three marks',
 ] as const;
+
+const DIFFICULTIES: readonly Difficulty[] = ['easy', 'medium', 'hard'];
+const MODE_KEY = 'iiuc_arena_mode';
+const DIFFICULTY_KEY = 'iiuc_arena_difficulty';
+
+function readStoredMode(): GameMode {
+  try {
+    return localStorage.getItem(MODE_KEY) === 'local' ? 'local' : 'ai';
+  } catch {
+    return 'ai';
+  }
+}
+
+function readStoredDifficulty(): Difficulty {
+  try {
+    const val = localStorage.getItem(DIFFICULTY_KEY);
+    if (val === 'easy' || val === 'medium' || val === 'hard') return val;
+  } catch {
+    // Ignore storage errors
+  }
+  return 'medium';
+}
+
+function saveArenaPrefs(mode: GameMode, difficulty: Difficulty) {
+  try {
+    localStorage.setItem(MODE_KEY, mode);
+    localStorage.setItem(DIFFICULTY_KEY, difficulty);
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+function aiOpponentLabel(game: 0 | 1 | 2, difficulty: Difficulty): string {
+  return game === 0
+    ? `AI (${CHESS_ELO_LABEL[difficulty]})`
+    : `AI (${DIFFICULTY_LABEL[difficulty]})`;
+}
+
+function difficultyChipLabel(game: 0 | 1 | 2, difficulty: Difficulty): string {
+  return game === 0 ? CHESS_ELO_LABEL[difficulty] : DIFFICULTY_LABEL[difficulty];
+}
 
 const PIECE_GLYPH: Record<PieceSymbol, string> = {
   p: '♟',
@@ -52,11 +102,20 @@ function squareAt(index: number): Square {
   return `${file}${rank}` as Square;
 }
 
+function findLandedIndex(prev: LineGame, next: LineGame): number | null {
+  for (let i = 0; i < next.cells.length; i++) {
+    if (prev.cells[i] === 0 && next.cells[i] !== 0) return i;
+  }
+  return null;
+}
+
 export function ArenaScreen({ onNavigate }: { onNavigate: (route: Route) => void }) {
   const { player, setPlayer } = useStore();
   const [dialogOpen, setDialogOpen] = useState(false);
   const [draft, setDraft] = useState(player);
   const [error, setError] = useState('');
+  const [mode, setMode] = useState<GameMode>(readStoredMode);
+  const [difficulty, setDifficulty] = useState<Difficulty>(readStoredDifficulty);
   const autoOpenedRef = useRef(false);
 
   useEffect(() => {
@@ -67,6 +126,16 @@ export function ArenaScreen({ onNavigate }: { onNavigate: (route: Route) => void
       setDialogOpen(true);
     }
   }, [player]);
+
+  const updateMode = (next: GameMode) => {
+    setMode(next);
+    saveArenaPrefs(next, difficulty);
+  };
+
+  const updateDifficulty = (next: Difficulty) => {
+    setDifficulty(next);
+    saveArenaPrefs(mode, next);
+  };
 
   const openEditor = () => {
     setDraft(player);
@@ -90,7 +159,9 @@ export function ArenaScreen({ onNavigate }: { onNavigate: (route: Route) => void
     <Feed>
       <Heading className="text-[28px]">Games Arena</Heading>
       <p className="mt-1.5 text-[14px] text-[var(--ink-muted)]">
-        Two players • One phone • Offline
+        {mode === 'ai'
+          ? 'No players online • Play against AI'
+          : 'Two players • One phone • Offline'}
       </p>
 
       <div className="mt-6">
@@ -103,7 +174,67 @@ export function ArenaScreen({ onNavigate }: { onNavigate: (route: Route) => void
         </Panel>
       </div>
 
-      <SectionHeader title="Pass and play" />
+      {/* Mode toggle */}
+      <div className="mt-4 grid grid-cols-2 gap-1.5 rounded-[16px] border border-[var(--outline)] bg-[var(--surface)] p-1">
+        <button
+          type="button"
+          onClick={() => updateMode('ai')}
+          className={`flex items-center justify-center gap-2 rounded-[12px] py-2.5 text-[14px] font-bold transition ${
+            mode === 'ai'
+              ? 'bg-[var(--primary)] text-white dark:text-[#003716]'
+              : 'text-[var(--ink-muted)] hover:text-[var(--ink)]'
+          }`}
+        >
+          <Bot className="h-4 w-4" />
+          <span>vs AI</span>
+        </button>
+        <button
+          type="button"
+          onClick={() => updateMode('local')}
+          className={`flex items-center justify-center gap-2 rounded-[12px] py-2.5 text-[14px] font-bold transition ${
+            mode === 'local'
+              ? 'bg-[var(--primary)] text-white dark:text-[#003716]'
+              : 'text-[var(--ink-muted)] hover:text-[var(--ink)]'
+          }`}
+        >
+          <Users className="h-4 w-4" />
+          <span>Pass &amp; play</span>
+        </button>
+      </div>
+
+      {/* Difficulty selector for AI mode */}
+      {mode === 'ai' && (
+        <div className="mt-4">
+          <div className="mb-2 text-[12px] font-bold uppercase tracking-wider text-[var(--ink-muted)]">
+            AI difficulty
+          </div>
+          <div className="grid grid-cols-3 gap-2">
+            {DIFFICULTIES.map((level) => {
+              const selected = difficulty === level;
+              return (
+                <button
+                  key={level}
+                  type="button"
+                  onClick={() => updateDifficulty(level)}
+                  aria-pressed={selected}
+                  className={`flex flex-col items-center rounded-[14px] border px-2 py-2.5 text-center transition ${
+                    selected
+                      ? 'border-[var(--primary)] bg-[var(--primary-container)] text-[var(--primary)]'
+                      : 'border-[var(--outline)] bg-[var(--surface)] text-[var(--ink)] hover:border-[var(--primary)]/50'
+                  }`}
+                >
+                  <span className="text-[14px] font-bold">{DIFFICULTY_LABEL[level]}</span>
+                  <span className="mt-0.5 text-[11px] font-medium opacity-80">
+                    Chess {CHESS_ELO_LABEL[level]}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      <SectionHeader title={mode === 'ai' ? 'Play vs AI' : 'Pass and play'} />
 
       <div className="space-y-3">
         {([0, 1, 2] as const).map((gameIndex) => (
@@ -113,7 +244,13 @@ export function ArenaScreen({ onNavigate }: { onNavigate: (route: Route) => void
               if (!player) {
                 openEditor();
               } else {
-                onNavigate({ name: 'match', game: gameIndex, playerName: player });
+                onNavigate({
+                  name: 'match',
+                  game: gameIndex,
+                  playerName: player,
+                  mode,
+                  difficulty,
+                });
               }
             }}
           >
@@ -121,7 +258,11 @@ export function ArenaScreen({ onNavigate }: { onNavigate: (route: Route) => void
               <MiniBoard game={gameIndex} />
               <div className="min-w-0 flex-1">
                 <Heading className="text-[18px]">{GAMES[gameIndex]}</Heading>
-                <p className="text-[14px] text-[var(--ink-muted)]">{GAME_SUBTITLES[gameIndex]}</p>
+                <p className="text-[14px] text-[var(--ink-muted)]">
+                  {mode === 'ai'
+                    ? `${GAME_SUBTITLES[gameIndex]} • ${difficultyChipLabel(gameIndex, difficulty)}`
+                    : GAME_SUBTITLES[gameIndex]}
+                </p>
               </div>
               <Play className="h-5 w-5 fill-current text-[var(--ink)]" />
             </div>
@@ -178,19 +319,34 @@ export function ArenaScreen({ onNavigate }: { onNavigate: (route: Route) => void
 export function MatchScreen({
   game,
   playerName,
+  mode: initialMode,
+  difficulty: initialDifficulty,
   onBack,
 }: {
   game: 0 | 1 | 2;
   playerName: string;
+  mode: GameMode;
+  difficulty: Difficulty;
   onBack: () => void;
 }) {
   const isChess = game === 0;
+  const [mode, setMode] = useState<GameMode>(initialMode);
+  const [difficulty, setDifficulty] = useState<Difficulty>(initialDifficulty);
   const [chessVersion, setChessVersion] = useState(0);
   const chessRef = useRef<Chess>(new Chess());
   const [selected, setSelected] = useState<Square | null>(null);
   const [targets, setTargets] = useState<Set<Square>>(() => new Set());
+  const [lastChessMove, setLastChessMove] = useState<{ from: Square; to: Square } | null>(null);
   const [promotion, setPromotion] = useState<{ from: Square; to: Square } | null>(null);
   const [lineGame, setLineGame] = useState<LineGame>(() => new LineGame(game === 1));
+  const [lastLineIndex, setLastLineIndex] = useState<number | null>(null);
+  const [aiThinking, setAiThinking] = useState(false);
+  const aiTimerRef = useRef<number | null>(null);
+
+  const opponentName = useMemo(
+    () => (mode === 'ai' ? aiOpponentLabel(game, difficulty) : 'Guest'),
+    [mode, game, difficulty],
+  );
 
   // Ensure chess instance refreshes cleanly when restarting
   const chess = useMemo(() => {
@@ -198,18 +354,107 @@ export function MatchScreen({
     return chessRef.current;
   }, [chessVersion]);
 
+  const isGameOver = isChess ? chess.isGameOver() : lineGame.result !== null;
+  const isAiTurn =
+    mode === 'ai' &&
+    !isGameOver &&
+    (isChess ? chess.turn() === 'b' : lineGame.player === 2);
+
+  const clearAiTimer = useCallback(() => {
+    if (aiTimerRef.current !== null) {
+      window.clearTimeout(aiTimerRef.current);
+      aiTimerRef.current = null;
+    }
+    setAiThinking(false);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (aiTimerRef.current !== null) {
+        window.clearTimeout(aiTimerRef.current);
+      }
+    };
+  }, []);
+
+  // Schedule AI move whenever it is AI's turn.
+  useEffect(() => {
+    if (!isAiTurn) {
+      setAiThinking(false);
+      return;
+    }
+
+    setAiThinking(true);
+    const delayMs = isChess
+      ? difficulty === 'hard'
+        ? 180
+        : difficulty === 'medium'
+          ? 340
+          : 420
+      : difficulty === 'hard'
+        ? 260
+        : 360;
+
+    aiTimerRef.current = window.setTimeout(() => {
+      aiTimerRef.current = null;
+
+      if (isChess) {
+        const current = chessRef.current;
+        if (current.isGameOver() || current.turn() !== 'b') {
+          setAiThinking(false);
+          return;
+        }
+        const move = chooseChessMove(current, difficulty);
+        if (move) {
+          current.move({
+            from: move.from,
+            to: move.to,
+            promotion: move.promotion,
+          });
+          setLastChessMove({ from: move.from as Square, to: move.to as Square });
+          setSelected(null);
+          setTargets(new Set());
+          setChessVersion((v) => v + 1);
+        }
+        setAiThinking(false);
+        return;
+      }
+
+      setLineGame((prev) => {
+        if (prev.result !== null || prev.player !== 2) return prev;
+        const pick =
+          game === 1
+            ? chooseConnect4Move(prev, difficulty)
+            : chooseTicTacToeMove(prev, difficulty);
+        if (pick === null) return prev;
+        const next = prev.clone();
+        if (!next.play(pick)) return prev;
+        setLastLineIndex(findLandedIndex(prev, next));
+        return next;
+      });
+      setAiThinking(false);
+    }, delayMs);
+
+    return () => {
+      if (aiTimerRef.current !== null) {
+        window.clearTimeout(aiTimerRef.current);
+        aiTimerRef.current = null;
+      }
+    };
+  }, [isAiTurn, isChess, chessVersion, lineGame, game, difficulty]);
+
   const statusText = useMemo(() => {
     const first = isChess ? chess.turn() === 'w' : lineGame.player === 1;
-    const who = first ? playerName : 'Guest';
+    const who = first ? playerName : opponentName;
 
     if (isChess && chess.isCheckmate()) {
-      return `${first ? 'Guest' : playerName} wins by checkmate`;
+      return `${first ? opponentName : playerName} wins by checkmate`;
     }
     if (isChess ? chess.isDraw() : lineGame.result === 0) {
       return 'Draw';
     }
     if (!isChess && lineGame.result !== null) {
-      return `${who} wins!`;
+      const winner = lineGame.result === 1 ? playerName : opponentName;
+      return `${winner} wins!`;
     }
 
     const marks = [
@@ -217,12 +462,27 @@ export function MatchScreen({
       ['Green', 'Gold'],
       ['X', 'O'],
     ] as const;
+    if (aiThinking) {
+      return `${opponentName} • Thinking…`;
+    }
     const checkSuffix = isChess && chess.isCheck() ? ' • Check' : '';
     return `${who} • ${marks[game][first ? 0 : 1]}${checkSuffix}`;
-  }, [isChess, chess, chessVersion, lineGame, game, playerName]);
+  }, [isChess, chess, chessVersion, lineGame, game, playerName, opponentName, aiThinking]);
+
+  const resetBoard = useCallback(() => {
+    clearAiTimer();
+    chessRef.current = new Chess();
+    setChessVersion((v) => v + 1);
+    setSelected(null);
+    setTargets(new Set());
+    setLastChessMove(null);
+    setPromotion(null);
+    setLineGame(new LineGame(game === 1));
+    setLastLineIndex(null);
+  }, [clearAiTimer, game]);
 
   const handleSquareClick = (sq: Square) => {
-    if (chess.isGameOver()) return;
+    if (chess.isGameOver() || isAiTurn || aiThinking) return;
 
     if (selected && targets.has(sq)) {
       const moving = chess.get(selected);
@@ -231,6 +491,7 @@ export function MatchScreen({
         return;
       }
       chess.move({ from: selected, to: sq });
+      setLastChessMove({ from: selected, to: sq });
       setSelected(null);
       setTargets(new Set());
       setChessVersion((v) => v + 1);
@@ -251,6 +512,7 @@ export function MatchScreen({
   const applyPromotion = (piece: PieceSymbol) => {
     if (!promotion) return;
     chess.move({ from: promotion.from, to: promotion.to, promotion: piece });
+    setLastChessMove({ from: promotion.from, to: promotion.to });
     setPromotion(null);
     setSelected(null);
     setTargets(new Set());
@@ -258,19 +520,27 @@ export function MatchScreen({
   };
 
   const handleLineClick = (index: number) => {
+    if (isAiTurn || aiThinking) return;
     const next = lineGame.clone();
     if (next.play(index)) {
+      setLastLineIndex(findLandedIndex(lineGame, next));
       setLineGame(next);
     }
   };
 
-  const handleReset = () => {
-    chessRef.current = new Chess();
-    setChessVersion((v) => v + 1);
-    setSelected(null);
-    setTargets(new Set());
-    setPromotion(null);
-    setLineGame(new LineGame(game === 1));
+  const switchDifficulty = (next: Difficulty) => {
+    if (next === difficulty && mode === 'ai') return;
+    setDifficulty(next);
+    setMode('ai');
+    saveArenaPrefs('ai', next);
+    resetBoard();
+  };
+
+  const toggleMode = () => {
+    const nextMode: GameMode = mode === 'ai' ? 'local' : 'ai';
+    setMode(nextMode);
+    saveArenaPrefs(nextMode, difficulty);
+    resetBoard();
   };
 
   const instruction = [
@@ -281,9 +551,26 @@ export function MatchScreen({
 
   return (
     <div>
-      <SubPageHeader title={GAMES[game]} onBack={onBack} />
+      <SubPageHeader
+        onBack={onBack}
+        titleNode={
+          <div className="flex items-center justify-between gap-2">
+            <h1 className="font-heading truncate text-[20px] font-extrabold text-[var(--ink)]">
+              {GAMES[game]}
+            </h1>
+            <span className="shrink-0 rounded-full border border-[var(--outline)] bg-[var(--surface)] px-2.5 py-0.5 text-[11px] font-bold text-[var(--primary)]">
+              {mode === 'ai' ? difficultyChipLabel(game, difficulty) : '2P Local'}
+            </span>
+          </div>
+        }
+      />
       <Feed>
-        <Heading className="text-[22px]">{statusText}</Heading>
+        <div className="flex items-center gap-2">
+          {aiThinking && (
+            <span className="h-2.5 w-2.5 shrink-0 animate-pulse rounded-full bg-[var(--primary)]" />
+          )}
+          <Heading className="text-[22px]">{statusText}</Heading>
+        </div>
         <p className="mt-2 text-[14px] text-[var(--ink-muted)]">{instruction}</p>
 
         <div className="mx-auto mt-[22px] w-full max-w-[480px] overflow-hidden rounded-[12px] bg-[var(--outline)]">
@@ -294,13 +581,20 @@ export function MatchScreen({
                 const piece = chess.get(pos);
                 const isWhite = piece?.color === 'w';
                 const isSelected = pos === selected;
+                const isLast =
+                  lastChessMove !== null &&
+                  (pos === lastChessMove.from || pos === lastChessMove.to);
                 const isTarget = targets.has(pos);
                 const isLight = (i % 8 + Math.floor(i / 8)) % 2 === 0;
                 const bgClass = isSelected
                   ? 'bg-[#f3c960]'
-                  : isLight
-                    ? 'bg-[#e4f1df]'
-                    : 'bg-[#68ab8b]';
+                  : isLast
+                    ? isLight
+                      ? 'bg-[#e8e3a8]'
+                      : 'bg-[#8db583]'
+                    : isLight
+                      ? 'bg-[#e4f1df]'
+                      : 'bg-[#68ab8b]';
 
                 return (
                   <button
@@ -336,6 +630,7 @@ export function MatchScreen({
               }`}
             >
               {lineGame.cells.map((cell, i) => {
+                const isLast = lastLineIndex === i;
                 if (lineGame.gravity) {
                   const colorClass =
                     cell === 0
@@ -349,7 +644,9 @@ export function MatchScreen({
                       type="button"
                       aria-label={`Column ${(i % lineGame.width) + 1} row ${Math.floor(i / lineGame.width) + 1}`}
                       onClick={() => handleLineClick(i)}
-                      className={`aspect-square rounded-full transition active:scale-95 ${colorClass}`}
+                      className={`aspect-square rounded-full transition active:scale-95 ${colorClass} ${
+                        isLast ? 'ring-[3px] ring-inset ring-white/90' : ''
+                      }`}
                     />
                   );
                 }
@@ -359,7 +656,9 @@ export function MatchScreen({
                     type="button"
                     aria-label={`Square ${i + 1}`}
                     onClick={() => handleLineClick(i)}
-                    className="flex aspect-square items-center justify-center rounded-[14px] bg-[var(--surface)] transition active:scale-95"
+                    className={`flex aspect-square items-center justify-center rounded-[14px] bg-[var(--surface)] transition active:scale-95 ${
+                      isLast ? 'ring-2 ring-inset ring-[var(--primary)]' : ''
+                    }`}
                   >
                     {cell === 1 && (
                       <X
@@ -380,14 +679,46 @@ export function MatchScreen({
           )}
         </div>
 
-        <div className="mt-[22px]">
+        {/* Inline difficulty switcher when playing vs AI */}
+        {mode === 'ai' && (
+          <div className="mx-auto mt-5 grid max-w-[480px] grid-cols-3 gap-2">
+            {DIFFICULTIES.map((level) => {
+              const selectedLevel = difficulty === level;
+              return (
+                <button
+                  key={level}
+                  type="button"
+                  onClick={() => switchDifficulty(level)}
+                  aria-pressed={selectedLevel}
+                  className={`rounded-full border py-2 text-[13px] font-bold transition ${
+                    selectedLevel
+                      ? 'border-[var(--primary)] bg-[var(--primary-container)] text-[var(--primary)]'
+                      : 'border-[var(--outline)] bg-[var(--surface)] text-[var(--ink-muted)] hover:text-[var(--ink)]'
+                  }`}
+                >
+                  {difficultyChipLabel(game, level)}
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        <div className="mx-auto mt-3 flex max-w-[480px] gap-2.5">
           <button
             type="button"
-            onClick={handleReset}
-            className="flex w-full items-center justify-center gap-2 rounded-full border border-[var(--outline)] py-2.5 text-[14px] font-semibold text-[var(--primary)] transition hover:bg-[var(--primary-container)]"
+            onClick={resetBoard}
+            className="flex flex-1 items-center justify-center gap-2 rounded-full border border-[var(--outline)] py-2.5 text-[14px] font-semibold text-[var(--primary)] transition hover:bg-[var(--primary-container)]"
           >
             <RotateCw className="h-4 w-4" />
             <span>New game</span>
+          </button>
+          <button
+            type="button"
+            onClick={toggleMode}
+            className="flex items-center justify-center gap-1.5 rounded-full border border-[var(--outline)] bg-[var(--surface)] px-4 py-2.5 text-[13px] font-semibold text-[var(--ink-muted)] transition hover:bg-[var(--primary-container)] hover:text-[var(--primary)]"
+          >
+            {mode === 'ai' ? <Users className="h-4 w-4" /> : <Bot className="h-4 w-4" />}
+            <span>{mode === 'ai' ? '2P local' : 'vs AI'}</span>
           </button>
         </div>
       </Feed>
