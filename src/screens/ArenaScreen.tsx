@@ -23,7 +23,12 @@ import {
   chooseTicTacToeMove,
   DIFFICULTY_LABEL,
 } from '../services/gameAi';
-import { signInWithGoogle, signOutUser, subscribeAuth } from '../services/firebase';
+import {
+  describeAuthError,
+  signInWithGoogle,
+  signOutUser,
+  subscribeAuth,
+} from '../services/firebase';
 import {
   createOnlineMatch,
   joinOnlineMatch,
@@ -202,8 +207,8 @@ export function ArenaScreen({
       if (!player && user.displayName) {
         setPlayer(user.displayName.slice(0, 24));
       }
-    } catch {
-      setOnlineError('Sign-in was cancelled or blocked. Please allow popups and try again.');
+    } catch (err) {
+      setOnlineError(describeAuthError(err));
     } finally {
       setAuthBusy(false);
     }

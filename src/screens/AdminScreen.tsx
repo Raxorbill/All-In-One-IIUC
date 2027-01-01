@@ -19,6 +19,7 @@ import {
 } from '../services/analytics';
 import {
   ADMIN_EMAIL,
+  describeAuthError,
   isAdminUser,
   signInWithGoogle,
   signOutUser,
@@ -123,8 +124,8 @@ export function AdminScreen({ onBack }: { onBack: () => void }) {
     setError('');
     try {
       await signInWithGoogle();
-    } catch {
-      setError('Sign-in was cancelled or blocked. Please allow popups and try again.');
+    } catch (err) {
+      setError(describeAuthError(err));
     } finally {
       setAuthBusy(false);
     }

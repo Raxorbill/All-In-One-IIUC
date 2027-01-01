@@ -80,9 +80,43 @@ export function isAdminUser(user: User | null | undefined): boolean {
   );
 }
 
+export function describeAuthError(error: unknown): string {
+  const code =
+    typeof error === 'object' && error !== null && 'code' in error
+      ? String((error as { code: unknown }).code)
+      : '';
+  const host = typeof window !== 'undefined' ? window.location.hostname : '';
+
+  switch (code) {
+    case 'auth/unauthorized-domain':
+      return `This domain (${host}) isn’t authorized for Google Sign-In yet. Add it in Firebase Console → Authentication → Settings → Authorized domains.`;
+    case 'auth/operation-not-allowed':
+      return 'Google Sign-In isn’t enabled in Firebase Console → Authentication → Sign-in method.';
+    case 'auth/popup-blocked':
+      return 'Your browser blocked the sign-in popup. Allow popups for this site and tap Sign in again.';
+    case 'auth/popup-closed-by-user':
+      return 'Sign-in popup was closed before finishing. Please try again.';
+    case 'auth/cancelled-popup-request':
+      return 'Another sign-in window is already open. Please finish or close it and try again.';
+    case 'auth/network-request-failed':
+      return 'Network error during sign-in. Check your connection and try again.';
+    case 'auth/internal-error':
+      return 'Google Sign-In hit a browser restriction (third-party cookies/storage may be blocked inside this preview). Open the app in a new tab and try again.';
+    default: {
+      const msg = error instanceof Error ? error.message : String(error);
+      return code ? `Sign-in failed (${code}).` : `Sign-in failed: ${msg}`;
+    }
+  }
+}
+
 export async function signInWithGoogle(): Promise<User> {
-  const result = await signInWithPopup(auth, googleProvider);
-  return result.user;
+  try {
+    const result = await signInWithPopup(auth, googleProvider);
+    return result.user;
+  } catch (error) {
+    console.error('Google Sign-In error:', error);
+    throw error;
+  }
 }
 
 export async function signOutUser(): Promise<void> {
