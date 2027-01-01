@@ -1,0 +1,191 @@
+{
+  "entities": {
+    "ArenaMatch": {
+      "title": "ArenaMatch",
+      "description": "A real-time two-player online match for Chess, Connect 4, or Tic-Tac-Toe.",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 6,
+          "pattern": "^[A-Z0-9]{6}$",
+          "description": "Six-character uppercase room code matching the document ID."
+        },
+        "game": {
+          "type": "integer",
+          "enum": [0, 1, 2],
+          "description": "Game identifier: 0 = Chess, 1 = Connect 4, 2 = Tic-Tac-Toe."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["waiting", "playing", "finished"],
+          "description": "Lifecycle status of the match."
+        },
+        "hostUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the player who created the room (Player 1 / White / Green / X)."
+        },
+        "hostName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 24,
+          "description": "Display nickname of the host player."
+        },
+        "guestUid": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "Firebase Auth UID of the player who joined (Player 2 / Black / Gold / O), or empty while waiting."
+        },
+        "guestName": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "Display nickname of the guest player, or empty while waiting."
+        },
+        "turn": {
+          "type": "integer",
+          "enum": [1, 2],
+          "description": "Whose turn is next: 1 = host, 2 = guest."
+        },
+        "board": {
+          "type": "string",
+          "minLength": 9,
+          "maxLength": 120,
+          "description": "Compact serialized board state (Chess FEN, 42-char Connect 4 string, or 9-char Tic-Tac-Toe string)."
+        },
+        "lastMove": {
+          "type": "string",
+          "maxLength": 12,
+          "description": "Last move token (e.g., e2e4 or cell index)."
+        },
+        "moveCount": {
+          "type": "integer",
+          "description": "Total number of moves played so far (0..500)."
+        },
+        "winner": {
+          "type": "integer",
+          "enum": [-1, 0, 1, 2],
+          "description": "-1 = in progress, 0 = draw, 1 = host won, 2 = guest won."
+        },
+        "endReason": {
+          "type": "string",
+          "enum": ["", "checkmate", "draw", "stalemate", "four", "three", "resign"],
+          "description": "Reason the match ended, or empty while active."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the room was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the latest room mutation."
+        }
+      },
+      "required": [
+        "code",
+        "game",
+        "status",
+        "hostUid",
+        "hostName",
+        "guestUid",
+        "guestName",
+        "turn",
+        "board",
+        "lastMove",
+        "moveCount",
+        "winner",
+        "endReason",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AnalyticsUser": {
+      "title": "AnalyticsUser",
+      "description": "Non-PII aggregated usage record for a signed-in student.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID matching the document ID."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 24,
+          "description": "Public nickname or Arena ID (no email stored)."
+        },
+        "activeTerm": {
+          "type": "integer",
+          "enum": [1, 2, 3, 4, 5, 6, 7, 8],
+          "description": "Student's currently selected semester."
+        },
+        "sessions": {
+          "type": "integer",
+          "description": "Approximate session count (incremented at most once per 30 min)."
+        },
+        "completedTopics": {
+          "type": "integer",
+          "description": "Total completed syllabus topics reported by this device."
+        },
+        "bookmarksCount": {
+          "type": "integer",
+          "description": "Number of bookmarked resources on this device."
+        },
+        "device": {
+          "type": "string",
+          "enum": ["mobile", "desktop"],
+          "description": "Coarse form factor."
+        },
+        "lastTab": {
+          "type": "string",
+          "enum": ["home", "lessons", "apps", "arena"],
+          "description": "Most recent top-level tab visited."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when first recorded."
+        },
+        "lastSeenAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of latest heartbeat."
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "activeTerm",
+        "sessions",
+        "completedTopics",
+        "bookmarksCount",
+        "device",
+        "lastTab",
+        "createdAt",
+        "lastSeenAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/arena_matches/{roomCode}": {
+      "schema": {
+        "$ref": "#/entities/ArenaMatch"
+      },
+      "description": "Active and waiting online multiplayer game rooms keyed by 6-character room code."
+    },
+    "/analytics_users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/AnalyticsUser"
+      },
+      "description": "Per-user aggregated usage metrics readable only by the site owner (no PII)."
+    }
+  }
+}

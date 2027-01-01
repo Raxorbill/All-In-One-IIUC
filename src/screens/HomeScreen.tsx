@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   ArrowRight,
   Bookmark,
@@ -7,11 +7,14 @@ import {
   Moon,
   MoreHorizontal,
   Search,
+  ShieldCheck,
   SlidersHorizontal,
 } from 'lucide-react';
+import type { User } from 'firebase/auth';
 import { TrackerShortcut } from './StudyTrackerScreen';
 import { Repository } from '../data/repository';
 import type { Resource } from '../models/catalog';
+import { isAdminUser, subscribeAuth } from '../services/firebase';
 import { useStore } from '../services/store';
 import type { Route, TabIndex } from '../types/navigation';
 import {
@@ -292,11 +295,24 @@ const LICENSE_FILES = [
   { name: 'DejaVu Sans (Pieces)', path: '/assets/Pieces.txt' },
 ];
 
-export function SettingsScreen({ onBack }: { onBack: () => void }) {
+export function SettingsScreen({
+  onBack,
+  onOpenAdmin,
+}: {
+  onBack: () => void;
+  onOpenAdmin?: () => void;
+}) {
   const { dark, setDark, sync, showMessage } = useStore();
   const [refreshing, setRefreshing] = useState(false);
   const [licensesOpen, setLicensesOpen] = useState(false);
   const [licenses, setLicenses] = useState<Array<{ name: string; text: string }>>([]);
+  const [authUser, setAuthUser] = useState<User | null>(null);
+
+  useEffect(() => {
+    return subscribeAuth(setAuthUser);
+  }, []);
+
+  const showAdminEntry = Boolean(onOpenAdmin && isAdminUser(authUser));
 
   const handleRefresh = async () => {
     if (refreshing) return;
@@ -360,6 +376,20 @@ export function SettingsScreen({ onBack }: { onBack: () => void }) {
             </span>
           </button>
         </Panel>
+
+        {showAdminEntry && onOpenAdmin && (
+          <div className="mt-2.5">
+            <Panel onClick={onOpenAdmin} paddingClass="px-4 py-3.5">
+              <div className="flex items-center justify-between gap-3">
+                <div className="flex items-center gap-3.5">
+                  <ShieldCheck className="h-5 w-5 text-[var(--primary)]" />
+                  <span className="text-[15px] font-semibold text-[var(--ink)]">Admin Panel</span>
+                </div>
+                <ChevronRight className="h-5 w-5 text-[var(--ink-muted)]" />
+              </div>
+            </Panel>
+          </div>
+        )}
 
         {Repository.endpoint.length > 0 && (
           <div className="mt-2">

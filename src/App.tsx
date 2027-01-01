@@ -2,7 +2,9 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { BookOpen, Gamepad2, Home, LayoutGrid } from 'lucide-react';
 import { Repository } from './data/repository';
 import type { Catalog, DriveIndex, Resource } from './models/catalog';
-import { StoreProvider } from './services/store';
+import { StoreProvider, useStore } from './services/store';
+import { subscribeAuth } from './services/firebase';
+import { recordUserHeartbeat, type AnalyticsTab } from './services/analytics';
 import type { Route, TabIndex } from './types/navigation';
 import { Heading, Toast } from './components/Common';
 import {
@@ -19,6 +21,9 @@ import {
 } from './screens/LessonsScreen';
 import { CourseTrackerScreen, StudyTrackerScreen } from './screens/StudyTrackerScreen';
 import { ArenaScreen, MatchScreen } from './screens/ArenaScreen';
+import { AdminScreen } from './screens/AdminScreen';
+import { OnlineMatchScreen } from './screens/OnlineMatchScreen';
+import { normalizeRoomCode } from './services/onlineArena';
 import { CachedViewerLayer, FolderScreen } from './screens/DriveScreen';
 
 const MAX_CACHED_PREVIEWS = 3;
@@ -115,25 +120,54 @@ function Shell({
   stack,
   push,
   pop,
+  replaceTop,
   selectTab,
   cachedViewerIds,
   loadedViewerIds,
   onViewerLoaded,
+  pendingRoomCode,
+  onConsumeRoomCode,
 }: {
   tab: TabIndex;
   stack: Route[];
   push: (route: Route) => void;
   pop: () => void;
+  replaceTop: (route: Route) => void;
   selectTab: (next: TabIndex) => void;
   cachedViewerIds: string[];
   loadedViewerIds: Set<string>;
   onViewerLoaded: (fileId: string) => void;
+  pendingRoomCode: string;
+  onConsumeRoomCode: () => void;
 }) {
+  const { data, tracker, player, saved } = useStore();
   const activeRoute = stack.length > 0 ? stack[stack.length - 1] : null;
   const activeViewer =
     activeRoute?.name === 'viewer'
       ? { resource: activeRoute.resource, fileId: activeRoute.fileId }
       : null;
+
+  useEffect(() => {
+    const tabMap: AnalyticsTab[] = ['home', 'lessons', 'apps', 'arena'];
+    const sendHeartbeat = () => {
+      const completedTopics = data.courses.reduce(
+        (sum, course) => sum + tracker.progress(course).done,
+        0,
+      );
+      void recordUserHeartbeat({
+        displayName: player,
+        activeTerm: tracker.activeTerm,
+        completedTopics,
+        bookmarksCount: saved.length,
+        lastTab: tabMap[tab] ?? 'home',
+      });
+    };
+
+    const unsub = subscribeAuth((user) => {
+      if (user?.emailVerified) sendHeartbeat();
+    });
+    return unsub;
+  }, [data, tracker, player, saved.length, tab]);
 
   return (
     <div className="min-h-screen bg-[var(--bg)] text-[var(--ink)]">
@@ -149,7 +183,13 @@ function Shell({
         <main className={`mx-auto w-full max-w-[820px] ${activeRoute ? '' : 'pb-[84px]'}`}>
           {activeRoute ? (
             <div key={`${activeRoute.name}-${stack.length}`} className="animate-view">
-              {activeRoute.name === 'settings' && <SettingsScreen onBack={pop} />}
+              {activeRoute.name === 'settings' && (
+                <SettingsScreen
+                  onBack={pop}
+                  onOpenAdmin={() => push({ name: 'admin' })}
+                />
+              )}
+              {activeRoute.name === 'admin' && <AdminScreen onBack={pop} />}
               {activeRoute.name === 'bookmarks' && <BookmarksScreen onBack={pop} />}
               {activeRoute.name === 'finder' && (
                 <FinderScreen onBack={pop} onNavigate={push} />
@@ -178,6 +218,13 @@ function Shell({
                   onBack={pop}
                 />
               )}
+              {activeRoute.name === 'onlineMatch' && (
+                <OnlineMatchScreen
+                  roomCode={activeRoute.roomCode}
+                  onBack={pop}
+                  onSwitchRoom={(nextCode) => replaceTop({ name: 'onlineMatch', roomCode: nextCode })}
+                />
+              )}
               {activeRoute.name === 'match' && (
                 <MatchScreen
                   game={activeRoute.game}
@@ -193,7 +240,13 @@ function Shell({
               {tab === 0 && <HomeScreen onSelectTab={selectTab} onNavigate={push} />}
               {tab === 1 && <LessonsScreen onNavigate={push} />}
               {tab === 2 && <AppsScreen />}
-              {tab === 3 && <ArenaScreen onNavigate={push} />}
+              {tab === 3 && (
+                <ArenaScreen
+                  onNavigate={push}
+                  initialRoomCode={pendingRoomCode}
+                  onConsumeRoomCode={onConsumeRoomCode}
+                />
+              )}
             </div>
           )}
         </main>
@@ -256,8 +309,30 @@ export default function App() {
   const [driveIndex, setDriveIndex] = useState<DriveIndex>({});
   const [error, setError] = useState(false);
 
-  const [tab, setTab] = useState<TabIndex>(0);
-  const [stack, setStack] = useState<Route[]>([]);
+  const [pendingRoomCode, setPendingRoomCode] = useState(() => {
+    try {
+      const code = normalizeRoomCode(new URLSearchParams(window.location.search).get('room') ?? '');
+      return code.length === 6 ? code : '';
+    } catch {
+      return '';
+    }
+  });
+  const [tab, setTab] = useState<TabIndex>(() => (pendingRoomCode ? 3 : 0));
+  const [stack, setStack] = useState<Route[]>(() => {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const adminParam = params.get('admin');
+      if (adminParam === '1' || adminParam === 'true') {
+        const cleanUrl = new URL(window.location.href);
+        cleanUrl.searchParams.delete('admin');
+        window.history.replaceState({}, '', cleanUrl.toString());
+        return [{ name: 'admin' }];
+      }
+    } catch {
+      // Ignore URL errors
+    }
+    return [];
+  });
   const [cachedViewerIds, setCachedViewerIds] = useState<string[]>([]);
   const [loadedViewerIds, setLoadedViewerIds] = useState<Set<string>>(() => new Set());
 
@@ -286,6 +361,24 @@ export default function App() {
   const pop = useCallback(() => {
     setStack((prev) => prev.slice(0, -1));
     window.scrollTo({ top: 0 });
+  }, []);
+
+  const replaceTop = useCallback((route: Route) => {
+    setStack((prev) => (prev.length > 0 ? [...prev.slice(0, -1), route] : [route]));
+    window.scrollTo({ top: 0 });
+  }, []);
+
+  const consumeRoomCode = useCallback(() => {
+    setPendingRoomCode('');
+    try {
+      const url = new URL(window.location.href);
+      if (url.searchParams.has('room')) {
+        url.searchParams.delete('room');
+        window.history.replaceState({}, '', url.toString());
+      }
+    } catch {
+      // Ignore history errors
+    }
   }, []);
 
   const selectTab = useCallback((next: TabIndex) => {
@@ -385,10 +478,13 @@ export default function App() {
             stack={stack}
             push={push}
             pop={pop}
+            replaceTop={replaceTop}
             selectTab={selectTab}
             cachedViewerIds={cachedViewerIds}
             loadedViewerIds={loadedViewerIds}
             onViewerLoaded={handleViewerLoaded}
+            pendingRoomCode={pendingRoomCode}
+            onConsumeRoomCode={consumeRoomCode}
           />
         </StoreProvider>
       )}

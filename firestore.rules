@@ -1,0 +1,229 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() &&
+        request.auth.token.email == 'raxorbill6@gmail.com';
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidRoomCode(code) {
+      return code is string && code.size() == 6 && code.matches('^[A-Z0-9]{6}$');
+    }
+
+    function isValidAnalyticsUser(data) {
+      return data.keys().hasAll([
+          'uid', 'displayName', 'activeTerm', 'sessions',
+          'completedTopics', 'bookmarksCount', 'device', 'lastTab',
+          'createdAt', 'lastSeenAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid', 'displayName', 'activeTerm', 'sessions',
+          'completedTopics', 'bookmarksCount', 'device', 'lastTab',
+          'createdAt', 'lastSeenAt'
+        ]) &&
+        isValidId(data.uid) &&
+        data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 24 &&
+        data.activeTerm is int && data.activeTerm >= 1 && data.activeTerm <= 8 &&
+        data.sessions is int && data.sessions >= 1 && data.sessions <= 100000 &&
+        data.completedTopics is int && data.completedTopics >= 0 && data.completedTopics <= 5000 &&
+        data.bookmarksCount is int && data.bookmarksCount >= 0 && data.bookmarksCount <= 5000 &&
+        data.device is string && data.device in ['mobile', 'desktop'] &&
+        data.lastTab is string && data.lastTab in ['home', 'lessons', 'apps', 'arena'] &&
+        data.createdAt is timestamp &&
+        data.lastSeenAt is timestamp;
+    }
+
+    function isValidArenaMatch(data) {
+      return data.keys().hasAll([
+          'code', 'game', 'status', 'hostUid', 'hostName',
+          'guestUid', 'guestName', 'turn', 'board', 'lastMove',
+          'moveCount', 'winner', 'endReason', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'code', 'game', 'status', 'hostUid', 'hostName',
+          'guestUid', 'guestName', 'turn', 'board', 'lastMove',
+          'moveCount', 'winner', 'endReason', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidRoomCode(data.code) &&
+        data.game is int && data.game in [0, 1, 2] &&
+        data.status is string && data.status in ['waiting', 'playing', 'finished'] &&
+        isValidId(data.hostUid) &&
+        data.hostName is string && data.hostName.size() >= 1 && data.hostName.size() <= 24 &&
+        data.guestUid is string && data.guestUid.size() <= 128 &&
+        (data.guestUid == '' || isValidId(data.guestUid)) &&
+        data.guestName is string && data.guestName.size() <= 24 &&
+        data.turn is int && data.turn in [1, 2] &&
+        data.board is string && data.board.size() >= 9 && data.board.size() <= 120 &&
+        data.lastMove is string && data.lastMove.size() <= 12 &&
+        data.moveCount is int && data.moveCount >= 0 && data.moveCount <= 500 &&
+        data.winner is int && data.winner in [-1, 0, 1, 2] &&
+        data.endReason is string &&
+        data.endReason in ['', 'checkmate', 'draw', 'stalemate', 'four', 'three', 'resign'] &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isJoinAction() {
+      return existing().status == 'waiting' &&
+        existing().hostUid != request.auth.uid &&
+        existing().guestUid == '' &&
+        incoming().status == 'playing' &&
+        incoming().guestUid == request.auth.uid &&
+        incoming().guestName.size() >= 1 &&
+        incoming().guestName.size() <= 24 &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'guestUid', 'guestName', 'status', 'updatedAt'
+        ]);
+    }
+
+    function isMoveAction() {
+      return existing().status == 'playing' &&
+        (
+          (existing().turn == 1 && existing().hostUid == request.auth.uid) ||
+          (existing().turn == 2 && existing().guestUid == request.auth.uid)
+        ) &&
+        incoming().moveCount == existing().moveCount + 1 &&
+        incoming().updatedAt == request.time &&
+        (
+          (
+            incoming().status == 'playing' &&
+            incoming().winner == -1 &&
+            incoming().endReason == '' &&
+            incoming().turn == (existing().turn == 1 ? 2 : 1)
+          ) ||
+          (
+            incoming().status == 'finished' &&
+            incoming().winner in [0, 1, 2] &&
+            incoming().endReason in ['checkmate', 'draw', 'stalemate', 'four', 'three']
+          )
+        ) &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'board', 'lastMove', 'turn', 'moveCount', 'status', 'winner', 'endReason', 'updatedAt'
+        ]);
+    }
+
+    function isResignAction() {
+      return existing().status == 'playing' &&
+        (existing().hostUid == request.auth.uid || existing().guestUid == request.auth.uid) &&
+        incoming().status == 'finished' &&
+        incoming().endReason == 'resign' &&
+        incoming().winner == (existing().hostUid == request.auth.uid ? 2 : 1) &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'status', 'winner', 'endReason', 'updatedAt'
+        ]);
+    }
+
+    match /arena_matches/{roomCode} {
+      // Any signed-in student with a valid 6-char room code can view a room to join or play
+      allow get: if isSignedIn() && isValidRoomCode(roomCode);
+
+      // List queries return open waiting rooms, the caller's own matches, or all rooms for admin
+      allow list: if isAdmin() || (
+        isSignedIn() && (
+          existing().status == 'waiting' ||
+          existing().hostUid == request.auth.uid ||
+          existing().guestUid == request.auth.uid
+        )
+      );
+
+      // Host creates a fresh waiting room with strict server timestamps
+      allow create: if isVerifiedUser() &&
+        isValidRoomCode(roomCode) &&
+        isValidArenaMatch(incoming()) &&
+        incoming().code == roomCode &&
+        incoming().hostUid == request.auth.uid &&
+        incoming().status == 'waiting' &&
+        incoming().guestUid == '' &&
+        incoming().guestName == '' &&
+        incoming().turn == 1 &&
+        incoming().lastMove == '' &&
+        incoming().moveCount == 0 &&
+        incoming().winner == -1 &&
+        incoming().endReason == '' &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+
+      // Action-based updates with terminal state lock (finished rooms cannot be modified)
+      allow update: if isVerifiedUser() &&
+        isValidRoomCode(roomCode) &&
+        isValidArenaMatch(incoming()) &&
+        existing().status != 'finished' &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().code == existing().code &&
+        incoming().game == existing().game &&
+        incoming().hostUid == existing().hostUid &&
+        incoming().hostName == existing().hostName &&
+        (isJoinAction() || isMoveAction() || isResignAction());
+
+      // Host can cancel a waiting room before anyone joins; admin can clean up any room
+      allow delete: if isAdmin() || (
+        isVerifiedUser() &&
+        isValidRoomCode(roomCode) &&
+        existing().status == 'waiting' &&
+        existing().hostUid == request.auth.uid
+      );
+    }
+
+    match /analytics_users/{userId} {
+      // Only the site owner or the user themselves can read their own metrics doc
+      allow get: if isAdmin() || (isVerifiedUser() && isValidId(userId) && userId == request.auth.uid);
+
+      // Strictly owner-only list access for the Admin Panel
+      allow list: if isAdmin();
+
+      // Users record only their own non-PII aggregated usage metrics
+      allow create: if isVerifiedUser() &&
+        isValidId(userId) &&
+        userId == request.auth.uid &&
+        isValidAnalyticsUser(incoming()) &&
+        incoming().uid == request.auth.uid &&
+        incoming().sessions == 1 &&
+        incoming().createdAt == request.time &&
+        incoming().lastSeenAt == request.time;
+
+      allow update: if isVerifiedUser() &&
+        isValidId(userId) &&
+        userId == request.auth.uid &&
+        isValidAnalyticsUser(incoming()) &&
+        incoming().uid == existing().uid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().sessions >= existing().sessions &&
+        incoming().sessions <= existing().sessions + 1 &&
+        incoming().lastSeenAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'displayName', 'activeTerm', 'sessions', 'completedTopics',
+          'bookmarksCount', 'device', 'lastTab', 'lastSeenAt'
+        ]);
+
+      allow delete: if isAdmin();
+    }
+  }
+}

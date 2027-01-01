@@ -4,12 +4,17 @@ import {
   Bot,
   Circle,
   Gamepad2,
+  Loader2,
+  LogOut,
   Pencil,
   Play,
+  RefreshCw,
   RotateCw,
   Users,
+  Wifi,
   X,
 } from 'lucide-react';
+import type { User } from 'firebase/auth';
 import { LineGame } from '../models/lineGame';
 import {
   CHESS_ELO_LABEL,
@@ -18,6 +23,14 @@ import {
   chooseTicTacToeMove,
   DIFFICULTY_LABEL,
 } from '../services/gameAi';
+import { signInWithGoogle, signOutUser, subscribeAuth } from '../services/firebase';
+import {
+  createOnlineMatch,
+  joinOnlineMatch,
+  listWaitingMatches,
+  normalizeRoomCode,
+  type OnlineMatch,
+} from '../services/onlineArena';
 import { useStore } from '../services/store';
 import type { Difficulty, GameMode, Route } from '../types/navigation';
 import {
@@ -43,9 +56,11 @@ const DIFFICULTY_KEY = 'iiuc_arena_difficulty';
 
 function readStoredMode(): GameMode {
   try {
-    return localStorage.getItem(MODE_KEY) === 'local' ? 'local' : 'ai';
+    const val = localStorage.getItem(MODE_KEY);
+    if (val === 'online' || val === 'ai' || val === 'local') return val;
+    return 'online';
   } catch {
-    return 'ai';
+    return 'online';
   }
 }
 
@@ -109,26 +124,125 @@ function findLandedIndex(prev: LineGame, next: LineGame): number | null {
   return null;
 }
 
-export function ArenaScreen({ onNavigate }: { onNavigate: (route: Route) => void }) {
-  const { player, setPlayer } = useStore();
+export function ArenaScreen({
+  onNavigate,
+  initialRoomCode = '',
+  onConsumeRoomCode,
+}: {
+  onNavigate: (route: Route) => void;
+  initialRoomCode?: string;
+  onConsumeRoomCode?: () => void;
+}) {
+  const { player, setPlayer, showMessage } = useStore();
   const [dialogOpen, setDialogOpen] = useState(false);
   const [draft, setDraft] = useState(player);
   const [error, setError] = useState('');
-  const [mode, setMode] = useState<GameMode>(readStoredMode);
+  const [mode, setMode] = useState<GameMode>(() => (initialRoomCode ? 'online' : readStoredMode()));
   const [difficulty, setDifficulty] = useState<Difficulty>(readStoredDifficulty);
+  const [authUser, setAuthUser] = useState<User | null>(null);
+  const [authReady, setAuthReady] = useState(false);
+  const [authBusy, setAuthBusy] = useState(false);
+  const [joinCode, setJoinCode] = useState(initialRoomCode);
+  const [onlineBusy, setOnlineBusy] = useState(false);
+  const [onlineError, setOnlineError] = useState('');
+  const [openRooms, setOpenRooms] = useState<OnlineMatch[]>([]);
+  const [loadingRooms, setLoadingRooms] = useState(false);
   const autoOpenedRef = useRef(false);
 
   useEffect(() => {
-    if (!autoOpenedRef.current && !player) {
+    const unsub = subscribeAuth((u) => {
+      setAuthUser(u);
+      setAuthReady(true);
+    });
+    return unsub;
+  }, []);
+
+  useEffect(() => {
+    if (initialRoomCode) {
+      setMode('online');
+      setJoinCode(normalizeRoomCode(initialRoomCode));
+      onConsumeRoomCode?.();
+    }
+  }, [initialRoomCode, onConsumeRoomCode]);
+
+  const refreshOpenRooms = useCallback(async () => {
+    if (!authUser) return;
+    setLoadingRooms(true);
+    try {
+      const rooms = await listWaitingMatches();
+      setOpenRooms(rooms);
+    } catch {
+      setOpenRooms([]);
+    } finally {
+      setLoadingRooms(false);
+    }
+  }, [authUser]);
+
+  useEffect(() => {
+    if (mode === 'online' && authReady && authUser) {
+      void refreshOpenRooms();
+    }
+  }, [mode, authReady, authUser, refreshOpenRooms]);
+
+  useEffect(() => {
+    if (!autoOpenedRef.current && !player && mode !== 'online') {
       autoOpenedRef.current = true;
       setDraft('');
       setError('');
       setDialogOpen(true);
     }
-  }, [player]);
+  }, [player, mode]);
+
+  const handleGoogleSignIn = async () => {
+    if (authBusy) return;
+    setAuthBusy(true);
+    setOnlineError('');
+    try {
+      const user = await signInWithGoogle();
+      if (!player && user.displayName) {
+        setPlayer(user.displayName.slice(0, 24));
+      }
+    } catch {
+      setOnlineError('Sign-in was cancelled or blocked. Please allow popups and try again.');
+    } finally {
+      setAuthBusy(false);
+    }
+  };
+
+  const handleCreateRoom = async (gameIndex: 0 | 1 | 2) => {
+    if (onlineBusy || !authUser) return;
+    setOnlineBusy(true);
+    setOnlineError('');
+    try {
+      const displayName = player || authUser.displayName || 'Student';
+      const match = await createOnlineMatch(gameIndex, displayName);
+      onNavigate({ name: 'onlineMatch', roomCode: match.code });
+    } catch (err) {
+      setOnlineError(err instanceof Error ? err.message : 'Could not create room.');
+    } finally {
+      setOnlineBusy(false);
+    }
+  };
+
+  const handleJoinRoom = async (rawCode: string) => {
+    if (onlineBusy || !authUser) return;
+    setOnlineBusy(true);
+    setOnlineError('');
+    try {
+      const displayName = player || authUser.displayName || 'Student';
+      const match = await joinOnlineMatch(rawCode, displayName);
+      setJoinCode('');
+      onNavigate({ name: 'onlineMatch', roomCode: match.code });
+    } catch (err) {
+      setOnlineError(err instanceof Error ? err.message : 'Could not join room.');
+    } finally {
+      setOnlineBusy(false);
+    }
+  };
 
   const updateMode = (next: GameMode) => {
     setMode(next);
+    setOnlineError('');
     saveArenaPrefs(next, difficulty);
   };
 
@@ -159,27 +273,41 @@ export function ArenaScreen({ onNavigate }: { onNavigate: (route: Route) => void
     <Feed>
       <Heading className="text-[28px]">Games Arena</Heading>
       <p className="mt-1.5 text-[14px] text-[var(--ink-muted)]">
-        {mode === 'ai'
-          ? 'No players online • Play against AI'
-          : 'Two players • One phone • Offline'}
+        {mode === 'online'
+          ? 'Play with friends across devices using a room code'
+          : mode === 'ai'
+            ? 'No players online • Play against AI'
+            : 'Two players • One phone • Offline'}
       </p>
 
       <div className="mt-6">
         <Panel onClick={openEditor}>
           <div className="flex items-center gap-3">
             <Badge icon={<Gamepad2 className="h-5 w-5" />} />
-            <Heading className="flex-1 text-[16px]">{player || 'Set Arena ID'}</Heading>
+            <Heading className="flex-1 truncate text-[16px]">{player || 'Set Arena ID'}</Heading>
             <Pencil className="h-[19px] w-[19px] text-[var(--ink)]" />
           </div>
         </Panel>
       </div>
 
       {/* Mode toggle */}
-      <div className="mt-4 grid grid-cols-2 gap-1.5 rounded-[16px] border border-[var(--outline)] bg-[var(--surface)] p-1">
+      <div className="mt-4 grid grid-cols-3 gap-1 rounded-[16px] border border-[var(--outline)] bg-[var(--surface)] p-1">
+        <button
+          type="button"
+          onClick={() => updateMode('online')}
+          className={`flex items-center justify-center gap-1.5 rounded-[12px] py-2.5 text-[13px] font-bold transition ${
+            mode === 'online'
+              ? 'bg-[var(--primary)] text-white dark:text-[#003716]'
+              : 'text-[var(--ink-muted)] hover:text-[var(--ink)]'
+          }`}
+        >
+          <Wifi className="h-4 w-4" />
+          <span>Online</span>
+        </button>
         <button
           type="button"
           onClick={() => updateMode('ai')}
-          className={`flex items-center justify-center gap-2 rounded-[12px] py-2.5 text-[14px] font-bold transition ${
+          className={`flex items-center justify-center gap-1.5 rounded-[12px] py-2.5 text-[13px] font-bold transition ${
             mode === 'ai'
               ? 'bg-[var(--primary)] text-white dark:text-[#003716]'
               : 'text-[var(--ink-muted)] hover:text-[var(--ink)]'
@@ -191,84 +319,257 @@ export function ArenaScreen({ onNavigate }: { onNavigate: (route: Route) => void
         <button
           type="button"
           onClick={() => updateMode('local')}
-          className={`flex items-center justify-center gap-2 rounded-[12px] py-2.5 text-[14px] font-bold transition ${
+          className={`flex items-center justify-center gap-1.5 rounded-[12px] py-2.5 text-[13px] font-bold transition ${
             mode === 'local'
               ? 'bg-[var(--primary)] text-white dark:text-[#003716]'
               : 'text-[var(--ink-muted)] hover:text-[var(--ink)]'
           }`}
         >
           <Users className="h-4 w-4" />
-          <span>Pass &amp; play</span>
+          <span>Local</span>
         </button>
       </div>
 
-      {/* Difficulty selector for AI mode */}
-      {mode === 'ai' && (
-        <div className="mt-4">
-          <div className="mb-2 text-[12px] font-bold uppercase tracking-wider text-[var(--ink-muted)]">
-            AI difficulty
-          </div>
-          <div className="grid grid-cols-3 gap-2">
-            {DIFFICULTIES.map((level) => {
-              const selected = difficulty === level;
-              return (
-                <button
-                  key={level}
-                  type="button"
-                  onClick={() => updateDifficulty(level)}
-                  aria-pressed={selected}
-                  className={`flex flex-col items-center rounded-[14px] border px-2 py-2.5 text-center transition ${
-                    selected
-                      ? 'border-[var(--primary)] bg-[var(--primary-container)] text-[var(--primary)]'
-                      : 'border-[var(--outline)] bg-[var(--surface)] text-[var(--ink)] hover:border-[var(--primary)]/50'
-                  }`}
-                >
-                  <span className="text-[14px] font-bold">{DIFFICULTY_LABEL[level]}</span>
-                  <span className="mt-0.5 text-[11px] font-medium opacity-80">
-                    Chess {CHESS_ELO_LABEL[level]}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-        </div>
-      )}
-
-      <SectionHeader title={mode === 'ai' ? 'Play vs AI' : 'Pass and play'} />
-
-      <div className="space-y-3">
-        {([0, 1, 2] as const).map((gameIndex) => (
-          <Panel
-            key={GAMES[gameIndex]}
-            onClick={() => {
-              if (!player) {
-                openEditor();
-              } else {
-                onNavigate({
-                  name: 'match',
-                  game: gameIndex,
-                  playerName: player,
-                  mode,
-                  difficulty,
-                });
-              }
-            }}
-          >
-            <div className="flex items-center gap-3">
-              <MiniBoard game={gameIndex} />
-              <div className="min-w-0 flex-1">
-                <Heading className="text-[18px]">{GAMES[gameIndex]}</Heading>
-                <p className="text-[14px] text-[var(--ink-muted)]">
-                  {mode === 'ai'
-                    ? `${GAME_SUBTITLES[gameIndex]} • ${difficultyChipLabel(gameIndex, difficulty)}`
-                    : GAME_SUBTITLES[gameIndex]}
-                </p>
-              </div>
-              <Play className="h-5 w-5 fill-current text-[var(--ink)]" />
+      {mode === 'online' ? (
+        <div className="mt-4 space-y-4">
+          {!authReady ? (
+            <div className="flex items-center justify-center py-10 text-[var(--ink-muted)]">
+              <Loader2 className="h-5 w-5 animate-spin text-[var(--primary)]" />
             </div>
-          </Panel>
-        ))}
-      </div>
+          ) : !authUser ? (
+            <Panel>
+              <div className="flex flex-col items-center py-2 text-center">
+                <Badge icon={<Wifi className="h-5 w-5" />} />
+                <Heading className="mt-3 text-[18px]">Play online with classmates</Heading>
+                <p className="mt-1 max-w-[320px] text-[13px] text-[var(--ink-muted)]">
+                  Sign in with Google to create or join live game rooms from any phone or laptop.
+                </p>
+                {onlineError && (
+                  <p className="mt-3 text-[12.5px] font-semibold text-red-500">{onlineError}</p>
+                )}
+                <button
+                  type="button"
+                  disabled={authBusy}
+                  onClick={() => void handleGoogleSignIn()}
+                  className="mt-4 inline-flex items-center gap-2 rounded-full bg-[var(--primary)] px-6 py-2.5 text-[14px] font-bold text-white transition hover:opacity-90 disabled:opacity-60 dark:text-[#003716]"
+                >
+                  {authBusy && <Loader2 className="h-4 w-4 animate-spin" />}
+                  <span>Sign in with Google</span>
+                </button>
+              </div>
+            </Panel>
+          ) : (
+            <>
+              <div className="flex items-center justify-between gap-2 px-0.5 text-[12px] text-[var(--ink-muted)]">
+                <span className="truncate">
+                  Signed in as <strong className="text-[var(--ink)]">{authUser.displayName || 'Player'}</strong>
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    void signOutUser().then(() => showMessage('Signed out'));
+                  }}
+                  className="inline-flex shrink-0 items-center gap-1 font-semibold text-[var(--primary)] hover:underline"
+                >
+                  <LogOut className="h-3.5 w-3.5" />
+                  <span>Sign out</span>
+                </button>
+              </div>
+
+              {/* Join by room code */}
+              <Panel>
+                <form
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    void handleJoinRoom(joinCode);
+                  }}
+                >
+                  <div className="mb-2 text-[12px] font-bold uppercase tracking-wider text-[var(--ink-muted)]">
+                    Join with room code
+                  </div>
+                  <div className="flex gap-2">
+                    <input
+                      type="text"
+                      maxLength={6}
+                      value={joinCode}
+                      onChange={(e) => {
+                        setJoinCode(normalizeRoomCode(e.target.value));
+                        if (onlineError) setOnlineError('');
+                      }}
+                      placeholder="ABC123"
+                      aria-label="Room code"
+                      className="min-w-0 flex-1 rounded-xl border border-[var(--outline)] bg-[var(--bg)] px-3.5 py-2.5 text-[15px] font-bold uppercase tracking-[0.2em] text-[var(--ink)] placeholder:font-normal placeholder:tracking-normal placeholder:text-[var(--ink-muted)] focus:border-[var(--primary)] focus:outline-none"
+                    />
+                    <button
+                      type="submit"
+                      disabled={onlineBusy || joinCode.length !== 6}
+                      className="shrink-0 rounded-xl bg-[var(--primary)] px-5 py-2.5 text-[14px] font-bold text-white transition hover:opacity-90 disabled:opacity-45 dark:text-[#003716]"
+                    >
+                      Join
+                    </button>
+                  </div>
+                  {onlineError && (
+                    <p className="mt-2 text-[12.5px] font-semibold text-red-500">{onlineError}</p>
+                  )}
+                </form>
+              </Panel>
+
+              {/* Open waiting rooms */}
+              <div>
+                <div className="mb-2 flex items-center justify-between gap-2">
+                  <span className="text-[12px] font-bold uppercase tracking-wider text-[var(--ink-muted)]">
+                    Open rooms ({openRooms.length})
+                  </span>
+                  <button
+                    type="button"
+                    disabled={loadingRooms}
+                    onClick={() => void refreshOpenRooms()}
+                    className="inline-flex items-center gap-1 text-[12px] font-semibold text-[var(--primary)] disabled:opacity-50"
+                  >
+                    <RefreshCw className={`h-3.5 w-3.5 ${loadingRooms ? 'animate-spin' : ''}`} />
+                    <span>Refresh</span>
+                  </button>
+                </div>
+                {openRooms.length === 0 ? (
+                  <p className="rounded-[16px] border border-dashed border-[var(--outline)] px-4 py-3 text-center text-[13px] text-[var(--ink-muted)]">
+                    No open rooms right now. Create one below and share the code!
+                  </p>
+                ) : (
+                  <div className="space-y-2">
+                    {openRooms.map((room) => {
+                      const isMine = room.hostUid === authUser.uid;
+                      return (
+                        <Panel
+                          key={room.code}
+                          paddingClass="px-3.5 py-3"
+                          onClick={() => {
+                            if (isMine) {
+                              onNavigate({ name: 'onlineMatch', roomCode: room.code });
+                            } else {
+                              void handleJoinRoom(room.code);
+                            }
+                          }}
+                        >
+                          <div className="flex items-center justify-between gap-3">
+                            <div className="min-w-0 flex-1">
+                              <div className="truncate text-[14px] font-bold text-[var(--ink)]">
+                                {GAMES[room.game]} • {room.hostName}
+                              </div>
+                              <div className="text-[12px] text-[var(--ink-muted)]">
+                                Code {room.code} {isMine ? '• Your room' : '• Tap to join'}
+                              </div>
+                            </div>
+                            <span className="shrink-0 rounded-full bg-[var(--primary-container)] px-3 py-1 text-[12px] font-bold text-[var(--primary)]">
+                              {isMine ? 'Open' : 'Join'}
+                            </span>
+                          </div>
+                        </Panel>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+
+              <SectionHeader title="Create a room" />
+              <div className="space-y-3">
+                {([0, 1, 2] as const).map((gameIndex) => (
+                  <Panel
+                    key={GAMES[gameIndex]}
+                    onClick={() => {
+                      if (!onlineBusy) void handleCreateRoom(gameIndex);
+                    }}
+                  >
+                    <div className="flex items-center gap-3">
+                      <MiniBoard game={gameIndex} />
+                      <div className="min-w-0 flex-1">
+                        <Heading className="text-[18px]">{GAMES[gameIndex]}</Heading>
+                        <p className="text-[14px] text-[var(--ink-muted)]">
+                          {GAME_SUBTITLES[gameIndex]} • New room
+                        </p>
+                      </div>
+                      {onlineBusy ? (
+                        <Loader2 className="h-5 w-5 animate-spin text-[var(--primary)]" />
+                      ) : (
+                        <Play className="h-5 w-5 fill-current text-[var(--ink)]" />
+                      )}
+                    </div>
+                  </Panel>
+                ))}
+              </div>
+            </>
+          )}
+        </div>
+      ) : (
+        <>
+          {/* Difficulty selector for AI mode */}
+          {mode === 'ai' && (
+            <div className="mt-4">
+              <div className="mb-2 text-[12px] font-bold uppercase tracking-wider text-[var(--ink-muted)]">
+                AI difficulty
+              </div>
+              <div className="grid grid-cols-3 gap-2">
+                {DIFFICULTIES.map((level) => {
+                  const selected = difficulty === level;
+                  return (
+                    <button
+                      key={level}
+                      type="button"
+                      onClick={() => updateDifficulty(level)}
+                      aria-pressed={selected}
+                      className={`flex flex-col items-center rounded-[14px] border px-2 py-2.5 text-center transition ${
+                        selected
+                          ? 'border-[var(--primary)] bg-[var(--primary-container)] text-[var(--primary)]'
+                          : 'border-[var(--outline)] bg-[var(--surface)] text-[var(--ink)] hover:border-[var(--primary)]/50'
+                      }`}
+                    >
+                      <span className="text-[14px] font-bold">{DIFFICULTY_LABEL[level]}</span>
+                      <span className="mt-0.5 text-[11px] font-medium opacity-80">
+                        Chess {CHESS_ELO_LABEL[level]}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          <SectionHeader title={mode === 'ai' ? 'Play vs AI' : 'Pass and play'} />
+
+          <div className="space-y-3">
+            {([0, 1, 2] as const).map((gameIndex) => (
+              <Panel
+                key={GAMES[gameIndex]}
+                onClick={() => {
+                  if (!player) {
+                    openEditor();
+                  } else {
+                    onNavigate({
+                      name: 'match',
+                      game: gameIndex,
+                      playerName: player,
+                      mode,
+                      difficulty,
+                    });
+                  }
+                }}
+              >
+                <div className="flex items-center gap-3">
+                  <MiniBoard game={gameIndex} />
+                  <div className="min-w-0 flex-1">
+                    <Heading className="text-[18px]">{GAMES[gameIndex]}</Heading>
+                    <p className="text-[14px] text-[var(--ink-muted)]">
+                      {mode === 'ai'
+                        ? `${GAME_SUBTITLES[gameIndex]} • ${difficultyChipLabel(gameIndex, difficulty)}`
+                        : GAME_SUBTITLES[gameIndex]}
+                    </p>
+                  </div>
+                  <Play className="h-5 w-5 fill-current text-[var(--ink)]" />
+                </div>
+              </Panel>
+            ))}
+          </div>
+        </>
+      )}
 
       <Modal open={dialogOpen} onClose={() => setDialogOpen(false)} title="Your Arena ID">
         <form onSubmit={handleSave} className="space-y-4">
@@ -325,12 +626,12 @@ export function MatchScreen({
 }: {
   game: 0 | 1 | 2;
   playerName: string;
-  mode: GameMode;
+  mode: Exclude<GameMode, 'online'>;
   difficulty: Difficulty;
   onBack: () => void;
 }) {
   const isChess = game === 0;
-  const [mode, setMode] = useState<GameMode>(initialMode);
+  const [mode, setMode] = useState<Exclude<GameMode, 'online'>>(initialMode);
   const [difficulty, setDifficulty] = useState<Difficulty>(initialDifficulty);
   const [chessVersion, setChessVersion] = useState(0);
   const chessRef = useRef<Chess>(new Chess());
@@ -537,7 +838,7 @@ export function MatchScreen({
   };
 
   const toggleMode = () => {
-    const nextMode: GameMode = mode === 'ai' ? 'local' : 'ai';
+    const nextMode: Exclude<GameMode, 'online'> = mode === 'ai' ? 'local' : 'ai';
     setMode(nextMode);
     saveArenaPrefs(nextMode, difficulty);
     resetBoard();

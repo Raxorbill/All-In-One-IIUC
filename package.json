@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "chess.js": "^1.0.0-beta.8",
+    "firebase": "^13.5.1",
     "lucide-react": "^0.469.0",
     "pdfjs-dist": "^6.5.438",
     "react": "^19.0.0",
