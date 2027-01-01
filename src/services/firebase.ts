@@ -69,7 +69,7 @@ export function handleFirestoreError(
   throw new Error(JSON.stringify(errInfo));
 }
 
-export const ADMIN_EMAIL = 'raxorbill6@gmail.com';
+export const ADMIN_EMAIL = 'tanjimulhoquetajim@gmail.com';
 
 export function isAdminUser(user: User | null | undefined): boolean {
   return Boolean(
